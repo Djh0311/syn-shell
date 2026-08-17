@@ -1,6 +1,8 @@
 {
   "version": 1,
-  "note": "Standalone shell-F0 checks. Only no-account/no-provider operations. Electron startup is not a default check.",
+  "note": "Standalone shell-F0 + shell-F1 closed 2026-08-17. No current leaf. These checks are historical F0/F1 hygiene; they do not authorize F2 or later stages. Electron/server/relay remain non-default and were not re-run for closeout.",
+  "currentLeaf": null,
+  "closedStages": ["shell-F0", "shell-F1"],
   "checks": [
     {
       "id": "git-diff-check",
@@ -24,21 +26,21 @@
     {
       "id": "typecheck",
       "profile": "task",
-      "note": "Requires Node >=24.10.0. Default PATH Node 22 is incompatible. Do not treat a Node 22 result as the F0 baseline.",
+      "note": "Historical F0/F1 check. Requires Node >=24.10.0. Not executed for this closeout.",
       "argv": ["pnpm", "run", "typecheck"],
       "timeoutMs": 300000
     },
     {
       "id": "build",
       "profile": "task",
-      "note": "Renderer + electron compile only. Not dist/release. Requires Node >=24.10.0.",
+      "note": "Historical F0/F1 check. Renderer + electron compile only. Not dist/release. Not executed for this closeout.",
       "argv": ["pnpm", "run", "build"],
       "timeoutMs": 600000
     },
     {
       "id": "electron-startup-smoke",
       "profile": "manual",
-      "note": "Allowed only with isolated user-data and only if the launch neither logs in nor starts providers, remote/relay servers, project operations, or agent sessions. Default app start fails that bar because main.ts starts SupervisorClient, usage-login cookie mirror, and optional remote/browser/computer-use surfaces. Record NOT_EXECUTED unless a later F0 amendment proves a no-provider path."
+      "note": "Historical F1 isolated-window proof only. Closeout does not re-run Electron. Default app start still starts SupervisorClient and is not a no-provider path."
     }
   ]
 }

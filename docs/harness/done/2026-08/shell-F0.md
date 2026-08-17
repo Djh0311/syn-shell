@@ -29,13 +29,12 @@ Done standard:
 - Inventories recorded for source/license/remote, modules, navigation
   slots, remote/relay security vs Syn architecture §5.10, retain/prune,
   Poracode brand replacement, and upstream documentation
-- Open stage + sole current leaf exist; authorization remains the exact
-  closed two-field JSON
-- F0 report stays `AWAITING_INDEPENDENT_ACCEPTANCE`
+- Open stage + sole current leaf existed through independent acceptance
+- Authorization remains the exact closed two-field JSON
 - Implementation commit and separate candidate-bound evidence commit use
   only F0 docs / NOTICE / Harness paths
-- No claim that F0 is complete, F1 started, M5 passed, stage-14 closed,
-  stage-15 active, or F2 authorized
+- No claim that M5 passed, stage-14 closed, stage-15 active, or F2
+  authorized
 
 Allowed to touch:
 
@@ -58,8 +57,14 @@ Not allowed to touch:
 
 ## Leaves
 
-- [ ] F0A01 source-ingress and build-baseline (`AWAITING_INDEPENDENT_ACCEPTANCE`; 2026-08-17 user pre-check passed, not a closeout)
-- [ ] Independent acceptance (not this leaf, not this stage self-close)
+- [x] F0A01 source-ingress and build-baseline (independently accepted 2026-08-17)
+- [x] Independent acceptance (user pre-check + bus re-check; archived with F1)
 
-F1 was authorized to start in parallel after the user pre-check. This stage
-does not self-close.
+## Closeout (2026-08-17)
+
+`SHELL_F0_INDEPENDENT_ACCEPTANCE=PASS` (range-limited). Binding:
+`aec3fe152bfc8ad437120e92a55f4b4d87bc5eab` /
+`9b474098e5a99ed1bfbd45fa6220c1dd6aadd74e`.
+
+This stage is archived. It does not start F2. Authorization remains
+`{"schemaVersion":1,"authorized":false}`.

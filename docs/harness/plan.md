@@ -1,4 +1,4 @@
-# Syn-shell standalone Harness — shell-F1
+# Syn-shell standalone Harness — F0 + F1 closed
 
 This is a **minimal standalone** Harness record for the sister working tree
 `/home/synadmin/workspace/syn-shell`. It is **not** the Syn-core Harness and
@@ -6,28 +6,29 @@ does not inherit Syn `stage-14` / `stage-15` / M5 / M6 lifecycle.
 
 ## Current chain
 
-- Open stages: `shell-F0` (awaiting independent acceptance) and `shell-F1`
-- Sole current leaf: `F1A01-brand-and-style-baseline`
-- Authorization: closed exact two-field form (`docs/harness/authorization.json`)
-- F0A01 remains `AWAITING_INDEPENDENT_ACCEPTANCE` (user 2026-08-17 pre-check
-  passed; that is not a closeout)
+- Closed stages: `shell-F0`, `shell-F1` (independent bus PASS, 2026-08-17,
+  range-limited)
+- Current leaf: **none**
+- Authorization: closed exact two-field form (`docs/harness/authorization.json`
+  remains `{"schemaVersion":1,"authorized":false}`)
+- Formal closeout:
+  `docs/harness/reports/shell-F0-F1-closeout-acceptance.md`
+
+Archived lifecycle records live under `docs/harness/done/2026-08/`.
+Historical F0/F1 reports, receipts, and the isolated window PNG remain
+in `docs/harness/reports/` as submitted evidence.
 
 ## Scope of this Harness
 
-Current construction is **F1 only**: brand and style baseline, plus the
-isolated Electron window-start proof that F0 recorded as NOT_EXECUTED.
+F0 + F1 construction is **closed**. No later stage is open.
 
-In scope:
+Proven, range-limited:
 
-- Extract Syn visual tokens from the read-only Tauri frontend
-- Replace visible Poracode marks (wordmark, window title, default theme
-  label, app/tray icons used by the desktop shell)
-- Apply tokens on the **global theme layer** (CSS variables, default
-  preset, fonts, paper texture). Do not redraw pages
-- Isolated no-account Electron window start + screenshot
-- F1 report stays `AWAITING_INDEPENDENT_ACCEPTANCE`
+- F0 source ingress and Apache NOTICE attribution (LICENSE unmodified)
+- F1 visible Syn brand and global paper-ink theme
+- Isolated no-account Electron window start + bound screenshot
 
-Out of scope:
+Not proven and not started:
 
 - F2 contract freeze or Syn-core bridge
 - F3/F4/F5 slot replacement or execution governance
@@ -37,7 +38,11 @@ Out of scope:
 - LICENSE edits, push, fake fork remote, mobile, relay/server listen,
   real accounts, providers, connectors, or network-business writes
 - Per-page UI redesign
+- Windows packaged build or a published release
+- M5 / M6 / Syn-core stage-14 / stage-15
 
 ## Next
 
-Independent acceptance of F1A01. This plan does not start F2.
+No current leaf. Do not start F2 or any later stage. Authorization
+remains the closed two-field JSON until a later user instruction
+opens a new leaf.

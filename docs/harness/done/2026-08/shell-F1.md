@@ -4,8 +4,8 @@ Total plan: standalone Syn-shell Harness (`docs/harness/plan.md`)
 
 Goal: put Syn visible brand and the extracted paper-ink style onto the
 lightcode global theme layer, and prove an isolated Electron window
-starts (the run proof F0 left NOT_EXECUTED). Stop at
-`AWAITING_INDEPENDENT_ACCEPTANCE`.
+starts (the run proof F0 left NOT_EXECUTED). Independently accepted
+and archived 2026-08-17. Do not start F2.
 
 Current user boundary (2026-08-17 explicit continue):
 
@@ -27,8 +27,7 @@ Done standard:
   paper-ink anchors
 - Isolated Electron window starts and a screenshot is bound to the
   evidence commit
-- Report stays `AWAITING_INDEPENDENT_ACCEPTANCE`
-- No F1-complete / F2-started / M5-passed claim
+- No F2-started / M5-passed / packaged-release claim
 
 Allowed to touch:
 
@@ -69,5 +68,14 @@ Not allowed to touch:
 
 ## Leaves
 
-- [ ] F1A01 brand and style baseline (`AWAITING_INDEPENDENT_ACCEPTANCE` after evidence)
-- [ ] Independent acceptance (not this leaf, not this stage self-close)
+- [x] F1A01 brand and style baseline (independently accepted 2026-08-17 after F1R01)
+- [x] Independent acceptance (bus PASS, range-limited; archived with F0)
+
+## Closeout (2026-08-17)
+
+`SHELL_F1_INDEPENDENT_ACCEPTANCE=PASS` (range-limited). Binding:
+`3e9c6600e3606d4ada04b277c8caf9eb8bab4397` /
+`ef86df416271b84325b0ef2ee6a3aca28f04425b`.
+
+This stage is archived. It does not start F2. Authorization remains
+`{"schemaVersion":1,"authorized":false}`.
