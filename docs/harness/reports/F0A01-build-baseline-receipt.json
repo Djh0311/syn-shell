@@ -15,7 +15,7 @@
     "subject": "fix(codex-settings): use pill styling for window labels"
   },
   "implementationCommit": "aec3fe152bfc8ad437120e92a55f4b4d87bc5eab",
-  "evidenceCommit": "THIS_FILE_INTRODUCING_COMMIT",
+  "evidenceCommit": "3003a92a6892c3ef2a46f9a6e8682d71f67f14c2",
   "origin": {
     "url": "https://github.com/SDSLeon/lightcode.git",
     "rewritten": false,
