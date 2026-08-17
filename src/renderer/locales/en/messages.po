@@ -3131,8 +3131,12 @@ msgid "Copy {0} device code {1}"
 msgstr "Copy {0} device code {1}"
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
-msgid "Copy all Lightcode data into Poracode. Poracode restarts and keeps a complete backup of its current data."
-msgstr "Copy all Lightcode data into Poracode. Poracode restarts and keeps a complete backup of its current data."
+#~ msgid "Copy all Lightcode data into Poracode. Poracode restarts and keeps a complete backup of its current data."
+#~ msgstr "Copy all Lightcode data into Poracode. Poracode restarts and keeps a complete backup of its current data."
+
+#: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
+msgid "Copy all Lightcode data into Syn. Syn restarts and keeps a complete backup of its current data."
+msgstr "Copy all Lightcode data into Syn. Syn restarts and keeps a complete backup of its current data."
 
 #: src/renderer/components/thread/ChatPane/parts/items/ItemMarkdownInner.tsx
 msgid "Copy code"
@@ -8484,10 +8488,13 @@ msgstr "Point at the QR code in Settings → Remote Access"
 msgid "Point this profile at a non-Anthropic provider (z.ai, …) with custom env vars, model names, and effort levels."
 msgstr "Point this profile at a non-Anthropic provider (z.ai, …) with custom env vars, model names, and effort levels."
 
-#: src/renderer/views/SettingsOverlay/parts/AppearanceSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Popular editor themes adapted to Poracode. Each follows the light or dark mode above."
 msgstr "Popular editor themes adapted to Poracode. Each follows the light or dark mode above."
+
+#: src/renderer/views/SettingsOverlay/parts/AppearanceSettings.tsx
+msgid "Popular editor themes adapted to Syn. Each follows the light or dark mode above."
+msgstr "Popular editor themes adapted to Syn. Each follows the light or dark mode above."
 
 #: src/renderer/views/SettingsOverlay/parts/SshConnectionForm.tsx
 msgid "Poracode and your agents run on the remote machine. SSH is used only to start the remote environment and secure its local tunnel."
@@ -8532,8 +8539,8 @@ msgid "Poracode will install or reuse its server on the SSH host and keep creden
 msgstr "Poracode will install or reuse its server on the SSH host and keep credentials in this device's secure storage."
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
-msgid "Poracode will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
-msgstr "Poracode will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
+#~ msgid "Poracode will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
+#~ msgstr "Poracode will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
 
 #: src/renderer/views/SettingsOverlay/parts/OpenCodeProviderSettings.tsx
 msgid "Poracode's built-in browser tools."
@@ -10705,7 +10712,10 @@ msgstr "Skill marketplace source"
 msgid "Skill runs"
 msgstr "Skill runs"
 
+#: src/renderer/components/composer/SlashCommandChip.ts
 #: src/renderer/components/thread/ChatPane/parts/items/toolDisplay.ts
+#: src/renderer/components/thread/ChatPane/parts/items/UserMessage.tsx
+#: src/renderer/components/thread/ThreadCommandPanel.tsx
 msgid "Skill: {skill}"
 msgstr "Skill: {skill}"
 
@@ -11297,6 +11307,10 @@ msgstr "Switch to the previous tab"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Switch workspace"
+
+#: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
+msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
+msgstr "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx

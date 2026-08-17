@@ -40,6 +40,8 @@ Allowed to touch:
 - `src/renderer/commands/registry.ts` (group label only)
 - `src/renderer/views/SettingsOverlay/parts/AppearanceSettings.tsx` (theme blurb)
 - `src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx` (visible copy)
+- `src/renderer/locales/*/messages.po` (necessary localization catalogs for the three visible Lingui replacements)
+- `.gitignore` (scratch exclusion for `.f1-isolated/`)
 - `src/shared/channel.ts` (`productNameFor` / `artifactPrefixFor` only)
 - `src/main/remote/pairingPage.ts` (visible pairing title/icon only)
 - `src/mobile/pwaChannelIcons.test.ts`, `src/mobile/RootLayout.test.tsx`
@@ -49,6 +51,7 @@ Allowed to touch:
 - `scripts/electron-builder.shared.cjs` (visible productName mirror)
 - `index.html` (title + default appearance class)
 - `public/app-icon.svg`, `public/app-icon-nightly.svg`
+- `public/icons/*.png` (PNG branding assets used by the desktop/PWA chrome)
 - `build/icon.png`, `build/icon-mac.png`, `build/tray-icon*.png`, `build/icon-*.png` used by the Linux desktop run
 - `scripts/f1-isolated-electron-smoke.mjs`, `scripts/f1-x11-screenshot.py`
 - `docs/harness/inventories/syn-style-tokens.md`
