@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "note": "Standalone shell-F0 checks. Only no-account/no-provider operations. Electron startup is not a default check.",
+  "checks": [
+    {
+      "id": "git-diff-check",
+      "profile": "quick",
+      "argv": ["git", "diff", "--check"],
+      "timeoutMs": 30000
+    },
+    {
+      "id": "upstream-sha-pin",
+      "profile": "quick",
+      "note": "Confirm the recorded F0 baseline remains an ancestor and origin is unchanged.",
+      "argv": [
+        "git",
+        "merge-base",
+        "--is-ancestor",
+        "040907a1230d22941c2718aeabce7aa3c7b7d8f4",
+        "HEAD"
+      ],
+      "timeoutMs": 15000
+    },
+    {
+      "id": "typecheck",
+      "profile": "task",
+      "note": "Requires Node >=24.10.0. Default PATH Node 22 is incompatible. Do not treat a Node 22 result as the F0 baseline.",
+      "argv": ["pnpm", "run", "typecheck"],
+      "timeoutMs": 300000
+    },
+    {
+      "id": "build",
+      "profile": "task",
+      "note": "Renderer + electron compile only. Not dist/release. Requires Node >=24.10.0.",
+      "argv": ["pnpm", "run", "build"],
+      "timeoutMs": 600000
+    },
+    {
+      "id": "electron-startup-smoke",
+      "profile": "manual",
+      "note": "Allowed only with isolated user-data and only if the launch neither logs in nor starts providers, remote/relay servers, project operations, or agent sessions. Default app start fails that bar because main.ts starts SupervisorClient, usage-login cookie mirror, and optional remote/browser/computer-use surfaces. Record NOT_EXECUTED unless a later F0 amendment proves a no-provider path."
+    }
+  ]
+}

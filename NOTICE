@@ -1,0 +1,23 @@
+This product includes software developed as Poracode / lightcode
+by Serhii Vecherenko and contributors.
+
+  Copyright 2025-present Serhii Vecherenko
+  Source: https://github.com/SDSLeon/lightcode
+  Exact upstream commit recorded by this Syn shell-F0 working tree:
+    040907a1230d22941c2718aeabce7aa3c7b7d8f4
+
+The original Work is licensed under the Apache License, Version 2.0.
+A copy of that License is in the LICENSE file of this tree. This NOTICE
+file is provided for informational purposes only and does not modify
+the License.
+
+This working tree is a local Syn shell-adoption F0 derivative of the
+upstream Work. F0 additions are limited to this NOTICE and
+documentation/harness records under docs/harness/. The upstream LICENSE
+file is retained unmodified. No Syn product branding replacement, no
+renderer or runtime source change, and no published fork remote are
+part of F0.
+
+"Poracode", "Pora", "Lightcode", and related names and marks are
+trademarks of their respective owners. The Apache License does not
+grant permission to use those names as Syn product branding.
