@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "leaf": "F0A01-source-ingress-and-build-baseline",
+  "stage": "shell-F0",
+  "status": "AWAITING_INDEPENDENT_ACCEPTANCE",
+  "recordedAt": "2026-08-17T16:09:33+08:00",
+  "host": {
+    "uname": "Linux DESKTOP-FRK8K62 6.18.33.2-microsoft-standard-WSL2",
+    "display": ":0",
+    "wayland": "wayland-0"
+  },
+  "upstream": {
+    "url": "https://github.com/SDSLeon/lightcode.git",
+    "exactSha": "040907a1230d22941c2718aeabce7aa3c7b7d8f4",
+    "subject": "fix(codex-settings): use pill styling for window labels"
+  },
+  "implementationCommit": "aec3fe152bfc8ad437120e92a55f4b4d87bc5eab",
+  "evidenceCommit": "THIS_FILE_INTRODUCING_COMMIT",
+  "origin": {
+    "url": "https://github.com/SDSLeon/lightcode.git",
+    "rewritten": false,
+    "pushed": false
+  },
+  "toolchain": {
+    "node": "v24.19.0",
+    "nodePath": "/home/synadmin/.local/share/node-v24.19.0-linux-x64/bin/node",
+    "pnpm": "11.19.0",
+    "electronPackage": "43.1.0",
+    "electronBinaryVersion": "v43.1.0",
+    "defaultPathNode": "v22.23.2",
+    "defaultPathNodeUsed": false
+  },
+  "checks": {
+    "upstreamShaIsAncestor": "PASS",
+    "gitDiffCheck": "PASS",
+    "pnpmInstallFrozenLockfile": "PASS_AFTER_RETRY",
+    "pnpmBuild": "PASS",
+    "pnpmTypecheck": "PASS",
+    "electronVersionOnly": "PASS",
+    "electronAppWindow": "NOT_EXECUTED",
+    "serverOrRelay": "NOT_EXECUTED",
+    "distOrWindowsOrMobile": "NOT_EXECUTED",
+    "realAccountsProvidersPairing": "NOT_EXECUTED"
+  },
+  "buildArtifacts": {
+    "gitignored": true,
+    "distFiles": 1806,
+    "distBytes": 102437891,
+    "files": [
+      {
+        "path": "dist/main/main.cjs",
+        "bytes": 1044063,
+        "sha256": "43d5275d0d3a2fd0691b312c62b7300cb59b400e74e973a007fcdfd4f3a7fdf1"
+      },
+      {
+        "path": "dist/main/preload.cjs",
+        "bytes": 163917,
+        "sha256": "9be65d279b99efaeffe7c117045efaf0a3fe7b928ba6cea125733cd245ba3811"
+      },
+      {
+        "path": "dist/main/supervisor.cjs",
+        "bytes": 1237620,
+        "sha256": "ee9751dc2711f60109a1bf2bcf30e6def3b025316583a99369c84afb95211a94"
+      },
+      {
+        "path": "dist/main/server.cjs",
+        "bytes": 473889,
+        "sha256": "679b3bcc9d3c2c638492dcb5d38533cba6db35c65fad22bce59196e1f67e7517"
+      },
+      {
+        "path": "dist/main/relay.cjs",
+        "bytes": 81495,
+        "sha256": "0d5ad03e7adedda2e51f6c0f17bec3ac4b72800f9a19334ab9273c241acb24cf"
+      },
+      {
+        "path": "dist/main/mcpProbeWorker.mjs",
+        "bytes": 752706,
+        "sha256": "9c791244b789419fdc396d47457216a018642efb7c55a41ff76e5a6f67112148"
+      },
+      {
+        "path": "dist/main/mcpToolFilterWorker.mjs",
+        "bytes": 644842,
+        "sha256": "0e3118fdb0731d1e3d4636f544787bb32a88cae906a2349f6637240a27033894"
+      },
+      {
+        "path": "dist/main/cursorSdkWorker.mjs",
+        "bytes": 162009,
+        "sha256": "c5e20d26ec493f4ff9465361b4bd0c67b7c35a9ac173f706d2a98180e0096fc1"
+      },
+      {
+        "path": "dist/renderer/index.html",
+        "bytes": 4903,
+        "sha256": "342a82ad7efed0aaf78120fa6a7ca1694b56aedf94c310c4ea62840c5672a46f"
+      }
+    ]
+  },
+  "negativeClaims": [
+    "F0_not_independently_accepted",
+    "F1_not_started",
+    "M5_not_passed",
+    "stage-14_not_closed",
+    "stage-15_not_active",
+    "F2_not_authorized",
+    "no_gui_run_evidence",
+    "no_windows_packaged_build",
+    "no_remote_relay_listen"
+  ]
+}
