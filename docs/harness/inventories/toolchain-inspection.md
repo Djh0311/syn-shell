@@ -3,8 +3,13 @@
 Inspection date: 2026-08-17. Host: WSL2
 `Linux DESKTOP-FRK8K62 6.18.33.2-microsoft-standard-WSL2`.
 
-These are **inspection facts**, not executed build/typecheck results.
-Executed check results belong in the candidate-bound evidence report.
+These are **inspection facts** captured before the evidence commit.
+Executed check results belong in the candidate-bound evidence report
+`docs/harness/reports/F0A01-source-ingress-and-build-baseline.md`
+and `docs/harness/reports/F0A01-build-baseline-receipt.json`.
+That later execution used Node v24.19.0 off PATH and recorded
+`pnpm run build` PASS and `pnpm run typecheck` PASS. It does not
+rewrite the table below, which remains the PATH inspection snapshot.
 
 ## Observed on PATH
 
