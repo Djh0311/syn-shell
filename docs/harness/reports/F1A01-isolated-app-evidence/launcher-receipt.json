@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "pid": 2029348,
+  "waitMs": 25000,
+  "elapsedMs": 7388,
+  "cdpPort": 9333,
+  "cdpPage": {
+    "title": "index.html",
+    "url": "file:///home/synadmin/workspace/syn-shell/dist/renderer/index.html",
+    "type": "page"
+  },
+  "screenshotPath": "/home/synadmin/workspace/syn-shell/docs/harness/reports/F1A01-isolated-app-evidence/window.png",
+  "shotError": null,
+  "childExit": "0",
+  "isolated": {
+    "home": "/home/synadmin/workspace/syn-shell/.f1-isolated/home",
+    "baseDir": "/home/synadmin/workspace/syn-shell/.f1-isolated/app-data"
+  },
+  "env": {
+    "PORACODE_BASE_DIR": "/home/synadmin/workspace/syn-shell/.f1-isolated/app-data",
+    "POSTHOG_ENABLED": "0",
+    "SENTRY_DSN": "",
+    "PORACODE_CDP_PORT": "9333"
+  }
+}

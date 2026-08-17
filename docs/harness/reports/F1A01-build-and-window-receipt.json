@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "leaf": "F1A01-brand-and-style-baseline",
+  "stage": "shell-F1",
+  "status": "AWAITING_INDEPENDENT_ACCEPTANCE",
+  "recordedAt": "2026-08-17T16:38:00+08:00",
+  "upstreamFrozenSha": "040907a1230d22941c2718aeabce7aa3c7b7d8f4",
+  "toolchain": {
+    "node": "v24.19.0",
+    "pnpm": "11.19.0"
+  },
+  "checks": {
+    "typecheck": "PASS",
+    "build": "PASS",
+    "targetedVitest": "PASS",
+    "isolatedElectronWindow": "PASS",
+    "cdpScreenshot": "PASS",
+    "serverOrRelay": "NOT_EXECUTED",
+    "windowsPackaged": "NOT_EXECUTED",
+    "realAccountsProviders": "NOT_EXECUTED"
+  },
+  "window": {
+    "capture": "cdp Page.captureScreenshot",
+    "path": "docs/harness/reports/F1A01-isolated-app-evidence/window.png",
+    "bytes": 122762,
+    "sha256": "304e1fb331d36a64946cc6f8c503650ea17dc42de22cae5296c3b2406ca9e782",
+    "width": 1460,
+    "height": 920,
+    "observed": {
+      "paper": "#f3f0ea",
+      "ink": "#1c1f24",
+      "teal": "#2a6b5e",
+      "cdpUrl": "file:///home/synadmin/workspace/syn-shell/dist/renderer/index.html"
+    }
+  },
+  "launcher": {
+    "ok": true,
+    "pid": 2029348,
+    "waitMs": 25000,
+    "elapsedMs": 7388,
+    "cdpPort": 9333,
+    "cdpPage": {
+      "title": "index.html",
+      "url": "file:///home/synadmin/workspace/syn-shell/dist/renderer/index.html",
+      "type": "page"
+    },
+    "screenshotPath": "/home/synadmin/workspace/syn-shell/docs/harness/reports/F1A01-isolated-app-evidence/window.png",
+    "shotError": null,
+    "childExit": "0",
+    "isolated": {
+      "home": "/home/synadmin/workspace/syn-shell/.f1-isolated/home",
+      "baseDir": "/home/synadmin/workspace/syn-shell/.f1-isolated/app-data"
+    },
+    "env": {
+      "PORACODE_BASE_DIR": "/home/synadmin/workspace/syn-shell/.f1-isolated/app-data",
+      "POSTHOG_ENABLED": "0",
+      "SENTRY_DSN": "",
+      "PORACODE_CDP_PORT": "9333"
+    }
+  },
+  "negativeClaims": [
+    "F1_not_independently_accepted",
+    "F2_not_started",
+    "M5_not_passed",
+    "no_packaged_release",
+    "compatibility_ids_unmigrated"
+  ],
+  "implementationCommit": "b3dcdcb333462d5b0545207ec50cd8e84e50893c",
+  "evidenceCommit": "THIS_FILE_INTRODUCING_COMMIT"
+}
