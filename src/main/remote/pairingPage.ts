@@ -110,7 +110,7 @@ export function buildLocalPairingPageHtml(input: { readonly httpBaseUrl: string 
     body: `  <div class="app">
     <main>
       <h1>${productNameFor(resolvePoracodeChannel())}</h1>
-      <p>The mobile web app bundle is not available from this desktop build. Rebuild Poracode so <span class="inline-code">mobile.html</span> is included in the renderer output, then open the pairing link again.</p>
+      <p>The mobile web app bundle is not available from this desktop build. Rebuild Syn so <span class="inline-code">mobile.html</span> is included in the renderer output, then open the pairing link again.</p>
       <p>Desktop endpoint</p>
       <code class="endpoint" id="endpoint"></code>
     </main>
@@ -381,36 +381,31 @@ export function buildLocalPairingServiceWorkerJs(
 // static/standalone icons). The tile is approximated with a rounded rect rather
 // than the masters' squircle path — at favicon and home-screen sizes the two
 // are indistinguishable, and it keeps this inline copy readable.
-const PAIRING_ICON_GLYPH = `  <path fill-rule="evenodd" fill="__GLYPH__"
-    d="M352,300 H556 A152,152 0 0 1 556,604 H472 V730 H352 Z
-       M472,392 H548 A60,60 0 0 1 548,512 H472 Z"/>
-  <circle cx="636" cy="694" r="46" fill="#8B7BFF"/>`;
+const PAIRING_ICON_GLYPH = `  <circle cx="512" cy="512" r="280" fill="__GLYPH__"/>
+  <path fill="__PAPER__" d="M368 400c0-70 64-116 156-116 86 0 148 40 164 108h-108c-10-26-32-42-60-42-36 0-56 18-56 44 0 24 16 38 56 50l72 20c78 22 116 66 116 138 0 84-70 140-176 140-98 0-166-48-182-124h112c12 32 38 52 74 52 42 0 66-20 66-50 0-26-16-40-58-52l-76-22c-74-20-110-64-110-146z"/>`;
 
 const PAIRING_ICON_TILE: Record<
   PoracodeChannel,
-  { readonly fill: string; readonly glyph: string }
+  { readonly fill: string; readonly glyph: string; readonly paper: string }
 > = {
-  stable: { fill: "#0E0E14", glyph: "#EAF0FB" },
-  // Matches branding/assets/poracode-icon-nightly.svg's teal gradient tile.
-  nightly: { fill: "url(#nightlyTile)", glyph: "#0B1220" },
+  stable: { fill: "#f3f0ea", glyph: "#2a6b5e", paper: "#f3f0ea" },
+  nightly: { fill: "#ebe5d4", glyph: "#1b4f45", paper: "#f3f0ea" },
 };
 
-const NIGHTLY_TILE_DEFS = `  <defs>
-    <linearGradient id="nightlyTile" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#3BE0DA"/>
-      <stop offset="1" stop-color="#12A6B8"/>
-    </linearGradient>
-  </defs>
-`;
+const NIGHTLY_TILE_DEFS = "";
 
 export function buildLocalPairingIconSvg(
   channel: PoracodeChannel = resolvePoracodeChannel(),
 ): string {
   const tile = PAIRING_ICON_TILE[channel];
   const defs = channel === "nightly" ? NIGHTLY_TILE_DEFS : "";
+  const glyph = PAIRING_ICON_GLYPH.replaceAll("__GLYPH__", tile.glyph).replaceAll(
+    "__PAPER__",
+    tile.paper,
+  );
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="${productNameFor(channel)}">
-${defs}  <rect width="1024" height="1024" rx="232" fill="${tile.fill}"/>
-${PAIRING_ICON_GLYPH.replace("__GLYPH__", tile.glyph)}
+${defs}  <rect width="1024" height="1024" rx="224" fill="${tile.fill}"/>
+${glyph}
 </svg>
 `;
 }

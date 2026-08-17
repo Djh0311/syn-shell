@@ -15,7 +15,17 @@
 }
 
 :root {
-  --poracode-modal-radius: 0.7rem;
+  --poracode-modal-radius: 12px;
+  /* Syn paper-ink anchors (F1). Compatibility name --poracode-modal-radius
+     stays so existing selectors keep working. */
+  --syn-paper: #f3f0ea;
+  --syn-panel: #faf8f4;
+  --syn-shell: #ebe5d4;
+  --syn-ink: #1c1f24;
+  --syn-accent: #2a6b5e;
+  --font-sans: "Geist", "Liberation Sans", "Helvetica Neue", system-ui, sans-serif;
+  --font-serif: "Liberation Serif", "DejaVu Serif", "Songti SC", "STSong", Georgia, serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
 .modal__dialog:not(.modal__dialog--cover):not(.modal__dialog--full),
@@ -1003,92 +1013,70 @@
   .light,
   [data-theme="light"] {
     color-scheme: light;
-    --background: oklch(0.96 0.004 286);
-    --foreground: oklch(0.21 0.006 286);
-    --surface: oklch(0.985 0.002 286);
-    --surface-secondary: oklch(0.955 0.003 286);
-    --surface-tertiary: oklch(0.94 0.003 286);
-    --overlay: oklch(0.99 0.002 286);
-    --muted: oklch(0.52 0.01 286);
-    --scrollbar: oklch(0.78 0.01 286);
-    /* Neutral fill behind secondary/tertiary buttons, selects, chips, badges,
-       toggle/checkbox/radio controls. Stepped darker than HeroUI's stock
-       near-white default (~0.94) so these controls separate from the panel in
-       light themes (~1.35:1 vs page) instead of vanishing into it. */
-    --default: oklch(0.86 0.004 286);
-    --accent: #5f6cd9;
-    --accent-foreground: var(--snow);
-    --success: oklch(0.45 0.16 150);
-    --success-foreground: var(--snow);
-    --warning: oklch(0.5 0.14 78);
-    --warning-foreground: var(--snow);
-    --danger: oklch(0.48 0.2 25);
-    --danger-foreground: var(--snow);
-    --pr-merged: oklch(0.5 0.18 292);
-    --git-branch-tone: oklch(0.5 0.13 265);
-    --field-background: oklch(0.975 0.002 286);
-    --field-placeholder: oklch(0.55 0.01 286);
-    --field-border: oklch(0.84 0.006 286 / 0.7);
-    --segment: oklch(0.975 0.002 286);
-    --border: oklch(0.84 0.006 286 / 0.7);
-    --separator: oklch(0.88 0.004 286 / 0.9);
+    --background: #f3f0ea;
+    --foreground: #1c1f24;
+    --surface: #faf8f4;
+    --surface-secondary: #f0ede6;
+    --surface-tertiary: #ede9e1;
+    --overlay: #fbfcf8;
+    --muted: #8a8a85;
+    --scrollbar: #b6b3a8;
+    --default: #e8e2d4;
+    --accent: #2a6b5e;
+    --accent-foreground: #faf8f4;
+    --success: #2a6b5e;
+    --success-foreground: #faf8f4;
+    --warning: #8a4010;
+    --warning-foreground: #fff0e0;
+    --danger: #a14242;
+    --danger-foreground: #fdf0f0;
+    --pr-merged: #546845;
+    --git-branch-tone: #1a5c8a;
+    --field-background: #fbfcf8;
+    --field-placeholder: #8a8a85;
+    --field-border: rgba(28, 31, 36, 0.18);
+    --segment: #faf8f4;
+    --border: #c8c2b4;
+    --separator: rgba(28, 31, 36, 0.1);
 
     /* App-specific */
-    --sidebar-background: oklch(0.945 0.004 286);
-    --content-background: oklch(0.975 0.003 286);
+    --sidebar-background: #ebe5d4;
+    --content-background: #f3f0ea;
     --window-header-background: var(--sidebar-background);
-    --composer-surface: oklch(0.982 0.002 286);
+    --composer-surface: #faf8f4;
   }
 
   .dark,
   [data-theme="dark"] {
     color-scheme: dark;
-    /* Poracode "moonlight" — dark/cool surfaces, indigo accent. */
-    --background: #070709;
-    /* Primary text is a neutral off-white (no blue/violet chroma) so active
-       rows and chat prose read clean and "clear" like the Poracode Legacy
-       theme. The moonlight coolness lives in the surfaces/accent, not the
-       text — a tinted foreground made active text look violet. */
-    --foreground: #fafafa;
-    --surface: #0e0e14;
-    --surface-secondary: #1a1a1e;
-    /* Matches --composer-surface so chat bubbles (user message) and the
-       composer read as one surface. */
-    --surface-tertiary: #17171d;
-    /* Floating chrome (modals, menus, popovers, tooltips) sits just above the
-       panel surfaces. Fields/controls are lighter than this, so they read as
-       raised cards on overlays instead of blending into them. */
-    --overlay: #121216;
-    /* Neutral cool-grey for secondary text — deliberately low chroma so it
-       reads as grey (not the old blue/violet cast). Kept a step below the
-       bright foreground so idle/secondary rows recede clearly from active
-       (foreground) ones. */
-    --muted: oklch(0.7 0.01 255);
-    --scrollbar: #3a3a48;
-    --default: #242429;
-    --accent: #8892ef;
-    --accent-foreground: #0a0a12;
-    --danger: oklch(0.64 0.2 24.63);
-    --danger-foreground: var(--snow);
-    --field-background: #18181b;
-    --field-placeholder: #6b6b7b;
-    --field-border: oklch(0.34 0.006 286 / 0.85);
-    --segment: #2e2f33;
-    --border: oklch(0.31 0.006 286 / 0.9);
-    --separator: oklch(0.3 0.006 286 / 0.85);
-    /* Brighter selected-row wash on dark so the active thread/list item reads
-       as a clearer, whiter highlight, well separated from the dimmed idle
-       rows (base is 11%). */
-    --row-active: color-mix(in oklab, var(--foreground) 20%, transparent);
+    /* Syn-derived ink paper — same family as the light rice-paper theme. */
+    --background: #1c1f24;
+    --foreground: #f3f0ea;
+    --surface: #24282e;
+    --surface-secondary: #2c3138;
+    --surface-tertiary: #333840;
+    --overlay: #2a2e34;
+    --muted: #b6b3a8;
+    --scrollbar: #4a4d54;
+    --default: #333840;
+    --accent: #7eb6aa;
+    --accent-foreground: #1c1f24;
+    --danger: #c46a6a;
+    --danger-foreground: #1c1f24;
+    --field-background: #2c3138;
+    --field-placeholder: #8a8a85;
+    --field-border: rgba(243, 240, 234, 0.16);
+    --segment: #2c3138;
+    --border: #3d4248;
+    --separator: rgba(243, 240, 234, 0.1);
+    --row-active: color-mix(in oklab, var(--foreground) 16%, transparent);
 
     /* App-specific */
-    --sidebar-background: #0e0e14;
-    --content-background: #0b0b11;
-    /* Dark surfaces read muddier through heavy blur, so lean more on the theme
-       color (higher alpha = less transparent) than the light default above. */
+    --sidebar-background: #1a1d22;
+    --content-background: #181b20;
     --sidebar-glass-tint: color-mix(in oklab, var(--content-background) 65%, transparent);
     --window-header-background: var(--sidebar-background);
-    --composer-surface: #17171d;
+    --composer-surface: #24282e;
   }
 
   * {
@@ -1170,10 +1158,16 @@ body,
 }
 
 body {
-  font-family: "Geist", "Inter", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
-  background: var(--background);
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  background-image: radial-gradient(circle at 12% 8%, rgba(155, 125, 74, 0.1), transparent 28%);
   color: var(--foreground);
   overflow: hidden;
+}
+
+html.dark body,
+html[data-theme="dark"] body {
+  background-image: radial-gradient(circle at 12% 8%, rgba(126, 182, 170, 0.08), transparent 30%);
 }
 
 html[data-window-kind="quickComposer"],

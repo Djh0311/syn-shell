@@ -594,7 +594,7 @@ export type SharedSettingsInput = Omit<
 >;
 
 export const defaultSharedSettings: SharedSettings = {
-  themeMode: "dark",
+  themeMode: "light",
   themePreset: "default",
   locale: "system",
   gitTextLanguage: "en",

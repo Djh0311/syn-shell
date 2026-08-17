@@ -58,5 +58,8 @@ Not allowed to touch:
 
 ## Leaves
 
-- [ ] F0A01 source-ingress and build-baseline (`AWAITING_INDEPENDENT_ACCEPTANCE` after evidence)
+- [ ] F0A01 source-ingress and build-baseline (`AWAITING_INDEPENDENT_ACCEPTANCE`; 2026-08-17 user pre-check passed, not a closeout)
 - [ ] Independent acceptance (not this leaf, not this stage self-close)
+
+F1 was authorized to start in parallel after the user pre-check. This stage
+does not self-close.

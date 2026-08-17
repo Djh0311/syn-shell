@@ -73,8 +73,9 @@ describe("PWA channel icons", () => {
   });
 
   it("draws the nightly pairing icon on the teal tile", () => {
-    expect(buildLocalPairingIconSvg("nightly")).toContain("#3BE0DA");
-    expect(buildLocalPairingIconSvg("stable")).not.toContain("#3BE0DA");
+    expect(buildLocalPairingIconSvg("nightly")).toContain("#1b4f45");
+    expect(buildLocalPairingIconSvg("stable")).toContain("#2a6b5e");
+    expect(buildLocalPairingIconSvg("stable")).not.toContain("#1b4f45");
   });
 
   it.each(PORACODE_CHANNELS)("resolves the %s worker's notification icon", (channel) => {

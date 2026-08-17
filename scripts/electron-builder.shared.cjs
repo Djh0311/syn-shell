@@ -19,7 +19,7 @@ function normalizeChannel(value) {
 }
 
 function productNameFor(channel) {
-  return channel === "nightly" ? "Poracode Nightly" : "Poracode";
+  return channel === "nightly" ? "Syn Nightly" : "Syn";
 }
 
 function appIdFor(channel) {
@@ -35,7 +35,7 @@ function updaterChannelFor(channel) {
 }
 
 function artifactPrefixFor(channel) {
-  return channel === "nightly" ? "Poracode-Nightly" : "Poracode";
+  return channel === "nightly" ? "Syn-Nightly" : "Syn";
 }
 
 /**
@@ -43,7 +43,7 @@ function artifactPrefixFor(channel) {
  * executable name: it moves the old bundle away, then tries to spawn its
  * relaunch helper from the path it just removed. Keep updater ZIPs on the
  * pre-rebrand executable name so both Lightcode and already-migrated Poracode
- * installs update in place. DMGs remain fully Poracode-branded.
+ * installs update in place. DMGs use the Syn visible name.
  */
 function macExecutableNameFor(channel, artifactKind) {
   if (artifactKind === "updater") {

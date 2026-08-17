@@ -21,3 +21,10 @@ part of F0.
 "Poracode", "Pora", "Lightcode", and related names and marks are
 trademarks of their respective owners. The Apache License does not
 grant permission to use those names as Syn product branding.
+
+Subsequent Syn shell-adoption F1 modifications in this tree replace the
+visible Poracode product name, wordmark, default theme palette, and
+desktop icons with Syn paper-ink branding. On-disk and on-wire
+compatibility identifiers from the original Work are retained. See
+docs/harness/inventories/syn-style-tokens.md and
+docs/harness/inventories/poracode-brand-replacement.md.

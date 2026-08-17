@@ -44,3 +44,6 @@ website/out/
 
 .vercel
 .env*
+
+# F1 isolated Electron scratch (not evidence)
+.f1-isolated/

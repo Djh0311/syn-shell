@@ -125,20 +125,20 @@ function baseCommands(): AppCommand[] {
     {
       id: "palette.open",
       title: msg`Open Command Palette`,
-      group: "Poracode",
+      group: "Syn",
       run: () => useCommandPaletteStore.getState().open(),
     },
     {
       id: "settings.open",
       title: msg`Open Settings`,
-      group: "Poracode",
+      group: "Syn",
       run: openSettings,
     },
     {
       id: "changelog.open",
       title: msg`What's New`,
       subtitle: msg`View the changelog`,
-      group: "Poracode",
+      group: "Syn",
       keywords: ["changelog", "release notes", "what's new", "updates"],
       run: openChangelogSettings,
     },
@@ -146,7 +146,7 @@ function baseCommands(): AppCommand[] {
       id: "find.open",
       title: msg`Find`,
       subtitle: msg`Search the current view`,
-      group: "Poracode",
+      group: "Syn",
       keywords: ["find", "search", "filter"],
       run: openFindForActiveSurface,
     },
@@ -154,7 +154,7 @@ function baseCommands(): AppCommand[] {
       id: "sidebar.toggle",
       title: msg`Toggle sidebar`,
       subtitle: msg`Show or hide the sidebar`,
-      group: "Poracode",
+      group: "Syn",
       run: toggleSidebar,
     },
     {
@@ -383,7 +383,7 @@ function baseCommands(): AppCommand[] {
       id: "tab.next",
       title: msg`Next tab`,
       subtitle: msg`Switch to the next tab`,
-      group: "Poracode",
+      group: "Syn",
       // Context-aware tab switching: cycles whichever surface holds focus — the
       // editor tab strip or the terminal tab strip. thread.next/previous own the
       // same chords elsewhere but stand down inside the editor/terminal (see
@@ -395,7 +395,7 @@ function baseCommands(): AppCommand[] {
       id: "tab.previous",
       title: msg`Previous tab`,
       subtitle: msg`Switch to the previous tab`,
-      group: "Poracode",
+      group: "Syn",
       when: "editorFocus || terminalFocus",
       run: () => switchFocusedSurfaceTab("previous"),
     },

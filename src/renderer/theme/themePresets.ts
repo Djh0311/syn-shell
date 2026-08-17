@@ -33,33 +33,31 @@ export interface AppThemePreset {
 export const DEFAULT_THEME_ID = "default";
 
 export const THEME_SPECS: AppThemeSpec[] = [
-  // Poracode base. Mirrors the `.light` / `.dark` values in styles.css and is
-  // used only for the gallery preview — at runtime the base theme clears all
-  // overrides so styles.css stays the source of truth (see applyAppTheme).
+  // Syn paper-ink base. Mirrors the `.light` / `.dark` values in styles.css
+  // and is used only for the gallery preview — at runtime the base theme
+  // clears all overrides so styles.css stays the source of truth.
   {
     id: DEFAULT_THEME_ID,
-    label: "Poracode",
-    // sRGB hex of the styles.css oklch values (anchors must be hex so muted can
-    // be contrast-derived). Preview-only — runtime clears overrides for default.
+    label: "Syn",
     light: {
-      bg: "#f1f1f4",
-      surface: "#fafafb",
-      fg: "#18181b",
-      accent: "#5f6cd9",
-      accentFg: "#ffffff",
-      border: "#cacace",
-      sidebar: "#ececef",
-      content: "#f6f6f9",
+      bg: "#f3f0ea",
+      surface: "#faf8f4",
+      fg: "#1c1f24",
+      accent: "#2a6b5e",
+      accentFg: "#faf8f4",
+      border: "#c8c2b4",
+      sidebar: "#ebe5d4",
+      content: "#f3f0ea",
     },
     dark: {
-      bg: "#070709",
-      surface: "#0e0e14",
-      fg: "#fafafa",
-      accent: "#8892ef",
-      accentFg: "#0a0a12",
-      border: "#24242e",
-      sidebar: "#0e0e14",
-      content: "#0b0b11",
+      bg: "#1c1f24",
+      surface: "#24282e",
+      fg: "#f3f0ea",
+      accent: "#7eb6aa",
+      accentFg: "#1c1f24",
+      border: "#3d4248",
+      sidebar: "#1a1d22",
+      content: "#181b20",
     },
   },
 

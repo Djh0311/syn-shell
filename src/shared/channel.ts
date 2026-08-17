@@ -13,12 +13,12 @@ export function resolvePoracodeChannel(): PoracodeChannel {
 }
 
 export function productNameFor(channel: PoracodeChannel): string {
-  return channel === "nightly" ? "Poracode Nightly" : "Poracode";
+  return channel === "nightly" ? "Syn Nightly" : "Syn";
 }
 
 export function appIdFor(channel: PoracodeChannel): string {
-  // Keep the pre-rebrand install identity so Poracode upgrades the existing
-  // Lightcode app and retains OS-owned credentials, permissions, and metadata.
+  // Keep the pre-rebrand install identity so already-installed Lightcode/Poracode trees keep
+  // the same OS identity (F1 does not migrate appId) and retains OS-owned credentials, permissions, and metadata.
   return channel === "nightly" ? "com.lightcode.app.nightly" : "com.lightcode.app";
 }
 
@@ -31,5 +31,5 @@ export function updaterChannelFor(channel: PoracodeChannel): string | undefined 
 }
 
 export function artifactPrefixFor(channel: PoracodeChannel): string {
-  return channel === "nightly" ? "Poracode-Nightly" : "Poracode";
+  return channel === "nightly" ? "Syn-Nightly" : "Syn";
 }
