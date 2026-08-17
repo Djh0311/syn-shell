@@ -42,14 +42,19 @@ No per-page restyle. No F2 bridge.
 
 Executed on WSL2 `DESKTOP-FRK8K62` with Node v24.19.0 + pnpm 11.19.0.
 
-| Check                                                                                           | Result                                                                |
-| ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| Targeted vitest (channel, theme presets, pairing brand, RootLayout brand)                       | PASS after one manifest assertion update                              |
-| `pnpm run typecheck`                                                                            | PASS                                                                  |
-| `pnpm run build`                                                                                | PASS                                                                  |
-| Isolated Electron (`PORACODE_BASE_DIR` + scratch HOME, `POSTHOG_ENABLED=0`, empty `SENTRY_DSN`) | PASS — CDP title first `Syn`, renderer URL `dist/renderer/index.html` |
-| CDP screenshot `window.png`                                                                     | PASS — 1460×920, paper `#f3f0ea`, ink `#1c1f24`, teal `#2a6b5e`       |
-| `pnpm run server` / `relay` / dist / real accounts                                              | **NOT_EXECUTED**                                                      |
+| Check                                                                                           | Result                                                                                      |
+| ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Targeted vitest (channel, theme presets, pairing brand, RootLayout brand)                       | PASS after one manifest assertion update                                                    |
+| `pnpm run typecheck`                                                                            | PASS                                                                                        |
+| `pnpm run build`                                                                                | PASS                                                                                        |
+| Isolated Electron (`PORACODE_BASE_DIR` + scratch HOME, `POSTHOG_ENABLED=0`, empty `SENTRY_DSN`) | PASS — launcher CDP page target title `index.html`, renderer URL `dist/renderer/index.html` |
+| CDP screenshot `window.png`                                                                     | PASS — 1460×920, visible Syn mark, paper `#f3f0ea`, ink `#1c1f24`, teal `#2a6b5e`           |
+| `pnpm run server` / `relay` / dist / real accounts                                              | **NOT_EXECUTED**                                                                            |
+
+The isolated screenshot visibly shows Syn. The CDP page target title
+recorded in `docs/harness/reports/F1A01-isolated-app-evidence/launcher-receipt.json`
+is `index.html`. That historical receipt is not rewritten. The earlier
+wording that the CDP title was Syn is withdrawn.
 
 Isolated launcher receipt:
 `docs/harness/reports/F1A01-isolated-app-evidence/launcher-receipt.json`
@@ -64,10 +69,12 @@ Windows packaged build and mobile were not run.
 
 ## Carrier
 
-- Implementation commit: the local commit that introduces the F1 source
-  and harness (not this report)
-- Evidence commit: the commit that adds this file, the receipt JSON, and
-  `window.png`
+- Implementation commit: `3e9c6600e3606d4ada04b277c8caf9eb8bab4397`
+  (F1R01 catalog + scope correction). Rejected F1 implementation
+  `b3dcdcb333462d5b0545207ec50cd8e84e50893c` remains an ancestor.
+- Evidence commit: `2c0219850c144b147f930a40c2841a991a411dfb` introduced
+  this report, the receipt JSON, and `window.png`. This commit only
+  corrects the CDP-title wording and rebinds `implementationCommit`.
 - No push. Origin remains `https://github.com/SDSLeon/lightcode.git`
 
 ## Negative claims (remain true)
