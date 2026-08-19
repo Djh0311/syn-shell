@@ -27,6 +27,8 @@ if (!existsSync(coreBinary)) {
 const cdpPortBase = Number(process.env.PORACODE_CDP_PORT || 9334);
 const waitMs = Number(process.env.F2_WINDOW_WAIT_MS || 45000);
 const paintMs = Number(process.env.F2_PAINT_WAIT_MS || 4000);
+const cdpFetchTimeoutMs = positiveInteger(process.env.F2_CDP_FETCH_TIMEOUT_MS, 3000);
+const cdpFetchRetryLimit = positiveInteger(process.env.F2_CDP_FETCH_RETRY_LIMIT, 5);
 const electronBin = join(root, "node_modules/electron/dist/electron");
 if (!existsSync(electronBin)) {
   console.error("electron binary missing");
@@ -40,6 +42,15 @@ const indexSeedPath = join(seedsDir, "index-seed.json");
 const tasksSeedPath = join(seedsDir, "tasks-seed.md");
 const planPath = join(scratch, "probe-plan.json");
 const timeline = [];
+
+process.on("uncaughtException", (error) => {
+  writeFailure("uncaught smoke exception", { error: errorDetails(error) });
+  process.exit(1);
+});
+process.on("unhandledRejection", (reason) => {
+  writeFailure("unhandled smoke rejection", { error: errorDetails(reason) });
+  process.exit(1);
+});
 
 function mark(event, extra = {}) {
   timeline.push({ at: new Date().toISOString(), ms: Date.now(), event, ...extra });
@@ -109,26 +120,47 @@ function writeProbePlan(generation, register, externalRefs) {
 }
 
 async function listTargets(cdpPort) {
-  const res = await fetch(`http://127.0.0.1:${cdpPort}/json/list`);
-  if (!res.ok) throw new Error(`cdp list ${res.status}`);
-  return res.json();
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), cdpFetchTimeoutMs);
+  try {
+    const res = await fetch(`http://127.0.0.1:${cdpPort}/json/list`, {
+      signal: controller.signal,
+    });
+    if (!res.ok) throw new Error(`cdp list ${res.status}`);
+    return res.json();
+  } catch (error) {
+    if (error?.name === "AbortError") {
+      throw new Error(`cdp list timeout after ${cdpFetchTimeoutMs}ms`, { cause: error });
+    }
+    throw error;
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 async function waitForPage(cdpPort) {
   const deadline = Date.now() + waitMs;
   let lastErr = "not-tried";
+  let fetchFailures = 0;
   while (Date.now() < deadline) {
     try {
       const targets = await listTargets(cdpPort);
+      fetchFailures = 0;
       const page = targets.find(
         (t) => t.type === "page" && typeof t.webSocketDebuggerUrl === "string" && t.url,
       );
       if (page) return { targets, page };
       lastErr = `no page yet: ${JSON.stringify(targets.map((t) => t.type))}`;
     } catch (error) {
+      fetchFailures += 1;
       lastErr = error instanceof Error ? error.message : String(error);
+      if (fetchFailures >= cdpFetchRetryLimit) {
+        throw new Error(`cdp page fetch retry limit ${cdpFetchRetryLimit} exceeded: ${lastErr}`, {
+          cause: error,
+        });
+      }
     }
-    await new Promise((r) => setTimeout(r, 400));
+    await new Promise((r) => setTimeout(r, Math.min(400, Math.max(1, deadline - Date.now()))));
   }
   throw new Error(`cdp page not ready: ${lastErr}`);
 }
@@ -319,12 +351,20 @@ mark("scratch-prepared", {
 });
 
 const gen1 = await runGeneration(1, register, externalRefs);
+if (gen1.shotError) {
+  writeFailure("generation-1 page or screenshot probe failed", { gen1 });
+  process.exit(1);
+}
 if (!gen1.ready?.ok) {
   writeFailure("generation-1 probe failed", { gen1 });
   process.exit(1);
 }
 
 const gen2 = await runGeneration(2, register, externalRefs);
+if (gen2.shotError) {
+  writeFailure("generation-2 page or screenshot probe failed", { gen1, gen2 });
+  process.exit(1);
+}
 if (!gen2.ready?.ok) {
   writeFailure("generation-2 probe failed", { gen1, gen2 });
   process.exit(1);
@@ -382,13 +422,34 @@ function stripLogs(generation) {
 }
 
 function writeFailure(message, extra) {
-  const failureReceipt = { ok: false, message, ...extra, timeline };
+  const failureReceipt = {
+    ok: false,
+    receipt_kind: "failure",
+    message,
+    cdp_fetch_timeout_ms: cdpFetchTimeoutMs,
+    cdp_fetch_retry_limit: cdpFetchRetryLimit,
+    ...extra,
+    timeline,
+  };
   mkdirSync(evidenceDir, { recursive: true });
   writeFileSync(
     join(evidenceDir, "launcher-receipt.json"),
     `${JSON.stringify(failureReceipt, null, 2)}\n`,
   );
+  writeFileSync(
+    join(evidenceDir, "failure-receipt.json"),
+    `${JSON.stringify(failureReceipt, null, 2)}\n`,
+  );
   writeFileSync(join(evidenceDir, "timeline.json"), `${JSON.stringify(timeline, null, 2)}\n`);
   console.error(message);
   console.log(JSON.stringify(failureReceipt, null, 2));
+}
+
+function errorDetails(error) {
+  return error instanceof Error ? error.message : String(error);
+}
+
+function positiveInteger(value, fallback) {
+  const parsed = Number(value);
+  return Number.isInteger(parsed) && parsed > 0 ? parsed : fallback;
 }
