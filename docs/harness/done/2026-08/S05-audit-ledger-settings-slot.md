@@ -44,9 +44,17 @@ protected supervisor/backend paths, push, or S06 implementation.
 
 ## Candidate
 
-- Syn core bridge/freeze: `1900801`
-- Syn-shell product: `ff2bd51e`
-- Syn-shell isolated evidence: `38bb3ff2`
+- Syn core bridge/freeze: `8a5558b`
+- Syn-shell product: `2c92b465`
+- Syn-shell isolated evidence: `d83fb36c`
 - Frozen addendum SHA-256:
   `0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`
 - Evidence directory: `docs/harness/reports/F3S05-isolated-app-evidence/`
+
+## Independent checkpoint repair
+
+The first S05 checkpoint failed only on the core audit read path: read errors
+were converted into a healthy empty projection and path-shaped target refs were
+forwarded. The repair now maps read failures to `F2_CORE_REJECTED`, drops path
+shaped audit strings, seeds a valid isolated workflow-state fixture, and refreshes
+the two-generation evidence. A fresh checkpoint is required.

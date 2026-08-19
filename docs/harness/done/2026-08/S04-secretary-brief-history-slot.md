@@ -1,6 +1,6 @@
 # S04 - Secretary brief and conversation history slot
 
-Status: `CURRENT / CONSTRUCTION_OPEN`
+Status: `DONE / CONSTRUCTION_CLOSED`
 
 Implementer: Codex fallback while Grok is unavailable; keep the fallback
 limited to this leaf's exact write surface.
