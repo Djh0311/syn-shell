@@ -37,6 +37,10 @@ if (!existsSync(electronBin)) {
 
 const coreParent = join(scratch, "core-root");
 const appDataRoot = join(coreParent, "local.codex.governance.workbench");
+const workflowStatePath = join(
+  coreParent,
+  "CodexGovernanceWorkbench/workflow-state/workflow-state.v0.json",
+);
 const seedsDir = join(scratch, "seeds");
 const indexSeedPath = join(seedsDir, "index-seed.json");
 const tasksSeedPath = join(seedsDir, "tasks-seed.md");
@@ -353,6 +357,32 @@ rmSync(evidenceDir, { recursive: true, force: true });
 mkdirSync(appDataRoot, { recursive: true });
 mkdirSync(seedsDir, { recursive: true });
 mkdirSync(evidenceDir, { recursive: true });
+mkdirSync(dirname(workflowStatePath), { recursive: true });
+writeFileSync(
+  workflowStatePath,
+  `${JSON.stringify(
+    {
+      schema_version: "workflow_state_v0",
+      workflow_version: 1,
+      revision: 0,
+      projects: [],
+      agent_adapters: [],
+      workflows: [],
+      nodes: [],
+      edges: [],
+      work_items: [],
+      artifacts: [],
+      reviews: [],
+      workflow_node_session_bindings: [],
+      workflow_node_dispatches: [],
+      capabilities: [],
+      harness_resources: [],
+      audit_events: [],
+    },
+    null,
+    2,
+  )}\n`,
+);
 
 if (process.env.F3_S03_PROJECTS === "1") {
   writeFileSync(

@@ -33,7 +33,7 @@ export const F2_READ_V2_SECRETARY_CONTRACT_SHA256 =
   "84cd3277d11b841bb7aa560f7e36255d9643c2d557d98c4cab124a32a26f3ce2" as const;
 export const F2_READ_V2_AUDIT_CONTRACT_PATH =
   "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v2-audit-addendum.md" as const;
-export const F2_READ_V2_AUDIT_CONTRACT_PRODUCT_COMMIT = "1900801" as const;
+export const F2_READ_V2_AUDIT_CONTRACT_PRODUCT_COMMIT = "8a5558b" as const;
 export const F2_READ_V2_AUDIT_CONTRACT_SHA256 =
   "0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b" as const;
 
