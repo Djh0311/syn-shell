@@ -6141,6 +6141,7 @@ msgstr "ライブ {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Loading"
 msgstr "読み込み中"
 
@@ -7624,6 +7625,10 @@ msgstr "ステージされた変更はありません"
 #: src/renderer/views/QuickComposerOverlay/QuickComposerOverlay.tsx
 msgid "No supported agents detected"
 msgstr "サポートされているエージェントが検出されませんでした"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "No Syn projects"
+msgstr "Synプロジェクトはありません"
 
 #: src/renderer/views/SettingsOverlay/parts/crossagent/CrossagentMemorySection.tsx
 msgid "No tags — the entry stops influencing tag affinity."
@@ -9188,6 +9193,10 @@ msgstr "検出されたエージェントを更新する"
 #: src/renderer/components/mcp/McpExternalImportModal.tsx
 msgid "Refresh MCP server sources"
 msgstr "MCP サーバーのソースを更新"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Refresh projects"
+msgstr "プロジェクトを更新"
 
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "Refresh registry"
@@ -11283,6 +11292,14 @@ msgstr "提案"
 msgid "Summarize this week's progress, unfinished work, and the most important risks for next week."
 msgstr "今週の進捗、未完了の作業、来週の重要なリスクをまとめてください。"
 
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary ready"
+msgstr "概要は準備完了"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary unavailable"
+msgstr "概要は利用できません"
+
 #: src/renderer/components/providers/composerControlBuilders.tsx
 msgid "Supervised"
 msgstr "監督あり"
@@ -11354,6 +11371,10 @@ msgstr "前のタブに切り替え"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "ワークスペースを切り替え"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Syn projects"
+msgstr "Synプロジェクト"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
@@ -12486,6 +12507,7 @@ msgstr "未割り当て"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Unavailable"
 msgstr "利用不可"
 

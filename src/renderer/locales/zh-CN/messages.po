@@ -6142,6 +6142,7 @@ msgstr "在线 {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Loading"
 msgstr "加载中"
 
@@ -7625,6 +7626,10 @@ msgstr "没有暂存的更改"
 #: src/renderer/views/QuickComposerOverlay/QuickComposerOverlay.tsx
 msgid "No supported agents detected"
 msgstr "未检测到支持的代理"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "No Syn projects"
+msgstr "没有 Syn 项目"
 
 #: src/renderer/views/SettingsOverlay/parts/crossagent/CrossagentMemorySection.tsx
 msgid "No tags — the entry stops influencing tag affinity."
@@ -9189,6 +9194,10 @@ msgstr "刷新检测到的代理"
 #: src/renderer/components/mcp/McpExternalImportModal.tsx
 msgid "Refresh MCP server sources"
 msgstr "刷新 MCP 服务器来源"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Refresh projects"
+msgstr "刷新项目"
 
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "Refresh registry"
@@ -11284,6 +11293,14 @@ msgstr "建议"
 msgid "Summarize this week's progress, unfinished work, and the most important risks for next week."
 msgstr "总结本周进展、未完成的工作以及下周最重要的风险。"
 
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary ready"
+msgstr "摘要已就绪"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary unavailable"
+msgstr "摘要不可用"
+
 #: src/renderer/components/providers/composerControlBuilders.tsx
 msgid "Supervised"
 msgstr "监督"
@@ -11355,6 +11372,10 @@ msgstr "切换到上一个选项卡"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "切换工作区"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Syn projects"
+msgstr "Syn 项目"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
@@ -12487,6 +12508,7 @@ msgstr "未分配"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Unavailable"
 msgstr "不可用"
 

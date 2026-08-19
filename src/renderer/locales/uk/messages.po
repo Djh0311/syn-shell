@@ -6142,6 +6142,7 @@ msgstr "Онлайн {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Loading"
 msgstr "Завантаження"
 
@@ -7626,6 +7627,10 @@ msgstr "Немає підготовлених змін"
 #: src/renderer/views/QuickComposerOverlay/QuickComposerOverlay.tsx
 msgid "No supported agents detected"
 msgstr "Підтримуваних агентів не виявлено"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "No Syn projects"
+msgstr "Проектів Syn немає"
 
 #: src/renderer/views/SettingsOverlay/parts/crossagent/CrossagentMemorySection.tsx
 msgid "No tags — the entry stops influencing tag affinity."
@@ -9190,6 +9195,10 @@ msgstr "Оновити виявлених агентів"
 #: src/renderer/components/mcp/McpExternalImportModal.tsx
 msgid "Refresh MCP server sources"
 msgstr "Оновити джерела MCP-серверів"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Refresh projects"
+msgstr "Оновити проекти"
 
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "Refresh registry"
@@ -11285,6 +11294,14 @@ msgstr "Пропозиції"
 msgid "Summarize this week's progress, unfinished work, and the most important risks for next week."
 msgstr "Підсумуй прогрес цього тижня, незавершену роботу й найважливіші ризики на наступний тиждень."
 
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary ready"
+msgstr "Підсумок готовий"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary unavailable"
+msgstr "Підсумок недоступний"
+
 #: src/renderer/components/providers/composerControlBuilders.tsx
 msgid "Supervised"
 msgstr "Під наглядом"
@@ -11356,6 +11373,10 @@ msgstr "Перейти до попередньої вкладки"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Змінити робочу область"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Syn projects"
+msgstr "Проекти Syn"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
@@ -12488,6 +12509,7 @@ msgstr "Не призначено"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Unavailable"
 msgstr "Недоступно"
 

@@ -6142,6 +6142,7 @@ msgstr "En vivo {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Loading"
 msgstr "Cargando"
 
@@ -7626,6 +7627,10 @@ msgstr "No hay cambios preparados"
 #: src/renderer/views/QuickComposerOverlay/QuickComposerOverlay.tsx
 msgid "No supported agents detected"
 msgstr "No se detectaron agentes compatibles"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "No Syn projects"
+msgstr "No hay proyectos de Syn"
 
 #: src/renderer/views/SettingsOverlay/parts/crossagent/CrossagentMemorySection.tsx
 msgid "No tags — the entry stops influencing tag affinity."
@@ -9190,6 +9195,10 @@ msgstr "Actualizar los agentes detectados"
 #: src/renderer/components/mcp/McpExternalImportModal.tsx
 msgid "Refresh MCP server sources"
 msgstr "Actualizar orígenes de servidores MCP"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Refresh projects"
+msgstr "Actualizar proyectos"
 
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "Refresh registry"
@@ -11285,6 +11294,14 @@ msgstr "Sugerencias"
 msgid "Summarize this week's progress, unfinished work, and the most important risks for next week."
 msgstr "Resume el progreso de esta semana, el trabajo pendiente y los riesgos más importantes para la próxima semana."
 
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary ready"
+msgstr "Resumen listo"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary unavailable"
+msgstr "Resumen no disponible"
+
 #: src/renderer/components/providers/composerControlBuilders.tsx
 msgid "Supervised"
 msgstr "Supervisado"
@@ -11356,6 +11373,10 @@ msgstr "Cambiar a la pestaña anterior"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Cambiar de espacio de trabajo"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Syn projects"
+msgstr "Proyectos de Syn"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
@@ -12488,6 +12509,7 @@ msgstr "Sin asignar"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Unavailable"
 msgstr "No disponible"
 

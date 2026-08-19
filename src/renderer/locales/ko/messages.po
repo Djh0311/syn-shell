@@ -6142,6 +6142,7 @@ msgstr "실시간 {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Loading"
 msgstr "로드 중"
 
@@ -7626,6 +7627,10 @@ msgstr "단계적 변경 없음"
 #: src/renderer/views/QuickComposerOverlay/QuickComposerOverlay.tsx
 msgid "No supported agents detected"
 msgstr "지원되는 에이전트가 감지되지 않았습니다."
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "No Syn projects"
+msgstr "Syn 프로젝트 없음"
 
 #: src/renderer/views/SettingsOverlay/parts/crossagent/CrossagentMemorySection.tsx
 msgid "No tags — the entry stops influencing tag affinity."
@@ -9190,6 +9195,10 @@ msgstr "감지된 에이전트 새로 고침"
 #: src/renderer/components/mcp/McpExternalImportModal.tsx
 msgid "Refresh MCP server sources"
 msgstr "MCP 서버 소스 새로 고침"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Refresh projects"
+msgstr "프로젝트 새로 고침"
 
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "Refresh registry"
@@ -11285,6 +11294,14 @@ msgstr "제안"
 msgid "Summarize this week's progress, unfinished work, and the most important risks for next week."
 msgstr "이번 주의 진행 상황, 미완료 작업, 다음 주의 가장 중요한 위험을 요약해 주세요."
 
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary ready"
+msgstr "요약 준비됨"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Summary unavailable"
+msgstr "요약을 사용할 수 없음"
+
 #: src/renderer/components/providers/composerControlBuilders.tsx
 msgid "Supervised"
 msgstr "감독됨"
@@ -11356,6 +11373,10 @@ msgstr "이전 탭으로 전환"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "작업 영역 전환"
+
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+msgid "Syn projects"
+msgstr "Syn 프로젝트"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
@@ -12488,6 +12509,7 @@ msgstr "미지정"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Unavailable"
 msgstr "사용할 수 없음"
 

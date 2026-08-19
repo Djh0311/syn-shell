@@ -1,4 +1,14 @@
-import { ChevronRight, Globe, House, PanelLeft, Plus, Search, Settings2 } from "lucide-react";
+import {
+  ChevronRight,
+  FolderKanban,
+  Globe,
+  House,
+  PanelLeft,
+  Plus,
+  RefreshCw,
+  Search,
+  Settings2,
+} from "lucide-react";
 import { startTransition, useEffect, useLayoutEffect, useState } from "react";
 import { useShallow } from "zustand/shallow";
 import { Trans, useLingui } from "@lingui/react/macro";
@@ -57,6 +67,7 @@ import {
   RemoteAccessSidebarTooltip,
 } from "./parts/RemoteAccessSidebarIcon";
 import { DeferredSettingsOverlay } from "@/renderer/deferredFeatures";
+import type { SynCoreProjectProjection } from "@/shared/contracts/syn-core-project";
 
 function prewarmSettings(): void {
   void DeferredSettingsOverlay.preload();
@@ -168,6 +179,76 @@ function CollapsedThreadRail() {
         );
       })}
     </div>
+  );
+}
+
+function SynProjectSummaryRail() {
+  const { t } = useLingui();
+  const [projection, setProjection] = useState<SynCoreProjectProjection>({
+    status: "loading",
+    projects: [],
+  });
+  const [refreshing, setRefreshing] = useState(false);
+
+  const refresh = () => {
+    setRefreshing(true);
+    void window.poracode
+      .getSynCoreProjects()
+      .then(setProjection)
+      .finally(() => setRefreshing(false));
+  };
+
+  useEffect(() => {
+    refresh();
+  }, []);
+
+  const statusLabel =
+    projection.status === "loading"
+      ? t`Loading`
+      : projection.status === "error"
+        ? t`Unavailable`
+        : projection.status === "unavailable"
+          ? t`Unavailable`
+          : `${projection.projects.length}`;
+
+  return (
+    <section className="border-b border-[var(--hairline)] pb-2">
+      <div className="flex items-center gap-1.5 px-1 text-[11px] text-muted">
+        <FolderKanban className="size-3.5" />
+        <span className="font-medium text-foreground">{t`Syn projects`}</span>
+        <span>{statusLabel}</span>
+        <button
+          type="button"
+          className="ml-auto rounded p-0.5 text-muted hover:bg-[var(--row-hover)] hover:text-foreground disabled:opacity-50"
+          aria-label={t`Refresh projects`}
+          title={t`Refresh projects`}
+          onClick={refresh}
+          disabled={refreshing}
+        >
+          <RefreshCw className={`size-3 ${refreshing ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      {projection.status === "ready" && projection.projects.length > 0 ? (
+        <div className="mt-1 space-y-0.5">
+          {projection.projects.slice(0, 4).map((project) => (
+            <div key={project.projectId} className="flex items-center gap-1.5 px-1 text-xs">
+              <span className="truncate text-foreground">
+                {project.exactAlias ?? project.projectId}
+              </span>
+              <span className="ml-auto shrink-0 text-[10px] text-muted">
+                {project.summaryStatus === "ready" ? t`Summary ready` : t`Summary unavailable`}
+              </span>
+            </div>
+          ))}
+        </div>
+      ) : projection.status === "ready" ? (
+        <p className="mt-1 px-1 text-[11px] text-muted">{t`No Syn projects`}</p>
+      ) : projection.status === "error" ? (
+        <p className="mt-1 truncate px-1 text-[11px] text-muted" title={projection.error}>
+          {projection.error}
+        </p>
+      ) : null}
+    </section>
   );
 }
 
@@ -356,7 +437,8 @@ export function Sidebar() {
             className={sidebarBodyScrollClass()}
             style={scrollFadeStyle}
           >
-            <div className="pt-4">
+            <div className="space-y-3 pt-3">
+              <SynProjectSummaryRail />
               <p className="text-center text-sm text-muted">
                 {hiddenProjectCount > 0 ? (
                   // Distinguish "you own no projects" from "this workspace is
@@ -379,6 +461,7 @@ export function Sidebar() {
             style={scrollFadeStyle}
           >
             <div className="space-y-4">
+              <SynProjectSummaryRail />
               {homeScopeEnabled && homeProject ? (
                 <section className="space-y-0.5">
                   <SidebarButton

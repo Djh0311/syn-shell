@@ -9,6 +9,7 @@ import { remoteGitSummariesSchema, type RemoteAccessPairingInfo } from "../../re
 import { defineIpcProcedure, defineNoArgProcedure, definePayloadProcedure } from "../core";
 import type { SynCoreStatusProjection } from "../../contracts/syn-core-status";
 import type { SynCoreAttentionProjection } from "../../contracts/syn-core-attention";
+import type { SynCoreProjectProjection } from "../../contracts/syn-core-project";
 import {
   copyImageToClipboardPayloadSchema,
   createProjectDirectoryPayloadSchema,
@@ -106,6 +107,10 @@ export const appProcedures = {
   ),
   getSynCoreAttention: defineNoArgProcedure<SynCoreAttentionProjection, "main-local">(
     "getSynCoreAttention",
+    "main-local",
+  ),
+  getSynCoreProjects: defineNoArgProcedure<SynCoreProjectProjection, "main-local">(
+    "getSynCoreProjects",
     "main-local",
   ),
   remoteHttpRequest: definePayloadProcedure<

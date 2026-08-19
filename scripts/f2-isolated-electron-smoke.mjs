@@ -291,6 +291,7 @@ async function runGeneration(generation, register, externalRefs) {
     SYN_F2_EVIDENCE_DIR: evidenceDir,
     SYN_F2_PROBE_PLAN: planPath,
     SYN_F3_S02_ATTENTION: process.env.F3_S02_ATTENTION === "1" ? "1" : "0",
+    SYN_F3_S03_PROJECTS: process.env.F3_S03_PROJECTS === "1" ? "1" : "0",
   };
 
   const child = spawn(electronBin, [root], {
@@ -350,6 +351,29 @@ rmSync(evidenceDir, { recursive: true, force: true });
 mkdirSync(appDataRoot, { recursive: true });
 mkdirSync(seedsDir, { recursive: true });
 mkdirSync(evidenceDir, { recursive: true });
+
+if (process.env.F3_S03_PROJECTS === "1") {
+  writeFileSync(
+    join(appDataRoot, "m1-ordinary-project-identity-source-v1.json"),
+    `${JSON.stringify(
+      {
+        schema_version: "m1.ordinary-project-identity-source.v1",
+        source_id: "syn-f3s03-isolated-source",
+        source_revision: 1,
+        projects: [
+          {
+            entry_id: "syn-f3s03-project-entry",
+            mode: "create",
+            source_ref: "syn-f3s03-project-source",
+            exact_alias: "syn-f3s03-project",
+          },
+        ],
+      },
+      null,
+      2,
+    )}\n`,
+  );
+}
 
 // Exact leftover F2C01R01 probe seed bytes (not a search, not a client default).
 writeFileSync(indexSeedPath, '{"projects":[]}');

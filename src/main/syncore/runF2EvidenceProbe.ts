@@ -118,6 +118,18 @@ export async function runF2EvidenceProbeIfConfigured(
       });
     }
 
+    if (env.SYN_F3_S03_PROJECTS === "1") {
+      const projects = requireOk(
+        await client.callReadV2("project.summary_snapshot", {}),
+        "project.summary_snapshot",
+      );
+      pairs.push({
+        request_method: projects.method,
+        request_id: projects.request_id,
+        response: projects,
+      });
+    }
+
     if (plan.generation === 2) {
       if (register.receipt.replayed !== true) {
         throw new Error("generation-2 register must have receipt.replayed=true");
