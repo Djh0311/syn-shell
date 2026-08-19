@@ -1,7 +1,7 @@
 {
   "ok": true,
   "coreBinary": "/home/synadmin/workspace/syn/prototypes/productized-desktop-shell/src-tauri/target/debug/codex-governance-workbench",
-  "coreBinarySha256": "1367bb78b77d50808a14622458a337dd259ed5f5e3d4ea7d9fe1843e577069b9",
+  "coreBinarySha256": "770d8d0126e15b9d9f2a81af46a8b80e0b00252c06de5d447245842f3ad6ecc4",
   "appDataRoot": "/home/synadmin/workspace/syn-shell/.f2-isolated/core-root/local.codex.governance.workbench",
   "indexSeedSha256": "46a926de2121dfc5e3e5c1c9430c5ec5235c1f0e5a32277765aab35e6536b8b4",
   "tasksSeedSha256": "034bf952b8cbb9832843c0b5f20c3053276c7db75cf76797d6daa39aac1d6003",
@@ -11,8 +11,8 @@
     "replayed": true,
     "recordMatch": true,
     "recordSha256": {
-      "gen1": "004eca9b4466681ad442eb792d91b0cffab0a885a8f720b26d083204952f754b",
-      "gen2": "004eca9b4466681ad442eb792d91b0cffab0a885a8f720b26d083204952f754b"
+      "gen1": "18ece9544f35a3d48286de34197f2874a415a429f24122e4ab6552ccbdb8c455",
+      "gen2": "18ece9544f35a3d48286de34197f2874a415a429f24122e4ab6552ccbdb8c455"
     },
     "secretaryMatch": true,
     "globalMatch": true
@@ -20,20 +20,20 @@
   "generations": {
     "1": {
       "generation": 1,
-      "pid": 1576645,
+      "pid": 1636497,
       "ready": {
         "ok": true,
         "generation": 1,
-        "pid": 1576645,
-        "elapsedMs": 3622,
+        "pid": 1636497,
+        "elapsedMs": 3881,
         "request_ids": [
-          "f2:role_session.secretary_status:bf8ac019-6200-4844-a5a2-ce6350fdc2c7",
-          "f2:role_session.global_supervisor_status:ca92b081-55a0-4115-bc1b-e0cba22672b3",
-          "f2:organization.register_stable_member:aed09512-d7e9-4192-ad2e-efda2be8307c",
-          "f2:attention.inbox_snapshot:bdab2401-9733-45ec-ba5a-ff8f01da048c",
-          "f2:project.summary_snapshot:0214c3a6-1521-4fb2-b775-4f5cb34d8a1b",
-          "f2:secretary.brief_history_snapshot:4a803855-09bd-4500-b4cd-e652cab252bc",
-          "f2:audit.ledger_snapshot:6ed9e011-80cc-4a05-a4f6-9e3af0f4902e"
+          "f2:role_session.secretary_status:648bde5c-3d9b-4962-b3b4-c7cc2b218c43",
+          "f2:role_session.global_supervisor_status:9bc0848f-a521-42eb-9687-c1479a6bc900",
+          "f2:organization.register_stable_member:c66ee0c9-548c-4cd3-8769-57a90b88910c",
+          "f2:attention.inbox_snapshot:f221e369-3ebf-4569-bd90-bb365fa407c2",
+          "f2:project.summary_snapshot:6062af74-4aea-484b-a9e2-7a951d1b4bda",
+          "f2:secretary.brief_history_snapshot:0095954d-2a95-4a48-b40e-0e571fe32b6a",
+          "f2:audit.ledger_snapshot:beca00d9-26ae-41d6-b247-999ea66cf8dd"
         ]
       },
       "shotError": null,
@@ -52,20 +52,20 @@
     },
     "2": {
       "generation": 2,
-      "pid": 1577403,
+      "pid": 1637245,
       "ready": {
         "ok": true,
         "generation": 2,
-        "pid": 1577403,
-        "elapsedMs": 310,
+        "pid": 1637245,
+        "elapsedMs": 300,
         "request_ids": [
-          "f2:role_session.secretary_status:9a23915e-9432-4f8d-b592-0560267c5d96",
-          "f2:role_session.global_supervisor_status:d3c675a5-5457-4705-b914-5f7a63390bb3",
-          "f2:organization.register_stable_member:c776d5b0-d15d-4f62-a71b-0fbe38ba62ad",
-          "f2:attention.inbox_snapshot:9f14b4c0-d673-43aa-b3f7-e867538f563a",
-          "f2:project.summary_snapshot:97714202-f437-40fb-bc54-87cbe97a87ec",
-          "f2:secretary.brief_history_snapshot:cbad20f0-e5d5-4f87-90a8-86f2039d5930",
-          "f2:audit.ledger_snapshot:86468931-d3c9-4a82-90b4-384e456ea18c"
+          "f2:role_session.secretary_status:25ae31f1-d198-4b0e-826b-2e416083c808",
+          "f2:role_session.global_supervisor_status:03a8fcdb-17e0-4480-8e94-1ea7e332d4a5",
+          "f2:organization.register_stable_member:ff464c0f-1670-4177-ad13-f4006ee78363",
+          "f2:attention.inbox_snapshot:59df33e5-0085-4b4b-bddc-f1d06561c0cb",
+          "f2:project.summary_snapshot:72b5570e-0c8a-4774-9ada-211dacfa0374",
+          "f2:secretary.brief_history_snapshot:fac0ec12-1a56-4c71-b3fe-8b4d32c9a868",
+          "f2:audit.ledger_snapshot:a0fe5688-48e4-48db-97c1-2e3caa05292c"
         ]
       },
       "shotError": null,
@@ -85,69 +85,69 @@
   },
   "timeline": [
     {
-      "at": "2026-08-19T22:55:04.594Z",
-      "ms": 1787180104594,
+      "at": "2026-08-19T23:38:37.426Z",
+      "ms": 1787182717433,
       "event": "scratch-prepared",
       "appDataRoot": "/home/synadmin/workspace/syn-shell/.f2-isolated/core-root/local.codex.governance.workbench",
       "indexSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/index-seed.json",
       "tasksSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/tasks-seed.md",
       "coreBinary": "/home/synadmin/workspace/syn/prototypes/productized-desktop-shell/src-tauri/target/debug/codex-governance-workbench",
-      "coreBinarySha256": "1367bb78b77d50808a14622458a337dd259ed5f5e3d4ea7d9fe1843e577069b9"
+      "coreBinarySha256": "770d8d0126e15b9d9f2a81af46a8b80e0b00252c06de5d447245842f3ad6ecc4"
     },
     {
-      "at": "2026-08-19T22:55:04.595Z",
-      "ms": 1787180104595,
+      "at": "2026-08-19T23:38:37.435Z",
+      "ms": 1787182717435,
       "event": "generation-1-start",
       "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
       "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
       "cdpPort": 9334
     },
     {
-      "at": "2026-08-19T22:55:04.641Z",
-      "ms": 1787180104641,
+      "at": "2026-08-19T23:38:37.481Z",
+      "ms": 1787182717481,
       "event": "generation-1-spawn-shell",
-      "pid": 1576645
+      "pid": 1636497
     },
     {
-      "at": "2026-08-19T22:55:10.110Z",
-      "ms": 1787180110110,
+      "at": "2026-08-19T23:38:43.322Z",
+      "ms": 1787182723322,
       "event": "kill-shell",
-      "pid": 1576645,
+      "pid": 1636497,
       "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
     },
     {
-      "at": "2026-08-19T22:55:10.273Z",
-      "ms": 1787180110273,
+      "at": "2026-08-19T23:38:43.443Z",
+      "ms": 1787182723443,
       "event": "shell-exited",
-      "pid": 1576645,
+      "pid": 1636497,
       "exit": "0"
     },
     {
-      "at": "2026-08-19T22:55:12.287Z",
-      "ms": 1787180112287,
+      "at": "2026-08-19T23:38:45.455Z",
+      "ms": 1787182725455,
       "event": "generation-2-start",
       "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
       "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
       "cdpPort": 9335
     },
     {
-      "at": "2026-08-19T22:55:12.289Z",
-      "ms": 1787180112289,
+      "at": "2026-08-19T23:38:45.457Z",
+      "ms": 1787182725457,
       "event": "generation-2-spawn-shell",
-      "pid": 1577403
+      "pid": 1637245
     },
     {
-      "at": "2026-08-19T22:55:17.931Z",
-      "ms": 1787180117931,
+      "at": "2026-08-19T23:38:51.097Z",
+      "ms": 1787182731097,
       "event": "kill-shell",
-      "pid": 1577403,
+      "pid": 1637245,
       "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
     },
     {
-      "at": "2026-08-19T22:55:18.058Z",
-      "ms": 1787180118058,
+      "at": "2026-08-19T23:38:51.222Z",
+      "ms": 1787182731222,
       "event": "shell-exited",
-      "pid": 1577403,
+      "pid": 1637245,
       "exit": "0"
     }
   ]

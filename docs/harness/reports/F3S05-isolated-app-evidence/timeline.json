@@ -1,68 +1,68 @@
 [
   {
-    "at": "2026-08-19T22:55:04.594Z",
-    "ms": 1787180104594,
+    "at": "2026-08-19T23:38:37.426Z",
+    "ms": 1787182717433,
     "event": "scratch-prepared",
     "appDataRoot": "/home/synadmin/workspace/syn-shell/.f2-isolated/core-root/local.codex.governance.workbench",
     "indexSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/index-seed.json",
     "tasksSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/tasks-seed.md",
     "coreBinary": "/home/synadmin/workspace/syn/prototypes/productized-desktop-shell/src-tauri/target/debug/codex-governance-workbench",
-    "coreBinarySha256": "1367bb78b77d50808a14622458a337dd259ed5f5e3d4ea7d9fe1843e577069b9"
+    "coreBinarySha256": "770d8d0126e15b9d9f2a81af46a8b80e0b00252c06de5d447245842f3ad6ecc4"
   },
   {
-    "at": "2026-08-19T22:55:04.595Z",
-    "ms": 1787180104595,
+    "at": "2026-08-19T23:38:37.435Z",
+    "ms": 1787182717435,
     "event": "generation-1-start",
     "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
     "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
     "cdpPort": 9334
   },
   {
-    "at": "2026-08-19T22:55:04.641Z",
-    "ms": 1787180104641,
+    "at": "2026-08-19T23:38:37.481Z",
+    "ms": 1787182717481,
     "event": "generation-1-spawn-shell",
-    "pid": 1576645
+    "pid": 1636497
   },
   {
-    "at": "2026-08-19T22:55:10.110Z",
-    "ms": 1787180110110,
+    "at": "2026-08-19T23:38:43.322Z",
+    "ms": 1787182723322,
     "event": "kill-shell",
-    "pid": 1576645,
+    "pid": 1636497,
     "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
   },
   {
-    "at": "2026-08-19T22:55:10.273Z",
-    "ms": 1787180110273,
+    "at": "2026-08-19T23:38:43.443Z",
+    "ms": 1787182723443,
     "event": "shell-exited",
-    "pid": 1576645,
+    "pid": 1636497,
     "exit": "0"
   },
   {
-    "at": "2026-08-19T22:55:12.287Z",
-    "ms": 1787180112287,
+    "at": "2026-08-19T23:38:45.455Z",
+    "ms": 1787182725455,
     "event": "generation-2-start",
     "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
     "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
     "cdpPort": 9335
   },
   {
-    "at": "2026-08-19T22:55:12.289Z",
-    "ms": 1787180112289,
+    "at": "2026-08-19T23:38:45.457Z",
+    "ms": 1787182725457,
     "event": "generation-2-spawn-shell",
-    "pid": 1577403
+    "pid": 1637245
   },
   {
-    "at": "2026-08-19T22:55:17.931Z",
-    "ms": 1787180117931,
+    "at": "2026-08-19T23:38:51.097Z",
+    "ms": 1787182731097,
     "event": "kill-shell",
-    "pid": 1577403,
+    "pid": 1637245,
     "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
   },
   {
-    "at": "2026-08-19T22:55:18.058Z",
-    "ms": 1787180118058,
+    "at": "2026-08-19T23:38:51.222Z",
+    "ms": 1787182731222,
     "event": "shell-exited",
-    "pid": 1577403,
+    "pid": 1637245,
     "exit": "0"
   }
 ]
