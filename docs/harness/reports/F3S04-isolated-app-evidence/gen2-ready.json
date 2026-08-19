@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "generation": 2,
+  "pid": 1531264,
+  "elapsedMs": 320,
+  "request_ids": [
+    "f2:role_session.secretary_status:791fa02a-740c-4fab-ab19-a50faedde88b",
+    "f2:role_session.global_supervisor_status:f0e09d20-297d-425f-8d47-ce0ea8b84e54",
+    "f2:organization.register_stable_member:74c94a4a-2fd7-4809-af1c-e42b3270af6d",
+    "f2:attention.inbox_snapshot:8129ac5d-224e-47a0-9a3d-badbcc291845",
+    "f2:project.summary_snapshot:33e87a8d-5243-4885-a0c1-813802845c11",
+    "f2:secretary.brief_history_snapshot:e1d102ce-f545-4c0c-a461-ffb001314b85"
+  ]
+}
