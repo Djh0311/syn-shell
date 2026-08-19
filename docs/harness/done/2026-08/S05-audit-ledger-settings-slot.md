@@ -1,6 +1,6 @@
 # S05 - Audit ledger and bridge settings slots
 
-Status: `CURRENT / CONSTRUCTION_OPEN`
+Status: `READY_FOR_INDEPENDENT_ACCEPTANCE`
 
 Implementer: Codex fallback while Grok is unavailable; the fallback is limited
 to this leaf's exact write surface.
@@ -41,3 +41,12 @@ provider, model, or new navigation path.
 No audit or settings write, message send, provider/model/credential calls,
 external business writes, new navigation, compatibility identifiers,
 protected supervisor/backend paths, push, or S06 implementation.
+
+## Candidate
+
+- Syn core bridge/freeze: `1900801`
+- Syn-shell product: `ff2bd51e`
+- Syn-shell isolated evidence: `38bb3ff2`
+- Frozen addendum SHA-256:
+  `0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`
+- Evidence directory: `docs/harness/reports/F3S05-isolated-app-evidence/`

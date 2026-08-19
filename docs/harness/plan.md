@@ -12,7 +12,7 @@ lifecycle.
   F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
   → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
   stage file archived under done/2026-08/)
-- Active stage: `shell-F3`; current leaf: `S05-audit-ledger-settings-slot`
+- Active stage: `shell-F3`; current leaf: `none (S05 archived for final independent checkpoint)`
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
 - Formal F0+F1 closeout:

@@ -1,6 +1,6 @@
 # Stage shell-F3 - Syn status and read-only interface slots
 
-Status: `ACTIVE / S05_CONSTRUCTION_OPEN`
+Status: `ACTIVE / S05_PENDING_INDEPENDENT_CHECKPOINT`
 
 Source receipt: the 2026-08-20 F3 first-batch kickoff explicitly starts
 S01-S05 in this sister tree, with S01 and S05 independent acceptance stops.
@@ -14,7 +14,7 @@ This stage is limited to the existing navigation slots in the new shell.
 - [x] S02 attention/inbox read-only expansion and Home surface
 - [x] S03 project list / ProjectSummary read-only expansion and Projects surface
 - [x] S04 secretary brief/history read-only expansion and secretary surface
-- [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint (current)
+- [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint (pending)
 
 ## Stage rules
 
