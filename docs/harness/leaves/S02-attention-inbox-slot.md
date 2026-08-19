@@ -1,6 +1,21 @@
 # S02 - Attention and inbox slot
 
-Status: `CURRENT / CONSTRUCTION_OPEN`
+Status: `DONE / CONSTRUCTION_CLOSED`
+
+Implementer: Codex fallback (Grok unavailable: provider quota error).
+Codex review: PASS against all four done-standard items.
+
+Carrier commits:
+
+- Syn core `0623092` (bridge, CLI preflight, fixture, v2 addendum)
+- Syn core `dda5141` (freeze v2 addendum after fresh-root process success)
+- syn-shell `bfa74b6e` (projection, Home slot, contracts, tests, locales)
+- syn-shell `29fea537` (two-generation isolated evidence)
+
+Evidence: `docs/harness/reports/F3S02-isolated-app-evidence/` contains both
+window PNGs, ready receipts, identity/NDJSON pairs, timeline, and a passing
+launcher receipt. The v2 method returned `F2_OK` in both generations; the Home
+Attention slot rendered the empty inbox/open-loop projection.
 
 ## Goal
 
@@ -44,5 +59,5 @@ and add exactly one fixture case.
 
 No provider/model/credential calls, no renderer process ownership, no external
 business writes, no new navigation, no changes to protected supervisor or
-backend paths, no compatibility identifier changes, no push, and no S03-S05
-implementation. Do not alter F2 v1 method prose or `manifest.v1.json`.
+backend paths, no compatibility identifier changes, no push. Do not alter F2
+v1 method prose or `manifest.v1.json`.
