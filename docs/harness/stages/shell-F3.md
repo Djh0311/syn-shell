@@ -1,6 +1,6 @@
 # Stage shell-F3 - Syn status and read-only interface slots
 
-Status: `ACTIVE / S04_CONSTRUCTION_OPEN`
+Status: `ACTIVE / S05_CONSTRUCTION_OPEN`
 
 Source receipt: the 2026-08-20 F3 first-batch kickoff explicitly starts
 S01-S05 in this sister tree, with S01 and S05 independent acceptance stops.
@@ -13,8 +13,8 @@ This stage is limited to the existing navigation slots in the new shell.
 - [x] S01 independent acceptance checkpoint (PASS, candidate `e1a89916`, 2026-08-20)
 - [x] S02 attention/inbox read-only expansion and Home surface
 - [x] S03 project list / ProjectSummary read-only expansion and Projects surface
-- [ ] S04 secretary brief/history read-only expansion and secretary surface (current)
-- [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint
+- [x] S04 secretary brief/history read-only expansion and secretary surface
+- [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint (current)
 
 ## Stage rules
 
@@ -30,6 +30,7 @@ This stage is limited to the existing navigation slots in the new shell.
 - S02's CLI basename preflight correction is part of this slice and does not
   open a separate leaf.
 - S02 closed with shell candidate `bfa74b6e`; S03 closed with shell candidate
-  `ab15d94c`; S04 construction is now open.
+  `ab15d94c`; S04 closed with shell product `6b4b357a` and evidence
+  `d99ccd36`; S05 construction is now open.
 - Push, compatibility identifiers, supervisor/backend paths, protected WIP,
   and real external business actions remain outside this stage.
