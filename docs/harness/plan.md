@@ -12,7 +12,7 @@ lifecycle.
   F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
   → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
   stage file archived under done/2026-08/)
-- Active stage: `shell-F3`; current leaf: `S01-syn-status-slot`
+- Active stage: `shell-F3`; current leaf: `S02-attention-inbox-slot`
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
 - Formal F0+F1 closeout:
@@ -56,9 +56,10 @@ Not proven and not started:
 
 ## Next
 
-S01 construction reached an independent checkpoint, which returned FAIL only
-for untranslated status labels. The bounded repair is in progress in the S01
-leaf; a fresh candidate-bound evidence run and independent reverdict are
-required. S02 must not start before that checkpoint returns PASS.
+S01 independent acceptance passed at candidate `e1a89916` after a bounded
+localization repair; the S01 leaf is archived under `done/2026-08/`. S02 is
+now the current leaf. Its CLI basename preflight correction is included in
+the same slice and is not a separate leaf. S03 must not start before S02
+construction, evidence, and its scoped acceptance are complete.
 Authorization remains the closed two-field JSON. F4/F5, real providers,
 credentials, push, and compatibility changes remain outside this stage.

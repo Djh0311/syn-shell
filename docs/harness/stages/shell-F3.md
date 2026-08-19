@@ -1,6 +1,6 @@
 # Stage shell-F3 - Syn status and read-only interface slots
 
-Status: `ACTIVE / S01_REPAIR_PENDING_REVERDICT`
+Status: `ACTIVE / S02_CONSTRUCTION_OPEN`
 
 Source receipt: the 2026-08-20 F3 first-batch kickoff explicitly starts
 S01-S05 in this sister tree, with S01 and S05 independent acceptance stops.
@@ -10,8 +10,8 @@ This stage is limited to the existing navigation slots in the new shell.
 
 - [x] S00 preflight: coverage audit and isolated smoke polling hardening
 - [x] S01 Syn status slot: v1 read projection into the existing Home slot
-- [ ] S01 independent acceptance checkpoint (first verdict FAIL; localization repair pending reverdict)
-- [ ] S02 attention/inbox read-only expansion and Home surface
+- [x] S01 independent acceptance checkpoint (PASS, candidate `e1a89916`, 2026-08-20)
+- [ ] S02 attention/inbox read-only expansion and Home surface (current)
 - [ ] S03 project list / ProjectSummary read-only expansion and Projects surface
 - [ ] S04 secretary brief/history read-only expansion and secretary surface
 - [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint
@@ -27,5 +27,7 @@ This stage is limited to the existing navigation slots in the new shell.
   isolated no-account Electron generations with screenshot and NDJSON evidence.
 - A failed independent checkpoint is repaired only within the named slice
   surface, then requires a new candidate-bound evidence run and reverdict.
+- S02's CLI basename preflight correction is part of this slice and does not
+  open a separate leaf.
 - Push, compatibility identifiers, supervisor/backend paths, protected WIP,
   and real external business actions remain outside this stage.
