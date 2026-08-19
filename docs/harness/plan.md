@@ -64,7 +64,7 @@ of that slice and is not a separate leaf. S03 closed with candidate
 `ab15d94c` and two-generation evidence in `F3S03-isolated-app-evidence`.
 S04 is closed with shell product `6b4b357a` and evidence `d99ccd36`. S05 is
 archived for the final checkpoint with shell product `2c92b465`, evidence `d83fb36c`, and frozen core
-addendum `1900801` (`0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`).
+addendum `8a5558b` (`0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`).
 It is read-only and has no send/model/provider path. The final independent
 checkpoint is the only remaining S05 gate; after PASS its package stays open
 for the supervising director. Authorization remains the closed two-field JSON.
