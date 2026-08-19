@@ -84,6 +84,7 @@ import type { PoracodePaths } from "@/shared/poracodePaths";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
 import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
 import type { SynCoreProjectProjection } from "@/shared/contracts/syn-core-project";
+import type { SynCoreSecretaryProjection } from "@/shared/contracts/syn-core-secretary";
 import { UsageLoginManager } from "../usageLogin/UsageLoginManager";
 import type { SshConnectionManager } from "../ssh/SshConnectionManager";
 import type { ScheduleService } from "../schedules/ScheduleService";
@@ -99,6 +100,7 @@ interface CreateLocalIpcHandlersOptions {
   getSynCoreStatus?(): Promise<SynCoreStatusProjection>;
   getSynCoreAttention?(): Promise<SynCoreAttentionProjection>;
   getSynCoreProjects?(): Promise<SynCoreProjectProjection>;
+  getSynCoreSecretary?(): Promise<SynCoreSecretaryProjection>;
   getMainWindow(): BrowserWindow | null;
   getBrowserPanelManager(): BrowserPanelManager | null;
   getRemoteAccessServer(): RemoteAccessServer | null;
@@ -226,6 +228,9 @@ export function createLocalIpcHandlers(
       }),
     getSynCoreProjects: () =>
       options.getSynCoreProjects?.() ?? Promise.resolve({ status: "unavailable", projects: [] }),
+    getSynCoreSecretary: () =>
+      options.getSynCoreSecretary?.() ??
+      Promise.resolve({ status: "unavailable", orderedItemRefs: [], turns: [] }),
     pickFolder: async (defaultPath) => {
       const result = await dialog.showOpenDialog(options.getMainWindow()!, {
         properties: ["openDirectory"],

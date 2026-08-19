@@ -130,6 +130,18 @@ export async function runF2EvidenceProbeIfConfigured(
       });
     }
 
+    if (env.SYN_F3_S04_SECRETARY === "1") {
+      const secretaryBrief = requireOk(
+        await client.callReadV2("secretary.brief_history_snapshot", {}),
+        "secretary.brief_history_snapshot",
+      );
+      pairs.push({
+        request_method: secretaryBrief.method,
+        request_id: secretaryBrief.request_id,
+        response: secretaryBrief,
+      });
+    }
+
     if (plan.generation === 2) {
       if (register.receipt.replayed !== true) {
         throw new Error("generation-2 register must have receipt.replayed=true");

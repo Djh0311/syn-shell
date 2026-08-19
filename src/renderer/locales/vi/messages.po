@@ -1787,6 +1787,10 @@ msgstr "Quy tắc bảo vệ nhánh đã chặn lần hợp nhất này."
 msgid "Branches"
 msgstr "Nhánh"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Brief items"
+msgstr "Mục bản tóm tắt"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/BrowserDockSlot.tsx
 msgid "Bring back to panel"
 msgstr "Đưa về bảng điều khiển"
@@ -5504,6 +5508,10 @@ msgid "History"
 msgstr "Lịch sử"
 
 #: src/renderer/views/HomeView.tsx
+msgid "History turns"
+msgstr "Lượt trong lịch sử"
+
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 #: src/renderer/views/SchedulesView/ScheduleEditor.tsx
 #: src/renderer/views/WelcomeOverlay.tsx
@@ -7290,6 +7298,10 @@ msgstr "Chưa có dấu trang nào — thêm trang hiện tại bằng biểu t�
 #: src/renderer/components/common/BranchSelector/parts/BranchListBox.tsx
 msgid "No branches found"
 msgstr "Không tìm thấy chi nhánh nào"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No brief or conversation history"
+msgstr "Không có bản tóm tắt hoặc lịch sử hội thoại"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserEmptyState.tsx
 msgid "No browser tab open"
@@ -9097,6 +9109,7 @@ msgid "Reading each candidate's chat response…"
 msgstr "Đang đọc câu trả lời trò chuyện của từng ứng viên…"
 
 #: src/renderer/components/thread/AgentDiscoveryScreen.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Ready"
 msgstr "Sẵn sàng"
 
@@ -9207,6 +9220,10 @@ msgstr "Làm mới registry"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunDetail.tsx
 msgid "Refresh run"
 msgstr "Làm mới lượt chạy"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh secretary"
+msgstr "Làm mới thư ký"
 
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"

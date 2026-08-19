@@ -23,9 +23,14 @@ export const F2_READ_V2_CONTRACT_SHA256 =
   "00f39ab9404c64f87f99a69a7bd5e238906e039b27f88e224f177e80197b21a4" as const;
 export const F2_READ_V2_PROJECT_CONTRACT_PATH =
   "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v2-project-addendum.md" as const;
-export const F2_READ_V2_PROJECT_CONTRACT_PRODUCT_COMMIT = "2d2dfd9" as const;
+export const F2_READ_V2_PROJECT_CONTRACT_PRODUCT_COMMIT = "84f3708" as const;
 export const F2_READ_V2_PROJECT_CONTRACT_SHA256 =
   "de3de4eba89dc172df2f6a4120ad8c15bbe54b92f304769484e23e3786d70d81" as const;
+export const F2_READ_V2_SECRETARY_CONTRACT_PATH =
+  "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v2-secretary-addendum.md" as const;
+export const F2_READ_V2_SECRETARY_CONTRACT_PRODUCT_COMMIT = "c59525a" as const;
+export const F2_READ_V2_SECRETARY_CONTRACT_SHA256 =
+  "84cd3277d11b841bb7aa560f7e36255d9643c2d557d98c4cab124a32a26f3ce2" as const;
 
 export const F2_REQUEST_SCHEMA_VERSION = "syn.f2.shell-core-bridge.request.v1" as const;
 export const F2_RESPONSE_SCHEMA_VERSION = "syn.f2.shell-core-bridge.response.v1" as const;
@@ -48,7 +53,11 @@ export const F2_TRANSPORT_METHOD_STOP = "bridge.stop" as const;
 
 export type F2DomainMethod = (typeof F2_DOMAIN_METHODS)[number];
 export type F2BridgeMethod = F2DomainMethod | typeof F2_TRANSPORT_METHOD_STOP;
-export const F2_READ_V2_METHODS = ["attention.inbox_snapshot", "project.summary_snapshot"] as const;
+export const F2_READ_V2_METHODS = [
+  "attention.inbox_snapshot",
+  "project.summary_snapshot",
+  "secretary.brief_history_snapshot",
+] as const;
 export type F2ReadV2Method = (typeof F2_READ_V2_METHODS)[number];
 
 export const F2_EXTERNAL_REF_KINDS = ["thread_id", "desktop_id", "pairing_id"] as const;
@@ -177,7 +186,10 @@ export interface F2ReadV2RequestEnvelope<P = Record<string, never>> {
 }
 
 export interface F2ReadV2TypedResult {
-  result_kind: "attention_inbox_snapshot" | "project_summary_snapshot";
+  result_kind:
+    | "attention_inbox_snapshot"
+    | "project_summary_snapshot"
+    | "secretary_brief_history_snapshot";
   payload: Record<string, unknown>;
 }
 

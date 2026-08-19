@@ -1787,6 +1787,10 @@ msgstr "Branch protection rules blocked this merge."
 msgid "Branches"
 msgstr "Branches"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Brief items"
+msgstr "Brief items"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/BrowserDockSlot.tsx
 msgid "Bring back to panel"
 msgstr "Bring back to panel"
@@ -5504,6 +5508,10 @@ msgid "History"
 msgstr "History"
 
 #: src/renderer/views/HomeView.tsx
+msgid "History turns"
+msgstr "History turns"
+
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 #: src/renderer/views/SchedulesView/ScheduleEditor.tsx
 #: src/renderer/views/WelcomeOverlay.tsx
@@ -7290,6 +7298,10 @@ msgstr "No bookmarks yet — add the current page with the star."
 #: src/renderer/components/common/BranchSelector/parts/BranchListBox.tsx
 msgid "No branches found"
 msgstr "No branches found"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No brief or conversation history"
+msgstr "No brief or conversation history"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserEmptyState.tsx
 msgid "No browser tab open"
@@ -9097,6 +9109,7 @@ msgid "Reading each candidate's chat response…"
 msgstr "Reading each candidate's chat response…"
 
 #: src/renderer/components/thread/AgentDiscoveryScreen.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Ready"
 msgstr "Ready"
 
@@ -9207,6 +9220,10 @@ msgstr "Refresh registry"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunDetail.tsx
 msgid "Refresh run"
 msgstr "Refresh run"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh secretary"
+msgstr "Refresh secretary"
 
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"

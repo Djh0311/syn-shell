@@ -1786,6 +1786,10 @@ msgstr "ブランチ保護ルールにより、このマージがブロックさ
 msgid "Branches"
 msgstr "ブランチ"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Brief items"
+msgstr "ブリーフ項目"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/BrowserDockSlot.tsx
 msgid "Bring back to panel"
 msgstr "パネルに戻す"
@@ -5503,6 +5507,10 @@ msgid "History"
 msgstr "履歴"
 
 #: src/renderer/views/HomeView.tsx
+msgid "History turns"
+msgstr "履歴ターン"
+
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 #: src/renderer/views/SchedulesView/ScheduleEditor.tsx
 #: src/renderer/views/WelcomeOverlay.tsx
@@ -7288,6 +7296,10 @@ msgstr "ブックマークはまだありません。星アイコンで現在の
 #: src/renderer/components/common/BranchSelector/parts/BranchListBox.tsx
 msgid "No branches found"
 msgstr "ブランチが見つかりませんでした"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No brief or conversation history"
+msgstr "ブリーフまたは会話履歴はありません"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserEmptyState.tsx
 msgid "No browser tab open"
@@ -9095,6 +9107,7 @@ msgid "Reading each candidate's chat response…"
 msgstr "各候補のチャット回答を読み取っています…"
 
 #: src/renderer/components/thread/AgentDiscoveryScreen.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Ready"
 msgstr "準備完了"
 
@@ -9205,6 +9218,10 @@ msgstr "レジストリを更新する"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunDetail.tsx
 msgid "Refresh run"
 msgstr "実行を更新"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh secretary"
+msgstr "Secretary を更新"
 
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"

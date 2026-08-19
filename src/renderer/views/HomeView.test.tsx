@@ -67,6 +67,30 @@ describe("HomeView", () => {
     expect(container.querySelector(".poracode-provider-icon--external")).toBeInTheDocument();
     expect(container.querySelector(".poracode-provider-icon__generic")).not.toBeInTheDocument();
   });
+
+  it("renders the read-only secretary projection without message bodies", async () => {
+    window.poracode = {
+      getSynCoreSecretary: async () => ({
+        status: "ready",
+        dailyStatus: "READY",
+        orderedItemRefs: ["brief:item-1"],
+        turns: [
+          {
+            turnRef: "turn:1",
+            clientMessageRef: "input:1",
+            state: "SUCCEEDED",
+            startedAtUtc: "2026-08-20T00:00:00Z",
+          },
+        ],
+      }),
+    } as unknown as typeof window.poracode;
+
+    render(<HomeView />);
+
+    expect(await screen.findByText("Brief items")).toBeInTheDocument();
+    expect(screen.getByText("History turns")).toBeInTheDocument();
+    expect(screen.getAllByText("1", { selector: "p" })).toHaveLength(2);
+  });
 });
 
 function makeProject(): Project {

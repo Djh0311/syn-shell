@@ -7,6 +7,7 @@ import {
   House,
   Inbox,
   ListChecks,
+  MessageSquareText,
   Plus,
   RefreshCw,
 } from "lucide-react";
@@ -21,6 +22,7 @@ import { ThreadProviderIcon } from "@/renderer/components/providers/ThreadProvid
 import { RelativeTime } from "@/renderer/components/common/RelativeTime";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
 import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
+import type { SynCoreSecretaryProjection } from "@/shared/contracts/syn-core-secretary";
 
 function SynStatusPanel() {
   const { t } = useLingui();
@@ -262,6 +264,110 @@ function SynAttentionPanel() {
   );
 }
 
+function SynSecretaryPanel() {
+  const { t } = useLingui();
+  const [projection, setProjection] = useState<SynCoreSecretaryProjection | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  async function refresh() {
+    const bridge = typeof window !== "undefined" ? window.poracode : undefined;
+    if (!bridge || typeof bridge.getSynCoreSecretary !== "function") {
+      setProjection({ status: "unavailable", orderedItemRefs: [], turns: [] });
+      return;
+    }
+    setLoading(true);
+    try {
+      setProjection(await bridge.getSynCoreSecretary());
+    } catch (error) {
+      setProjection({
+        status: "error",
+        orderedItemRefs: [],
+        turns: [],
+        error: error instanceof Error ? error.message : String(error),
+      });
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    void refresh();
+    const retryTimer = window.setTimeout(() => void refresh(), 750);
+    return () => window.clearTimeout(retryTimer);
+  }, []);
+
+  const ready = projection?.status === "ready";
+  const dailyLabel =
+    projection?.dailyStatus === "READY"
+      ? t`Ready`
+      : projection?.dailyStatus === "DISABLED"
+        ? t`Disabled`
+        : t`Unavailable`;
+  return (
+    <section
+      className="w-full border border-[var(--hairline)] bg-[var(--background)] px-4 py-3"
+      aria-live="polite"
+    >
+      <div className="flex items-center gap-2">
+        <MessageSquareText className="size-4 text-muted" />
+        <h2 className="text-sm font-semibold text-foreground">
+          <Trans>Secretary</Trans>
+        </h2>
+        <span className="text-xs text-muted">
+          {!projection ? (
+            <Trans>Loading</Trans>
+          ) : projection.status === "error" ? (
+            <Trans>Error</Trans>
+          ) : ready ? (
+            dailyLabel
+          ) : (
+            <Trans>Unavailable</Trans>
+          )}
+        </span>
+        <button
+          type="button"
+          aria-label={t`Refresh secretary`}
+          title={t`Refresh secretary`}
+          className="ml-auto rounded p-1 text-muted transition-colors hover:bg-[var(--row-hover)] hover:text-foreground"
+          onClick={() => void refresh()}
+          disabled={loading}
+        >
+          <RefreshCw className={`size-3.5 ${loading ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      {ready ? (
+        <div className="mt-3 flex flex-col gap-2 text-xs">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-2 text-muted">
+            <div>
+              <span>
+                <Trans>Brief items</Trans>
+              </span>
+              <p className="font-mono tabular-nums text-foreground">
+                {projection.orderedItemRefs.length}
+              </p>
+            </div>
+            <div>
+              <span>
+                <Trans>History turns</Trans>
+              </span>
+              <p className="font-mono tabular-nums text-foreground">{projection.turns.length}</p>
+            </div>
+          </div>
+          {projection.orderedItemRefs.length === 0 && projection.turns.length === 0 ? (
+            <p className="text-muted">
+              <Trans>No brief or conversation history</Trans>
+            </p>
+          ) : null}
+        </div>
+      ) : projection?.error ? (
+        <p className="mt-2 truncate text-xs text-muted" title={projection.error}>
+          {projection.error}
+        </p>
+      ) : null}
+    </section>
+  );
+}
+
 export function HomeView() {
   const homeScopeEnabled = useSharedSettings((state) => state.homeScopeEnabled);
   const homeProject = useAppStore((state) => state.projects.find(isHomeProject));
@@ -290,6 +396,7 @@ export function HomeView() {
             <div className="flex w-full flex-col gap-8">
               <SynStatusPanel />
               <SynAttentionPanel />
+              <SynSecretaryPanel />
               {(homeScopeEnabled && homeProject) || projects.length > 0 ? (
                 <section>
                   <div className="flex flex-col gap-1">

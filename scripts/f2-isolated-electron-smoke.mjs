@@ -292,6 +292,7 @@ async function runGeneration(generation, register, externalRefs) {
     SYN_F2_PROBE_PLAN: planPath,
     SYN_F3_S02_ATTENTION: process.env.F3_S02_ATTENTION === "1" ? "1" : "0",
     SYN_F3_S03_PROJECTS: process.env.F3_S03_PROJECTS === "1" ? "1" : "0",
+    SYN_F3_S04_SECRETARY: process.env.F3_S04_SECRETARY === "1" ? "1" : "0",
   };
 
   const child = spawn(electronBin, [root], {

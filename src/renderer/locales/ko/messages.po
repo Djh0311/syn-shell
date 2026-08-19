@@ -1787,6 +1787,10 @@ msgstr "브랜치 보호 규칙이 이 병합을 차단했습니다."
 msgid "Branches"
 msgstr "브랜치"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Brief items"
+msgstr "브리프 항목"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/BrowserDockSlot.tsx
 msgid "Bring back to panel"
 msgstr "패널로 되돌리기"
@@ -5504,6 +5508,10 @@ msgid "History"
 msgstr "기록"
 
 #: src/renderer/views/HomeView.tsx
+msgid "History turns"
+msgstr "기록 턴"
+
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 #: src/renderer/views/SchedulesView/ScheduleEditor.tsx
 #: src/renderer/views/WelcomeOverlay.tsx
@@ -7290,6 +7298,10 @@ msgstr "아직 북마크가 없습니다 — 별표로 현재 페이지를 추�
 #: src/renderer/components/common/BranchSelector/parts/BranchListBox.tsx
 msgid "No branches found"
 msgstr "브랜치를 찾을 수 없습니다."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No brief or conversation history"
+msgstr "브리프 또는 대화 기록 없음"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserEmptyState.tsx
 msgid "No browser tab open"
@@ -9097,6 +9109,7 @@ msgid "Reading each candidate's chat response…"
 msgstr "각 후보의 채팅 응답을 읽는 중…"
 
 #: src/renderer/components/thread/AgentDiscoveryScreen.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Ready"
 msgstr "준비"
 
@@ -9207,6 +9220,10 @@ msgstr "레지스트리 새로 고침"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunDetail.tsx
 msgid "Refresh run"
 msgstr "실행 새로고침"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh secretary"
+msgstr "Secretary 새로 고침"
 
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"

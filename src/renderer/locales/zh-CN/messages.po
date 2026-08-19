@@ -1787,6 +1787,10 @@ msgstr "分支保护规则阻止了这次合并。"
 msgid "Branches"
 msgstr "分支"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Brief items"
+msgstr "简报项目"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/BrowserDockSlot.tsx
 msgid "Bring back to panel"
 msgstr "移回面板"
@@ -5504,6 +5508,10 @@ msgid "History"
 msgstr "历史记录"
 
 #: src/renderer/views/HomeView.tsx
+msgid "History turns"
+msgstr "历史轮次"
+
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 #: src/renderer/views/SchedulesView/ScheduleEditor.tsx
 #: src/renderer/views/WelcomeOverlay.tsx
@@ -7289,6 +7297,10 @@ msgstr "暂无书签——点击星标添加当前页面。"
 #: src/renderer/components/common/BranchSelector/parts/BranchListBox.tsx
 msgid "No branches found"
 msgstr "未找到分支"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No brief or conversation history"
+msgstr "没有简报或对话历史"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserEmptyState.tsx
 msgid "No browser tab open"
@@ -9096,6 +9108,7 @@ msgid "Reading each candidate's chat response…"
 msgstr "正在读取每个候选项的聊天回复…"
 
 #: src/renderer/components/thread/AgentDiscoveryScreen.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Ready"
 msgstr "就绪"
 
@@ -9206,6 +9219,10 @@ msgstr "刷新注册表"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunDetail.tsx
 msgid "Refresh run"
 msgstr "刷新运行"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh secretary"
+msgstr "刷新秘书"
 
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"
