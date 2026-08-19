@@ -10,6 +10,7 @@ import {
   MessageSquareText,
   Plus,
   RefreshCw,
+  ScrollText,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useShallow } from "zustand/shallow";
@@ -23,6 +24,7 @@ import { RelativeTime } from "@/renderer/components/common/RelativeTime";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
 import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
 import type { SynCoreSecretaryProjection } from "@/shared/contracts/syn-core-secretary";
+import type { SynCoreAuditProjection } from "@/shared/contracts/syn-core-audit";
 
 function SynStatusPanel() {
   const { t } = useLingui();
@@ -368,6 +370,116 @@ function SynSecretaryPanel() {
   );
 }
 
+function SynAuditPanel() {
+  const { t } = useLingui();
+  const [projection, setProjection] = useState<SynCoreAuditProjection | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  async function refresh() {
+    const bridge = typeof window !== "undefined" ? window.poracode : undefined;
+    if (!bridge || typeof bridge.getSynCoreAudit !== "function") {
+      setProjection({ status: "unavailable", revision: 0, entries: [] });
+      return;
+    }
+    setLoading(true);
+    try {
+      setProjection(await bridge.getSynCoreAudit());
+    } catch (error) {
+      setProjection({
+        status: "error",
+        revision: 0,
+        entries: [],
+        error: error instanceof Error ? error.message : String(error),
+      });
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    void refresh();
+    const retryTimer = window.setTimeout(() => void refresh(), 750);
+    return () => window.clearTimeout(retryTimer);
+  }, []);
+
+  const ready = projection?.status === "ready";
+  const entries = projection?.entries.slice(0, 4) ?? [];
+  return (
+    <section
+      className="w-full border border-[var(--hairline)] bg-[var(--background)] px-4 py-3"
+      aria-live="polite"
+    >
+      <div className="flex items-center gap-2">
+        <ScrollText className="size-4 text-muted" />
+        <h2 className="text-sm font-semibold text-foreground">
+          <Trans>Audit ledger</Trans>
+        </h2>
+        <span className="text-xs text-muted">
+          {!projection ? (
+            <Trans>Loading</Trans>
+          ) : projection.status === "error" ? (
+            <Trans>Error</Trans>
+          ) : ready ? (
+            `${projection.entries.length}`
+          ) : (
+            <Trans>Unavailable</Trans>
+          )}
+        </span>
+        <button
+          type="button"
+          aria-label={t`Refresh audit`}
+          title={t`Refresh audit`}
+          className="ml-auto rounded p-1 text-muted transition-colors hover:bg-[var(--row-hover)] hover:text-foreground"
+          onClick={() => void refresh()}
+          disabled={loading}
+        >
+          <RefreshCw className={`size-3.5 ${loading ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      {ready ? (
+        <div className="mt-3 flex flex-col gap-2 text-xs">
+          <div className="flex items-center gap-2 text-muted">
+            <span>
+              <Trans>Revision</Trans>
+            </span>
+            <span className="font-mono tabular-nums text-foreground">{projection.revision}</span>
+            <span className="ml-auto">
+              <Trans>Entries</Trans>
+            </span>
+            <span className="font-mono tabular-nums text-foreground">
+              {projection.entries.length}
+            </span>
+          </div>
+          {entries.length > 0 ? (
+            <div className="flex flex-col gap-1.5">
+              {entries.map((entry) => (
+                <div key={entry.eventId} className="flex items-center gap-2 text-muted">
+                  <span className="min-w-0 flex-1 truncate" title={entry.eventType}>
+                    {entry.eventType}
+                  </span>
+                  {entry.targetRef ? (
+                    <span className="max-w-[45%] shrink-0 truncate font-mono text-foreground">
+                      {entry.targetRef}
+                    </span>
+                  ) : null}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p className="text-muted">
+              <Trans>No audit entries</Trans>
+            </p>
+          )}
+        </div>
+      ) : projection?.error ? (
+        <p className="mt-2 truncate text-xs text-muted" title={projection.error}>
+          {projection.error}
+        </p>
+      ) : null}
+    </section>
+  );
+}
+
 export function HomeView() {
   const homeScopeEnabled = useSharedSettings((state) => state.homeScopeEnabled);
   const homeProject = useAppStore((state) => state.projects.find(isHomeProject));
@@ -397,6 +509,7 @@ export function HomeView() {
               <SynStatusPanel />
               <SynAttentionPanel />
               <SynSecretaryPanel />
+              <SynAuditPanel />
               {(homeScopeEnabled && homeProject) || projects.length > 0 ? (
                 <section>
                   <div className="flex flex-col gap-1">

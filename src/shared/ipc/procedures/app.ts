@@ -11,6 +11,7 @@ import type { SynCoreStatusProjection } from "../../contracts/syn-core-status";
 import type { SynCoreAttentionProjection } from "../../contracts/syn-core-attention";
 import type { SynCoreProjectProjection } from "../../contracts/syn-core-project";
 import type { SynCoreSecretaryProjection } from "../../contracts/syn-core-secretary";
+import type { SynCoreAuditProjection } from "../../contracts/syn-core-audit";
 import {
   copyImageToClipboardPayloadSchema,
   createProjectDirectoryPayloadSchema,
@@ -116,6 +117,10 @@ export const appProcedures = {
   ),
   getSynCoreSecretary: defineNoArgProcedure<SynCoreSecretaryProjection, "main-local">(
     "getSynCoreSecretary",
+    "main-local",
+  ),
+  getSynCoreAudit: defineNoArgProcedure<SynCoreAuditProjection, "main-local">(
+    "getSynCoreAudit",
     "main-local",
   ),
   remoteHttpRequest: definePayloadProcedure<

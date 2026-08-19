@@ -1,4 +1,4 @@
-import { startTransition } from "react";
+import { startTransition, useEffect, useState } from "react";
 import { Trans, useLingui } from "@lingui/react/macro";
 import type { NewThreadMode } from "@/shared/contracts";
 import { isRemoteSession, isWindows } from "@/renderer/bridge";
@@ -10,6 +10,58 @@ import type { PreventSleep } from "@/shared/settings";
 import { SettingRow, SettingsPage } from "./SettingsForm";
 import { newThreadModeOptions, useLocalizedOptions } from "./settingsOptions";
 import { SidebarShortcutsSelector } from "./SidebarShortcutsSelector";
+import type { SynCoreAuditProjection } from "@/shared/contracts/syn-core-audit";
+
+function SynBridgeSettingsRow() {
+  const { t } = useLingui();
+  const [projection, setProjection] = useState<SynCoreAuditProjection | null>(null);
+
+  useEffect(() => {
+    const bridge = typeof window !== "undefined" ? window.poracode : undefined;
+    if (!bridge || typeof bridge.getSynCoreAudit !== "function") {
+      setProjection({ status: "unavailable", revision: 0, entries: [] });
+      return;
+    }
+    void bridge
+      .getSynCoreAudit()
+      .then(setProjection)
+      .catch((error) =>
+        setProjection({
+          status: "error",
+          revision: 0,
+          entries: [],
+          error: error instanceof Error ? error.message : String(error),
+        }),
+      );
+  }, []);
+
+  const config = projection?.bridgeConfig;
+  return (
+    <SettingRow
+      anchorId="general.synBridge"
+      title={t`Syn bridge configuration`}
+      description={<Trans>Read-only local core bridge settings for this desktop.</Trans>}
+    >
+      <div className="min-w-0 text-right text-xs text-muted">
+        {config ? (
+          <div className="flex max-w-[240px] flex-col gap-0.5">
+            <span>
+              <Trans>Transport</Trans>: {config.transport}
+            </span>
+            <span>
+              <Trans>Invocation policy</Trans>: {config.invocationClass}
+            </span>
+            <span>
+              <Trans>Read-only</Trans>: {config.readOnly ? t`Yes` : t`No`}
+            </span>
+          </div>
+        ) : (
+          <span>{projection?.status === "error" ? t`Error` : t`Unavailable`}</span>
+        )}
+      </div>
+    </SettingRow>
+  );
+}
 
 export function GeneralSettings() {
   const { t } = useLingui();
@@ -64,6 +116,8 @@ export function GeneralSettings() {
           }}
         />
       </SettingRow>
+
+      {!remote && <SynBridgeSettingsRow />}
 
       <SettingRow
         anchorId="general.commitPrLanguage"

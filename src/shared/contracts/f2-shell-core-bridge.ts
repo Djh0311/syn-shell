@@ -31,6 +31,11 @@ export const F2_READ_V2_SECRETARY_CONTRACT_PATH =
 export const F2_READ_V2_SECRETARY_CONTRACT_PRODUCT_COMMIT = "c59525a" as const;
 export const F2_READ_V2_SECRETARY_CONTRACT_SHA256 =
   "84cd3277d11b841bb7aa560f7e36255d9643c2d557d98c4cab124a32a26f3ce2" as const;
+export const F2_READ_V2_AUDIT_CONTRACT_PATH =
+  "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v2-audit-addendum.md" as const;
+export const F2_READ_V2_AUDIT_CONTRACT_PRODUCT_COMMIT = "1900801" as const;
+export const F2_READ_V2_AUDIT_CONTRACT_SHA256 =
+  "0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b" as const;
 
 export const F2_REQUEST_SCHEMA_VERSION = "syn.f2.shell-core-bridge.request.v1" as const;
 export const F2_RESPONSE_SCHEMA_VERSION = "syn.f2.shell-core-bridge.response.v1" as const;
@@ -57,6 +62,7 @@ export const F2_READ_V2_METHODS = [
   "attention.inbox_snapshot",
   "project.summary_snapshot",
   "secretary.brief_history_snapshot",
+  "audit.ledger_snapshot",
 ] as const;
 export type F2ReadV2Method = (typeof F2_READ_V2_METHODS)[number];
 
@@ -189,7 +195,8 @@ export interface F2ReadV2TypedResult {
   result_kind:
     | "attention_inbox_snapshot"
     | "project_summary_snapshot"
-    | "secretary_brief_history_snapshot";
+    | "secretary_brief_history_snapshot"
+    | "audit_ledger_snapshot";
   payload: Record<string, unknown>;
 }
 

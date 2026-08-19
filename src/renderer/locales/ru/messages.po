@@ -1480,6 +1480,10 @@ msgstr "Внимание"
 msgid "Audio"
 msgstr "Звук"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "Журнал аудита"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "Войти"
@@ -4467,6 +4471,10 @@ msgstr "Введите пароль SSH."
 msgid "Enter valid JSON."
 msgstr "Введите допустимый JSON."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "Записи"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "Окружение"
@@ -4505,6 +4513,7 @@ msgstr "ошибка"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "Прервано"
 msgid "Interrupted: agent session ended before completion."
 msgstr "Прервано: сессия агента завершилась до окончания."
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "Политика вызова"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "Курсив"
@@ -7239,6 +7252,7 @@ msgid "Next tab"
 msgstr "Следующая вкладка"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "Нет"
 
@@ -7290,6 +7304,10 @@ msgstr "Пока нет отслеженных коммитов, PR или ра�
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "Нет архивированных тредов."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "Нет записей аудита"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9100,6 +9118,14 @@ msgstr "Перезапустить неудачные задания"
 msgid "Read only"
 msgstr "Только чтение"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "Только чтение"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "Настройки локального мостика ядра только для чтения на этом рабочем столе."
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "Чтение изменений каждого кандидата…"
@@ -9200,6 +9226,10 @@ msgstr "Обновить {label}"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "Обновить внимание"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "Обновить аудит"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9846,6 +9876,10 @@ msgstr "На ревью"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "Просмотр изменений каждого кандидата, чтобы порекомендовать победителя."
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "Ревизия"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11391,6 +11425,10 @@ msgstr "Перейти к предыдущей вкладке"
 msgid "Switch workspace"
 msgstr "Сменить рабочую область"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Настройка моста Syn"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Проекты Syn"
@@ -12196,6 +12234,10 @@ msgstr "Транскрибирование голоса"
 msgid "Translucent sidebar"
 msgstr "Полупрозрачная боковая панель"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "Транспорт"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "Сейчас в тренде"
@@ -12527,6 +12569,7 @@ msgstr "Не назначено"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "Недоступно"
 
@@ -13480,6 +13523,7 @@ msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "Да"
 

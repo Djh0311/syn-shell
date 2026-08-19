@@ -1480,6 +1480,10 @@ msgstr "Attention"
 msgid "Audio"
 msgstr "Audio"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "Registre d'audit"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "S'authentifier"
@@ -4467,6 +4471,10 @@ msgstr "Saisissez le mot de passe SSH."
 msgid "Enter valid JSON."
 msgstr "Saisissez un JSON valide."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "Entrées"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "Environnement"
@@ -4505,6 +4513,7 @@ msgstr "erreur"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "Interrompue"
 msgid "Interrupted: agent session ended before completion."
 msgstr "Interrompu : la session de l'agent s'est terminée avant la fin."
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "Politique d'invocation"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "Italique"
@@ -7238,6 +7251,7 @@ msgid "Next tab"
 msgstr "Onglet suivant"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "Non"
 
@@ -7289,6 +7303,10 @@ msgstr "Aucun commit IA, PR ou résolution de conflit suivi pour l'instant."
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "Aucun fil de discussion archivé."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "Aucune entrée d'audit"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9099,6 +9117,14 @@ msgstr "Réexécuter les tâches en échec"
 msgid "Read only"
 msgstr "Lecture seule"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "Lecture seule"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "Paramètres en lecture seule du pont du cœur local pour ce bureau."
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "Lecture des modifications de chaque candidat…"
@@ -9199,6 +9225,10 @@ msgstr "Actualiser {label}"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "Actualiser l’attention"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "Actualiser l'audit"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9845,6 +9875,10 @@ msgstr "À examiner"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "Examen des modifications de chaque candidat pour recommander un gagnant."
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "Révision"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11390,6 +11424,10 @@ msgstr "Passer à l'onglet précédent"
 msgid "Switch workspace"
 msgstr "Changer d'espace de travail"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Configuration du pont Syn"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Projets Syn"
@@ -12195,6 +12233,10 @@ msgstr "Transcription de la voix"
 msgid "Translucent sidebar"
 msgstr "Barre latérale translucide"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "Transport"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "Tendances actuelles"
@@ -12526,6 +12568,7 @@ msgstr "Non attribué"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "Indisponible"
 
@@ -13479,6 +13522,7 @@ msgid "WSL: {distro}"
 msgstr "WSL : {distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "Oui"
 

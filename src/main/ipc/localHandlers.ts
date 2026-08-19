@@ -85,6 +85,7 @@ import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status
 import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
 import type { SynCoreProjectProjection } from "@/shared/contracts/syn-core-project";
 import type { SynCoreSecretaryProjection } from "@/shared/contracts/syn-core-secretary";
+import type { SynCoreAuditProjection } from "@/shared/contracts/syn-core-audit";
 import { UsageLoginManager } from "../usageLogin/UsageLoginManager";
 import type { SshConnectionManager } from "../ssh/SshConnectionManager";
 import type { ScheduleService } from "../schedules/ScheduleService";
@@ -101,6 +102,7 @@ interface CreateLocalIpcHandlersOptions {
   getSynCoreAttention?(): Promise<SynCoreAttentionProjection>;
   getSynCoreProjects?(): Promise<SynCoreProjectProjection>;
   getSynCoreSecretary?(): Promise<SynCoreSecretaryProjection>;
+  getSynCoreAudit?(): Promise<SynCoreAuditProjection>;
   getMainWindow(): BrowserWindow | null;
   getBrowserPanelManager(): BrowserPanelManager | null;
   getRemoteAccessServer(): RemoteAccessServer | null;
@@ -231,6 +233,9 @@ export function createLocalIpcHandlers(
     getSynCoreSecretary: () =>
       options.getSynCoreSecretary?.() ??
       Promise.resolve({ status: "unavailable", orderedItemRefs: [], turns: [] }),
+    getSynCoreAudit: () =>
+      options.getSynCoreAudit?.() ??
+      Promise.resolve({ status: "unavailable", revision: 0, entries: [] }),
     pickFolder: async (defaultPath) => {
       const result = await dialog.showOpenDialog(options.getMainWindow()!, {
         properties: ["openDirectory"],

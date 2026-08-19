@@ -61,6 +61,7 @@ import { readSynCoreStatus } from "./syncore/readSynCoreStatus";
 import { readSynCoreAttention } from "./syncore/readSynCoreAttention";
 import { readSynCoreProjects } from "./syncore/readSynCoreProjects";
 import { readSynCoreSecretary } from "./syncore/readSynCoreSecretary";
+import { readSynCoreAudit } from "./syncore/readSynCoreAudit";
 import type { SynCoreClient as SynCoreClientType } from "./syncore/SynCoreClient";
 import { createAutoUpdaterController } from "./updates/autoUpdater";
 import { showOsNotification } from "./osNotifications";
@@ -1129,6 +1130,7 @@ if (!hasSingleInstanceLock) {
           getSynCoreAttention: () => readSynCoreAttention(synCoreClient),
           getSynCoreProjects: () => readSynCoreProjects(synCoreClient),
           getSynCoreSecretary: () => readSynCoreSecretary(synCoreClient),
+          getSynCoreAudit: () => readSynCoreAudit(synCoreClient),
           getMainWindow: () => mainWindow,
           getBrowserPanelManager: () => browserPanelManager,
           getRemoteAccessServer: controller.getServer,

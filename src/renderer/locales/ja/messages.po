@@ -1479,6 +1479,10 @@ msgstr "注意"
 msgid "Audio"
 msgstr "オーディオ"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "監査台帳"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "認証"
@@ -4466,6 +4470,10 @@ msgstr "SSH パスワードを入力してください。"
 msgid "Enter valid JSON."
 msgstr "有効なJSONを入力してください。"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "エントリ"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "環境"
@@ -4504,6 +4512,7 @@ msgstr "エラー"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5931,6 +5940,10 @@ msgstr "中断"
 msgid "Interrupted: agent session ended before completion."
 msgstr "中断されました: エージェントセッションが完了前に終了しました。"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "呼び出しポリシー"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "イタリック体"
@@ -7237,6 +7250,7 @@ msgid "Next tab"
 msgstr "次のタブ"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "いいえ"
 
@@ -7288,6 +7302,10 @@ msgstr "AIによるコミット、PR、競合解決はまだ記録されてい�
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "アーカイブされたスレッドはありません。"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "監査エントリなし"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9098,6 +9116,14 @@ msgstr "失敗したジョブを再実行"
 msgid "Read only"
 msgstr "読み取り専用"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "読み取り専用"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "このデスクトップのローカルコアブリッジ読み取り専用設定。"
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "各候補の変更を読み込んでいます…"
@@ -9198,6 +9224,10 @@ msgstr "{label} を更新する"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "注意を更新"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "監査を更新"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9844,6 +9874,10 @@ msgstr "レビュー中"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "各候補の変更を確認して勝者を推薦します。"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "リビジョン"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11389,6 +11423,10 @@ msgstr "前のタブに切り替え"
 msgid "Switch workspace"
 msgstr "ワークスペースを切り替え"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Synブリッジ設定"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Synプロジェクト"
@@ -12194,6 +12232,10 @@ msgstr "音声の文字起こし"
 msgid "Translucent sidebar"
 msgstr "半透明のサイドバー"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "トランスポート"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "現在のトレンド"
@@ -12525,6 +12567,7 @@ msgstr "未割り当て"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "利用不可"
 
@@ -13478,6 +13521,7 @@ msgid "WSL: {distro}"
 msgstr "WSL：{distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "はい"
 

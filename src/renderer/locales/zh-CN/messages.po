@@ -1480,6 +1480,10 @@ msgstr "注意"
 msgid "Audio"
 msgstr "音频"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "审计账本"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "身份验证"
@@ -4467,6 +4471,10 @@ msgstr "请输入 SSH 密码。"
 msgid "Enter valid JSON."
 msgstr "请输入有效的 JSON。"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "条目"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "环境"
@@ -4505,6 +4513,7 @@ msgstr "错误"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "已中断"
 msgid "Interrupted: agent session ended before completion."
 msgstr "已中断：代理会话在完成之前结束。"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "调用策略"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "斜体"
@@ -7238,6 +7251,7 @@ msgid "Next tab"
 msgstr "下一个选项卡"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "否"
 
@@ -7289,6 +7303,10 @@ msgstr "暂未记录任何AI提交、PR或冲突解决。"
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "没有存档的线程。"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "暂无审计条目"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9099,6 +9117,14 @@ msgstr "重新运行失败的作业"
 msgid "Read only"
 msgstr "只读"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "只读"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "此桌面的本地核心桥只读设置。"
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "正在读取每个候选的更改…"
@@ -9199,6 +9225,10 @@ msgstr "刷新 {label}"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "刷新关注状态"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "刷新审计"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9845,6 +9875,10 @@ msgstr "待我审核"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "正在查看每个候选的更改以推荐优胜者。"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "修订号"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11390,6 +11424,10 @@ msgstr "切换到上一个选项卡"
 msgid "Switch workspace"
 msgstr "切换工作区"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Syn 桥配置"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Syn 项目"
@@ -12195,6 +12233,10 @@ msgstr "正在转录语音"
 msgid "Translucent sidebar"
 msgstr "半透明侧边栏"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "传输"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "当前热门"
@@ -12526,6 +12568,7 @@ msgstr "未分配"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "不可用"
 
@@ -13479,6 +13522,7 @@ msgid "WSL: {distro}"
 msgstr "WSL：{distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "是"
 

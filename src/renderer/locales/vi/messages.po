@@ -1480,6 +1480,10 @@ msgstr "Chú ý"
 msgid "Audio"
 msgstr "Âm thanh"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "Sổ kiểm toán"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "Xác thực"
@@ -4467,6 +4471,10 @@ msgstr "Nhập mật khẩu SSH."
 msgid "Enter valid JSON."
 msgstr "Nhập JSON hợp lệ."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "Mục"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "Môi trường"
@@ -4505,6 +4513,7 @@ msgstr "lỗi"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "Bị gián đoạn"
 msgid "Interrupted: agent session ended before completion."
 msgstr "Bị gián đoạn: phiên tác nhân đã kết thúc trước khi hoàn thành."
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "Chính sách gọi"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "Nghiêng"
@@ -7239,6 +7252,7 @@ msgid "Next tab"
 msgstr "Tab tiếp theo"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "Không"
 
@@ -7290,6 +7304,10 @@ msgstr "Chưa ghi nhận commit, PR hay giải quyết xung đột nào bằng A
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "Không có luồng nào đã lưu trữ."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "Không có mục kiểm toán"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9100,6 +9118,14 @@ msgstr "Chạy lại các công việc thất bại"
 msgid "Read only"
 msgstr "Chỉ đọc"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "Chỉ đọc"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "Cài đặt cầu nối lõi cục bộ chỉ đọc cho máy tính này."
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "Đang đọc các thay đổi của từng ứng viên…"
@@ -9200,6 +9226,10 @@ msgstr "Làm mới {label}"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "Làm mới mục chú ý"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "Làm mới kiểm toán"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9846,6 +9876,10 @@ msgstr "Đang xem xét"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "Đang xem xét các thay đổi của từng ứng viên để đề xuất ứng viên thắng."
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "Bản sửa đổi"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11391,6 +11425,10 @@ msgstr "Chuyển đến tab trước"
 msgid "Switch workspace"
 msgstr "Chuyển không gian làm việc"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Cấu hình cầu nối Syn"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Du an Syn"
@@ -12196,6 +12234,10 @@ msgstr "Phiên âm giọng nói"
 msgid "Translucent sidebar"
 msgstr "Thanh bên trong suốt"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "Giao thức truyền"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "Đang thịnh hành"
@@ -12527,6 +12569,7 @@ msgstr "Chưa gán"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "Không khả dụng"
 
@@ -13480,6 +13523,7 @@ msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "Có"
 

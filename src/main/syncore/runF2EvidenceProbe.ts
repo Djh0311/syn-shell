@@ -142,6 +142,18 @@ export async function runF2EvidenceProbeIfConfigured(
       });
     }
 
+    if (env.SYN_F3_S05_AUDIT === "1") {
+      const audit = requireOk(
+        await client.callReadV2("audit.ledger_snapshot", {}),
+        "audit.ledger_snapshot",
+      );
+      pairs.push({
+        request_method: audit.method,
+        request_id: audit.request_id,
+        response: audit,
+      });
+    }
+
     if (plan.generation === 2) {
       if (register.receipt.replayed !== true) {
         throw new Error("generation-2 register must have receipt.replayed=true");

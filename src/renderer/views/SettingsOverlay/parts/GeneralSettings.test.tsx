@@ -1,5 +1,5 @@
 import { fireEvent, screen } from "@testing-library/react";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderWithI18n as render } from "@/renderer/testUtils/i18n";
 
 const bridgeMock = vi.hoisted(() => ({
@@ -17,9 +17,14 @@ import { GeneralSettings } from "./GeneralSettings";
 
 describe("GeneralSettings", () => {
   beforeEach(() => {
+    window.poracode = undefined as unknown as typeof window.poracode;
     bridgeMock.isRemoteSession.mockReturnValue(false);
     bridgeMock.isWindows.mockReturnValue(true);
     useSharedSettings.setState({ launchAtStartup: true, startMinimized: true });
+  });
+
+  afterEach(() => {
+    window.poracode = undefined as unknown as typeof window.poracode;
   });
 
   it("shows desktop-only editor LSP controls in local sessions", () => {
@@ -34,6 +39,30 @@ describe("GeneralSettings", () => {
     expect(screen.getByText("Prevent sleep")).toBeInTheDocument();
     expect(screen.getByRole("tablist", { name: "Prevent sleep" })).toBeInTheDocument();
     expect(screen.queryByText("Pull requests shortcut")).not.toBeInTheDocument();
+  });
+
+  it("shows the explicit read-only Syn bridge configuration", async () => {
+    window.poracode = {
+      getSynCoreAudit: async () => ({
+        status: "ready",
+        revision: 1,
+        entries: [],
+        bridgeConfig: {
+          transport: "local-core-bridge",
+          readOnly: true,
+          invocationClass: "CORE_LOCAL_NO_PROVIDER",
+          contractId: "f2-shell-core-bridge-v2-audit-addendum",
+          method: "audit.ledger_snapshot",
+        },
+      }),
+    } as unknown as typeof window.poracode;
+
+    render(<GeneralSettings />);
+
+    expect(await screen.findByText("Syn bridge configuration")).toBeInTheDocument();
+    expect(screen.getByText(/Transport: local-core-bridge/)).toBeInTheDocument();
+    expect(screen.getByText(/Invocation policy: CORE_LOCAL_NO_PROVIDER/)).toBeInTheDocument();
+    expect(screen.getByText(/Read-only: Yes/)).toBeInTheDocument();
   });
 
   it("groups sidebar shortcuts in a reorderable visibility selector", () => {

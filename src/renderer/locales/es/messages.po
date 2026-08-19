@@ -1480,6 +1480,10 @@ msgstr "Atención"
 msgid "Audio"
 msgstr "Audio"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "Registro de auditoría"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "Autenticar"
@@ -4467,6 +4471,10 @@ msgstr "Introduce la contraseña SSH."
 msgid "Enter valid JSON."
 msgstr "Introduce un JSON válido."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "Entradas"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "Entorno"
@@ -4505,6 +4513,7 @@ msgstr "error"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "Interrumpida"
 msgid "Interrupted: agent session ended before completion."
 msgstr "Interrumpido: la sesión del agente terminó antes de completarse."
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "Política de invocación"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "Cursiva"
@@ -7239,6 +7252,7 @@ msgid "Next tab"
 msgstr "Pestaña siguiente"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "No"
 
@@ -7290,6 +7304,10 @@ msgstr "Aún no se han registrado commits, PRs ni resoluciones de conflictos con
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "No hay hilos archivados."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "No hay entradas de auditoría"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9100,6 +9118,14 @@ msgstr "Volver a ejecutar los trabajos fallidos"
 msgid "Read only"
 msgstr "Solo lectura"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "Solo lectura"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "Configuración de solo lectura del puente local del núcleo para este escritorio."
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "Leyendo los cambios de cada candidato…"
@@ -9200,6 +9226,10 @@ msgstr "Actualizar {label}"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "Actualizar atención"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "Actualizar auditoría"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9846,6 +9876,10 @@ msgstr "Para revisar"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "Revisando los cambios de cada candidato para recomendar un ganador."
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "Revisión"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11391,6 +11425,10 @@ msgstr "Cambiar a la pestaña anterior"
 msgid "Switch workspace"
 msgstr "Cambiar de espacio de trabajo"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Configuración del puente de Syn"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Proyectos de Syn"
@@ -12196,6 +12234,10 @@ msgstr "Transcribiendo voz"
 msgid "Translucent sidebar"
 msgstr "Panel lateral translúcido"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "Transporte"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "Tendencias actuales"
@@ -12527,6 +12569,7 @@ msgstr "Sin asignar"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "No disponible"
 
@@ -13480,6 +13523,7 @@ msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "Sí"
 

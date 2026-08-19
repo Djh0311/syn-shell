@@ -78,6 +78,7 @@ export const MAIN_LOCAL_PROCEDURE_NAMES = [
   "getSynCoreAttention",
   "getSynCoreProjects",
   "getSynCoreSecretary",
+  "getSynCoreAudit",
   "pickFolder",
   "pickFiles",
   "saveClipboardImage",

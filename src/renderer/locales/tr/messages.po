@@ -1480,6 +1480,10 @@ msgstr "Dikkat"
 msgid "Audio"
 msgstr "Ses"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Audit ledger"
+msgstr "Denetim günlüğü"
+
 #: src/renderer/components/mcp/McpServersManager.tsx
 msgid "Authenticate"
 msgstr "Kimlik doğrula"
@@ -4467,6 +4471,10 @@ msgstr "SSH parolasını girin."
 msgid "Enter valid JSON."
 msgstr "Geçerli bir JSON girin."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Entries"
+msgstr "Kayıtlar"
+
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Environment"
 msgstr "Ortam"
@@ -4505,6 +4513,7 @@ msgstr "hata"
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5932,6 +5941,10 @@ msgstr "Kesintiye uğradı"
 msgid "Interrupted: agent session ended before completion."
 msgstr "Kesintiye uğradı: Ajan oturumu tamamlanmadan sona erdi."
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Invocation policy"
+msgstr "Çağrı ilkesi"
+
 #: src/renderer/views/MainView/parts/RightPanel/parts/NotesPanel/NotesEditor.tsx
 msgid "Italic"
 msgstr "italik"
@@ -7239,6 +7252,7 @@ msgid "Next tab"
 msgstr "Sonraki sekme"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "No"
 msgstr "Hayır"
 
@@ -7290,6 +7304,10 @@ msgstr "Henüz yapay zeka commit'leri, PR'ları veya çakışma çözümleri izl
 #: src/renderer/views/SettingsOverlay/parts/ArchivedThreadsSettings.tsx
 msgid "No archived threads."
 msgstr "Arşivlenmiş konu yok."
+
+#: src/renderer/views/HomeView.tsx
+msgid "No audit entries"
+msgstr "Denetim kaydı yok"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/parts/BrowserBookmarkBar.tsx
 msgid "No bookmarks yet — add the current page with the star."
@@ -9100,6 +9118,14 @@ msgstr "Başarısız işleri yeniden çalıştır"
 msgid "Read only"
 msgstr "Salt okunur"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only"
+msgstr "Salt okunur"
+
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Read-only local core bridge settings for this desktop."
+msgstr "Bu masaüstü için salt okunur yerel çekirdek köprüsü ayarları."
+
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
 msgstr "Her adayın değişiklikleri okunuyor…"
@@ -9200,6 +9226,10 @@ msgstr "{label} sağlayıcısını yenile"
 #: src/renderer/views/HomeView.tsx
 msgid "Refresh attention"
 msgstr "Dikkati yenile"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh audit"
+msgstr "Denetimi yenile"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"
@@ -9846,6 +9876,10 @@ msgstr "İncelediklerim"
 #: src/renderer/views/ExperimentView/ExperimentView.tsx
 #~ msgid "Reviewing each candidate's changes to recommend a winner."
 #~ msgstr "Bir kazanan önermek için her adayın değişiklikleri inceleniyor."
+
+#: src/renderer/views/HomeView.tsx
+msgid "Revision"
+msgstr "Sürüm"
 
 #: src/renderer/views/SettingsOverlay/parts/RemoteAccessSettings.tsx
 msgid "Revoke {name}"
@@ -11391,6 +11425,10 @@ msgstr "Önceki sekmeye geç"
 msgid "Switch workspace"
 msgstr "Çalışma alanını değiştir"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Syn bridge configuration"
+msgstr "Syn köprüsü yapılandırması"
+
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
 msgid "Syn projects"
 msgstr "Syn projeleri"
@@ -12196,6 +12234,10 @@ msgstr "Sesi yazıya dökme"
 msgid "Translucent sidebar"
 msgstr "Yarı saydam kenar çubuğu"
 
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
+msgid "Transport"
+msgstr "Aktarım"
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 msgid "Trending now"
 msgstr "Şu anda trend"
@@ -12527,6 +12569,7 @@ msgstr "Atanmamış"
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/views/HomeView.tsx
 #: src/renderer/views/MainView/parts/Sidebar/Sidebar.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Unavailable"
 msgstr "Kullanılamıyor"
 
@@ -13480,6 +13523,7 @@ msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
+#: src/renderer/views/SettingsOverlay/parts/GeneralSettings.tsx
 msgid "Yes"
 msgstr "Evet"
 

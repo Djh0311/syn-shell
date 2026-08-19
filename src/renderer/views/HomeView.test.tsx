@@ -83,6 +83,18 @@ describe("HomeView", () => {
           },
         ],
       }),
+      getSynCoreAudit: async () => ({
+        status: "ready",
+        revision: 7,
+        entries: [{ eventId: "audit:1", eventType: "workflow_state_initialized" }],
+        bridgeConfig: {
+          transport: "local-core-bridge",
+          readOnly: true,
+          invocationClass: "CORE_LOCAL_NO_PROVIDER",
+          contractId: "f2-shell-core-bridge-v2-audit-addendum",
+          method: "audit.ledger_snapshot",
+        },
+      }),
     } as unknown as typeof window.poracode;
 
     render(<HomeView />);
@@ -90,6 +102,9 @@ describe("HomeView", () => {
     expect(await screen.findByText("Brief items")).toBeInTheDocument();
     expect(screen.getByText("History turns")).toBeInTheDocument();
     expect(screen.getAllByText("1", { selector: "p" })).toHaveLength(2);
+    expect(await screen.findByText("Audit ledger")).toBeInTheDocument();
+    expect(screen.getByText("workflow_state_initialized")).toBeInTheDocument();
+    expect(screen.getByText("7")).toBeInTheDocument();
   });
 });
 
