@@ -12,7 +12,7 @@ lifecycle.
   F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
   → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
   stage file archived under done/2026-08/)
-- Active stage: `shell-F3`; current leaf: `S03-project-summary-slot`
+- Active stage: `shell-F3`; current leaf: `S04-secretary-brief-history-slot`
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
 - Formal F0+F1 closeout:
@@ -60,6 +60,8 @@ S01 independent acceptance passed at candidate `e1a89916` after a bounded
 localization repair; the S01 leaf is archived under `done/2026-08/`. S02
 closed with candidate `bfa74b6e` and two-generation evidence in
 `F3S02-isolated-app-evidence`; its CLI basename preflight correction was part
-of that slice and is not a separate leaf. S03 is now current.
+of that slice and is not a separate leaf. S03 closed with candidate
+`ab15d94c` and two-generation evidence in `F3S03-isolated-app-evidence`.
+S04 is now current; it is read-only and has no send/model/provider path.
 Authorization remains the closed two-field JSON. F4/F5, real providers,
 credentials, push, and compatibility changes remain outside this stage.

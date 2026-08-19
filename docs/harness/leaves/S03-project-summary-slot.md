@@ -1,6 +1,22 @@
 # S03 - Project list and ProjectSummary slot
 
-Status: `CURRENT / CONSTRUCTION_OPEN`
+Status: `DONE / CONSTRUCTION_CLOSED`
+
+Implementer: Codex fallback (Grok unavailable: provider quota error).
+Codex review: PASS against all four done-standard items.
+
+Carrier commits:
+
+- Syn core `2d2dfd9` and `84f3708` (M1 read port, v2 project addendum,
+  fixture case)
+- syn-shell `ab15d94c` (project projection, sidebar surface, tests, locales)
+- syn-shell `ebd74c47` (two-generation isolated evidence)
+
+Evidence: `docs/harness/reports/F3S03-isolated-app-evidence/` contains both
+window PNGs, ready receipts, identity/NDJSON pairs, timeline, and a passing
+launcher receipt. The v2 project method returned `F2_OK` in both generations;
+the same project id was restored and the summary-unavailable state was shown
+without leaking source refs or paths.
 
 Implementer: Codex fallback while Grok is unavailable; keep the fallback
 limited to this leaf's exact write surface.
@@ -38,4 +54,4 @@ interactions remain intact.
 
 No provider/model/credential calls, project writes, thread/composer changes,
 new navigation, compatibility identifiers, protected supervisor/backend paths,
-push, or S04/S05 implementation.
+or push.
