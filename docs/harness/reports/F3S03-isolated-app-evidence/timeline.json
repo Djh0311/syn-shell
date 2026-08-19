@@ -1,0 +1,68 @@
+[
+  {
+    "at": "2026-08-19T21:55:36.673Z",
+    "ms": 1787176536674,
+    "event": "scratch-prepared",
+    "appDataRoot": "/home/synadmin/workspace/syn-shell/.f2-isolated/core-root/local.codex.governance.workbench",
+    "indexSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/index-seed.json",
+    "tasksSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/tasks-seed.md",
+    "coreBinary": "/home/synadmin/workspace/syn/prototypes/productized-desktop-shell/src-tauri/target/debug/codex-governance-workbench",
+    "coreBinarySha256": "edc64b96e3f4fc262bebc8996ece3541beabba5f49a16f5fbe12e699f8d959fe"
+  },
+  {
+    "at": "2026-08-19T21:55:36.675Z",
+    "ms": 1787176536675,
+    "event": "generation-1-start",
+    "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
+    "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
+    "cdpPort": 9334
+  },
+  {
+    "at": "2026-08-19T21:55:36.695Z",
+    "ms": 1787176536695,
+    "event": "generation-1-spawn-shell",
+    "pid": 1448192
+  },
+  {
+    "at": "2026-08-19T21:55:42.171Z",
+    "ms": 1787176542171,
+    "event": "kill-shell",
+    "pid": 1448192,
+    "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
+  },
+  {
+    "at": "2026-08-19T21:55:42.284Z",
+    "ms": 1787176542285,
+    "event": "shell-exited",
+    "pid": 1448192,
+    "exit": "0"
+  },
+  {
+    "at": "2026-08-19T21:55:44.298Z",
+    "ms": 1787176544298,
+    "event": "generation-2-start",
+    "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
+    "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
+    "cdpPort": 9335
+  },
+  {
+    "at": "2026-08-19T21:55:44.301Z",
+    "ms": 1787176544301,
+    "event": "generation-2-spawn-shell",
+    "pid": 1448981
+  },
+  {
+    "at": "2026-08-19T21:55:49.969Z",
+    "ms": 1787176549969,
+    "event": "kill-shell",
+    "pid": 1448981,
+    "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
+  },
+  {
+    "at": "2026-08-19T21:55:50.088Z",
+    "ms": 1787176550088,
+    "event": "shell-exited",
+    "pid": 1448981,
+    "exit": "0"
+  }
+]
