@@ -47,3 +47,6 @@ website/out/
 
 # F1 isolated Electron scratch (not evidence)
 .f1-isolated/
+
+# F2 isolated Electron + core-root scratch (not evidence)
+.f2-isolated/

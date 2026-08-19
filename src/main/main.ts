@@ -54,6 +54,9 @@ import {
   type ComputerUseMcpIngressInfo,
 } from "./computer-use";
 import { SupervisorClient } from "./supervisor/SupervisorClient";
+import { SynCoreClient } from "./syncore/SynCoreClient";
+import { loadSynCoreBridgeConfigFromEnv } from "./syncore/loadSynCoreBridgeConfig";
+import { runF2EvidenceProbeIfConfigured } from "./syncore/runF2EvidenceProbe";
 import { createAutoUpdaterController } from "./updates/autoUpdater";
 import { showOsNotification } from "./osNotifications";
 import { createMainWindow } from "./window/createMainWindow";
@@ -1221,6 +1224,21 @@ if (!hasSingleInstanceLock) {
         appControlsMcpReady,
       ]);
       supervisorClient.start(paths.baseDir);
+      const synCoreConfig = loadSynCoreBridgeConfigFromEnv(process.env);
+      let synCoreClient: SynCoreClient | null = null;
+      if (synCoreConfig) {
+        synCoreClient = new SynCoreClient({
+          config: synCoreConfig,
+          reportError: (error, tags) => {
+            captureMainException(error, tags);
+          },
+        });
+        synCoreClient.start();
+        void runF2EvidenceProbeIfConfigured(synCoreClient).catch((error) => {
+          console.error("[syncore] F2 evidence probe failed:", error);
+          captureMainException(error, { "poracode.feature_area": "syncore" });
+        });
+      }
       scheduleService.start();
       prWatchService.start();
       gitStateService.start();
@@ -1275,6 +1293,8 @@ if (!hasSingleInstanceLock) {
         scheduleService.dispose();
         prWatchService.dispose();
         gitStateService.dispose();
+        synCoreClient?.dispose();
+        synCoreClient = null;
         supervisorClient.dispose();
         windowsJobObjectManager?.dispose();
         windowsJobObjectManager = null;

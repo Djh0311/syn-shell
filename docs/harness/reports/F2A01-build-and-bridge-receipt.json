@@ -1,0 +1,33 @@
+{
+  "leaf": "F2A01-shell-core-bridge-client",
+  "stage": "shell-F2",
+  "date": "2026-08-19",
+  "synHead": "b33038e814828bfd7cdab97c54bc3b8760376624",
+  "synProductCommit": "b0f7dde906d24498d9cb849f27b1a22ff1f600f4",
+  "b0f7ddeIsAncestor": true,
+  "contractPath": "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v1.md",
+  "contractSha256": "d10f00447f980ede6381981e7270a5de854198ad4c9c6cb945abf0a252a1f3a9",
+  "coreBuild": {
+    "cwd": "/home/synadmin/workspace/syn/prototypes/productized-desktop-shell/src-tauri",
+    "command": "CARGO_TARGET_DIR=/tmp/f2-shell-core-b33038e cargo build --offline",
+    "sourceSha": "b33038e814828bfd7cdab97c54bc3b8760376624",
+    "targetDir": "/tmp/f2-shell-core-b33038e",
+    "binaryPath": "/tmp/f2-shell-core-b33038e/debug/codex-governance-workbench",
+    "binarySha256": "39d544ca8dccf0c8c8c6e5101a5e76a790d01d1d6ec560ce72cd48a41f30c351",
+    "binaryBytes": 443415584,
+    "reusedF2AcceptTarget629e4b2": false,
+    "wroteSynRepo": false
+  },
+  "unitTests": {
+    "command": "pnpm exec vitest run --configLoader runner src/main/syncore",
+    "passed": 7,
+    "failed": 0,
+    "evidenceClass": "UNIT_ONLY_NOT_REAL_PROCESS"
+  },
+  "isolatedBridgeWindow": {
+    "command": "SYN_CORE_BINARY=/tmp/f2-shell-core-b33038e/debug/codex-governance-workbench node scripts/f2-isolated-electron-smoke.mjs",
+    "exitCode": 0,
+    "evidenceDir": "docs/harness/reports/F2A01-isolated-app-evidence",
+    "launcherReceiptOk": true
+  }
+}
