@@ -1,11 +1,11 @@
 {
   "ok": true,
   "generation": 2,
-  "pid": 1304765,
-  "elapsedMs": 228,
+  "pid": 1348457,
+  "elapsedMs": 246,
   "request_ids": [
-    "f2:role_session.secretary_status:c42ef674-4fa1-4666-885f-cdd99f79c008",
-    "f2:role_session.global_supervisor_status:7e1b8422-758d-4bec-8124-2365f49d43bf",
-    "f2:organization.register_stable_member:9826b56b-021d-4837-a6e1-ce2e2307f654"
+    "f2:role_session.secretary_status:d16786a7-02b8-4c65-92ca-484a7e70dcff",
+    "f2:role_session.global_supervisor_status:4382eab0-6713-4ad9-b612-14c016a7d37e",
+    "f2:organization.register_stable_member:cd706c65-ca9b-4bb7-9833-b198fdf07f87"
   ]
 }

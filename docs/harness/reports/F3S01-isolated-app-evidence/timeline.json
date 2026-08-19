@@ -1,7 +1,7 @@
 [
   {
-    "at": "2026-08-19T20:12:48.876Z",
-    "ms": 1787170368877,
+    "at": "2026-08-19T20:46:02.428Z",
+    "ms": 1787172362428,
     "event": "scratch-prepared",
     "appDataRoot": "/home/synadmin/workspace/syn-shell/.f2-isolated/core-root/local.codex.governance.workbench",
     "indexSeedPath": "/home/synadmin/workspace/syn-shell/.f2-isolated/seeds/index-seed.json",
@@ -10,59 +10,59 @@
     "coreBinarySha256": "39d544ca8dccf0c8c8c6e5101a5e76a790d01d1d6ec560ce72cd48a41f30c351"
   },
   {
-    "at": "2026-08-19T20:12:48.878Z",
-    "ms": 1787170368878,
+    "at": "2026-08-19T20:46:02.429Z",
+    "ms": 1787172362430,
     "event": "generation-1-start",
     "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
     "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
     "cdpPort": 9334
   },
   {
-    "at": "2026-08-19T20:12:48.898Z",
-    "ms": 1787170368898,
+    "at": "2026-08-19T20:46:02.462Z",
+    "ms": 1787172362462,
     "event": "generation-1-spawn-shell",
-    "pid": 1303917
+    "pid": 1347645
   },
   {
-    "at": "2026-08-19T20:12:54.370Z",
-    "ms": 1787170374370,
+    "at": "2026-08-19T20:46:07.993Z",
+    "ms": 1787172367993,
     "event": "kill-shell",
-    "pid": 1303917,
+    "pid": 1347645,
     "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
   },
   {
-    "at": "2026-08-19T20:12:54.474Z",
-    "ms": 1787170374474,
+    "at": "2026-08-19T20:46:08.115Z",
+    "ms": 1787172368115,
     "event": "shell-exited",
-    "pid": 1303917,
+    "pid": 1347645,
     "exit": "0"
   },
   {
-    "at": "2026-08-19T20:12:56.488Z",
-    "ms": 1787170376488,
+    "at": "2026-08-19T20:46:10.129Z",
+    "ms": 1787172370129,
     "event": "generation-2-start",
     "home": "/home/synadmin/workspace/syn-shell/.f2-isolated/home",
     "baseDir": "/home/synadmin/workspace/syn-shell/.f2-isolated/app-data",
     "cdpPort": 9335
   },
   {
-    "at": "2026-08-19T20:12:56.490Z",
-    "ms": 1787170376490,
+    "at": "2026-08-19T20:46:10.132Z",
+    "ms": 1787172370132,
     "event": "generation-2-spawn-shell",
-    "pid": 1304765
+    "pid": 1348457
   },
   {
-    "at": "2026-08-19T20:13:02.143Z",
-    "ms": 1787170382143,
+    "at": "2026-08-19T20:46:15.790Z",
+    "ms": 1787172375790,
     "event": "kill-shell",
-    "pid": 1304765,
+    "pid": 1348457,
     "note": "SIGTERM the Electron shell; not a core-SIGKILL test"
   },
   {
-    "at": "2026-08-19T20:13:02.264Z",
-    "ms": 1787170382264,
+    "at": "2026-08-19T20:46:15.919Z",
+    "ms": 1787172375919,
     "event": "shell-exited",
-    "pid": 1304765,
+    "pid": 1348457,
     "exit": "0"
   }
 ]
