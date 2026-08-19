@@ -2960,6 +2960,7 @@ msgstr "Підключайте постачальників AI, які може 
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/plugins/PluginDetail.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Connected"
 msgstr "Підключено"
 
@@ -4014,6 +4015,7 @@ msgstr "Вимкніть рівні, які зовнішній провайде�
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Disabled"
 msgstr "Вимкнено"
@@ -4359,6 +4361,7 @@ msgid "Enable this plugin's skills and servers for new threads."
 msgstr "Увімкнути навички та сервери цього плагіна для нових тредів."
 
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/SingleAgentSettings/SingleAgentSettings.tsx
 msgid "Enabled"
 msgstr "Увімкнено"
@@ -4493,6 +4496,7 @@ msgstr "помилка"
 #: src/renderer/components/thread/ThreadErrorDock.tsx
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5324,6 +5328,10 @@ msgstr "глобальний npm"
 msgid "global pnpm"
 msgstr "глобальний pnpm"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Global supervisor"
+msgstr ""
+
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
 msgstr "Назад в історії навігації"
@@ -6125,6 +6133,7 @@ msgid "Live {0}"
 msgstr "Онлайн {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Loading"
 msgstr "Завантаження"
 
@@ -7211,6 +7220,10 @@ msgstr "Наступний запуск: {0}"
 #: src/renderer/commands/registry.ts
 msgid "Next tab"
 msgstr "Наступна вкладка"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No"
+msgstr ""
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8769,6 +8782,10 @@ msgstr "Навички проєкту доступні, лише коли аге
 #~ msgid "Project skills override global skills with the same name and are available only when agents run in this project."
 #~ msgstr "Навички проєкту перевизначають однойменні глобальні навички й доступні лише коли агенти працюють у цьому проєкті."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Project writes"
+msgstr ""
+
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
 msgstr "Перевизначення для конкретного проєкту поверх глобальних налаштувань пошуку."
@@ -9045,6 +9062,10 @@ msgstr "Перезапустити всі завдання"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunList.tsx
 msgid "Re-run failed jobs"
 msgstr "Перезапустити невдалі завдання"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Read only"
+msgstr ""
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -10234,6 +10255,10 @@ msgstr "Пошук..."
 msgid "Searching…"
 msgstr "Пошук…"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Secretary"
+msgstr ""
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
 #~ msgstr "Каталог із фокусом на безпеці та перевіреними метаданими навичок."
@@ -11307,6 +11332,10 @@ msgstr "Перейти до попередньої вкладки"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Змінити робочу область"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Syn status"
+msgstr ""
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -12434,6 +12463,7 @@ msgid "Unassigned"
 msgstr "Не призначено"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Unavailable"
 msgstr "Недоступно"
 
@@ -13385,6 +13415,10 @@ msgstr "Базова папка WSL"
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Yes"
+msgstr ""
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

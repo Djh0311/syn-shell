@@ -81,6 +81,7 @@ import {
 } from "@/shared/crossagentRanking";
 import { headersToRecord, readBoundedResponseBody } from "@/shared/http";
 import type { PoracodePaths } from "@/shared/poracodePaths";
+import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
 import { UsageLoginManager } from "../usageLogin/UsageLoginManager";
 import type { SshConnectionManager } from "../ssh/SshConnectionManager";
 import type { ScheduleService } from "../schedules/ScheduleService";
@@ -93,6 +94,7 @@ import {
 } from "../legacyDataMigration";
 
 interface CreateLocalIpcHandlersOptions {
+  getSynCoreStatus?(): Promise<SynCoreStatusProjection>;
   getMainWindow(): BrowserWindow | null;
   getBrowserPanelManager(): BrowserPanelManager | null;
   getRemoteAccessServer(): RemoteAccessServer | null;
@@ -201,6 +203,14 @@ export function createLocalIpcHandlers(
     });
   };
   return defineMainLocalIpcHandlers({
+    getSynCoreStatus: () =>
+      options.getSynCoreStatus?.() ??
+      Promise.resolve({
+        bridge: "unavailable",
+        secretary: null,
+        globalSupervisor: null,
+        observedAt: Date.now(),
+      }),
     pickFolder: async (defaultPath) => {
       const result = await dialog.showOpenDialog(options.getMainWindow()!, {
         properties: ["openDirectory"],

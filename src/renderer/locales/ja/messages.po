@@ -2959,6 +2959,7 @@ msgstr "OpenCode が使用できる AI プロバイダーをここで接続し�
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/plugins/PluginDetail.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Connected"
 msgstr "接続済み"
 
@@ -4013,6 +4014,7 @@ msgstr "外部プロバイダーがまとめてしまうレベルを無効化し
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Disabled"
 msgstr "無効"
@@ -4358,6 +4360,7 @@ msgid "Enable this plugin's skills and servers for new threads."
 msgstr "このプラグインのスキルとサーバーを新しいスレッドで有効にします。"
 
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/SingleAgentSettings/SingleAgentSettings.tsx
 msgid "Enabled"
 msgstr "有効"
@@ -4492,6 +4495,7 @@ msgstr "エラー"
 #: src/renderer/components/thread/ThreadErrorDock.tsx
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5323,6 +5327,10 @@ msgstr "グローバル npm"
 msgid "global pnpm"
 msgstr "グローバル pnpm"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Global supervisor"
+msgstr ""
+
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
 msgstr "ナビゲーション履歴で戻る"
@@ -6124,6 +6132,7 @@ msgid "Live {0}"
 msgstr "ライブ {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Loading"
 msgstr "読み込み中"
 
@@ -7209,6 +7218,10 @@ msgstr "次回の実行: {0}"
 #: src/renderer/commands/registry.ts
 msgid "Next tab"
 msgstr "次のタブ"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No"
+msgstr ""
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8767,6 +8780,10 @@ msgstr "プロジェクトスキルは、エージェントがこのプロジェ
 #~ msgid "Project skills override global skills with the same name and are available only when agents run in this project."
 #~ msgstr "プロジェクトスキルは同名のグローバルスキルを上書きし、エージェントがこのプロジェクトで実行される場合にのみ利用できます。"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Project writes"
+msgstr ""
+
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
 msgstr "グローバル検索設定に加えてプロジェクト固有のオーバーライド。"
@@ -9043,6 +9060,10 @@ msgstr "すべてのジョブを再実行"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunList.tsx
 msgid "Re-run failed jobs"
 msgstr "失敗したジョブを再実行"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Read only"
+msgstr ""
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -10232,6 +10253,10 @@ msgstr "検索中..."
 msgid "Searching…"
 msgstr "検索中…"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Secretary"
+msgstr ""
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
 #~ msgstr "検証済みのスキルメタデータを備えたセキュリティ重視のディレクトリ。"
@@ -11305,6 +11330,10 @@ msgstr "前のタブに切り替え"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "ワークスペースを切り替え"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Syn status"
+msgstr ""
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -12432,6 +12461,7 @@ msgid "Unassigned"
 msgstr "未割り当て"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Unavailable"
 msgstr "利用不可"
 
@@ -13383,6 +13413,10 @@ msgstr "WSL ベースフォルダー"
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "WSL: {distro}"
 msgstr "WSL：{distro}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Yes"
+msgstr ""
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

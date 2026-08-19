@@ -2960,6 +2960,7 @@ msgstr "Połącz dostawców AI, których może używać OpenCode, i wyloguj się
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/plugins/PluginDetail.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Connected"
 msgstr "Połączono"
 
@@ -4014,6 +4015,7 @@ msgstr "Wyłącz poziomy, które zewnętrzny dostawca scala (np. zostaw tylko Hi
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Disabled"
 msgstr "Wyłączone"
@@ -4359,6 +4361,7 @@ msgid "Enable this plugin's skills and servers for new threads."
 msgstr "Włącz umiejętności i serwery tej wtyczki dla nowych wątków."
 
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/SingleAgentSettings/SingleAgentSettings.tsx
 msgid "Enabled"
 msgstr "Włączone"
@@ -4493,6 +4496,7 @@ msgstr "błąd"
 #: src/renderer/components/thread/ThreadErrorDock.tsx
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5324,6 +5328,10 @@ msgstr "globalny npm"
 msgid "global pnpm"
 msgstr "globalny pnpm"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Global supervisor"
+msgstr ""
+
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
 msgstr "Cofnij w historii nawigacji"
@@ -6125,6 +6133,7 @@ msgid "Live {0}"
 msgstr "Na żywo {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Loading"
 msgstr "Ładowanie"
 
@@ -7211,6 +7220,10 @@ msgstr "Następne uruchomienie: {0}"
 #: src/renderer/commands/registry.ts
 msgid "Next tab"
 msgstr "Następna karta"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No"
+msgstr ""
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8769,6 +8782,10 @@ msgstr "Umiejętności projektu są dostępne tylko wtedy, gdy agenci działają
 #~ msgid "Project skills override global skills with the same name and are available only when agents run in this project."
 #~ msgstr "Umiejętności projektu zastępują globalne umiejętności o tej samej nazwie i są dostępne tylko wtedy, gdy agenci działają w tym projekcie."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Project writes"
+msgstr ""
+
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
 msgstr "Zastąpienia specyficzne dla projektu ponad globalnymi ustawieniami wyszukiwania."
@@ -9045,6 +9062,10 @@ msgstr "Uruchom ponownie wszystkie zadania"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunList.tsx
 msgid "Re-run failed jobs"
 msgstr "Uruchom ponownie nieudane zadania"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Read only"
+msgstr ""
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -10234,6 +10255,10 @@ msgstr "Wyszukiwanie..."
 msgid "Searching…"
 msgstr "Wyszukiwanie…"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Secretary"
+msgstr ""
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
 #~ msgstr "Katalog ukierunkowany na bezpieczeństwo ze zweryfikowanymi metadanymi skilli."
@@ -11307,6 +11332,10 @@ msgstr "Przełącz na poprzednią kartę"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Przełącz obszar roboczy"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Syn status"
+msgstr ""
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -12434,6 +12463,7 @@ msgid "Unassigned"
 msgstr "Nieprzypisany"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Unavailable"
 msgstr "Niedostępny"
 
@@ -13385,6 +13415,10 @@ msgstr "Folder bazowy WSL"
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Yes"
+msgstr ""
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

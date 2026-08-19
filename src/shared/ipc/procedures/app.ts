@@ -7,6 +7,7 @@ import {
 } from "../../keybindings";
 import { remoteGitSummariesSchema, type RemoteAccessPairingInfo } from "../../remote";
 import { defineIpcProcedure, defineNoArgProcedure, definePayloadProcedure } from "../core";
+import type { SynCoreStatusProjection } from "../../contracts/syn-core-status";
 import {
   copyImageToClipboardPayloadSchema,
   createProjectDirectoryPayloadSchema,
@@ -98,6 +99,10 @@ export interface RemoteHttpRequestResult {
 }
 
 export const appProcedures = {
+  getSynCoreStatus: defineNoArgProcedure<SynCoreStatusProjection, "main-local">(
+    "getSynCoreStatus",
+    "main-local",
+  ),
   remoteHttpRequest: definePayloadProcedure<
     RemoteHttpRequestPayload,
     RemoteHttpRequestResult,

@@ -1,4 +1,14 @@
-import { ArrowRight, FolderOpen, House, Plus } from "lucide-react";
+import {
+  Activity,
+  AlertCircle,
+  ArrowRight,
+  CheckCircle2,
+  FolderOpen,
+  House,
+  Plus,
+  RefreshCw,
+} from "lucide-react";
+import { useEffect, useState } from "react";
 import { useShallow } from "zustand/shallow";
 import { Trans } from "@lingui/react/macro";
 import { isHomeProject, isHomeProjectId } from "@/shared/homeScope";
@@ -7,6 +17,129 @@ import { useSharedSettings } from "@/renderer/state/sharedSettingsStore";
 import { openThread } from "@/renderer/actions/threadActions";
 import { ThreadProviderIcon } from "@/renderer/components/providers/ThreadProviderIcon";
 import { RelativeTime } from "@/renderer/components/common/RelativeTime";
+import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
+
+function SynStatusPanel() {
+  const [status, setStatus] = useState<SynCoreStatusProjection | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  async function refresh() {
+    const bridge = typeof window !== "undefined" ? window.poracode : undefined;
+    if (!bridge || typeof bridge.getSynCoreStatus !== "function") {
+      setStatus({
+        bridge: "unavailable",
+        secretary: null,
+        globalSupervisor: null,
+        observedAt: Date.now(),
+      });
+      return;
+    }
+    setLoading(true);
+    try {
+      setStatus(await bridge.getSynCoreStatus());
+    } catch (error) {
+      setStatus({
+        bridge: "error",
+        secretary: null,
+        globalSupervisor: null,
+        observedAt: Date.now(),
+        error: error instanceof Error ? error.message : String(error),
+      });
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    void refresh();
+    const retryTimer = window.setTimeout(() => void refresh(), 750);
+    return () => window.clearTimeout(retryTimer);
+  }, []);
+
+  const ready = status?.bridge === "ready";
+  return (
+    <section
+      className="w-full border border-[var(--hairline)] bg-[var(--background)] px-4 py-3"
+      aria-live="polite"
+    >
+      <div className="flex items-center gap-2">
+        {ready ? (
+          <CheckCircle2 className="size-4 text-green-500" />
+        ) : status?.bridge === "error" ? (
+          <AlertCircle className="size-4 text-red-400" />
+        ) : (
+          <Activity className="size-4 text-muted" />
+        )}
+        <h2 className="text-sm font-semibold text-foreground">
+          <Trans>Syn status</Trans>
+        </h2>
+        <span className="text-xs text-muted">
+          {!status ? (
+            <Trans>Loading</Trans>
+          ) : status.bridge === "error" ? (
+            <Trans>Error</Trans>
+          ) : ready ? (
+            <Trans>Connected</Trans>
+          ) : (
+            <Trans>Unavailable</Trans>
+          )}
+        </span>
+        <button
+          type="button"
+          aria-label="Refresh Syn status"
+          title="Refresh Syn status"
+          className="ml-auto rounded p-1 text-muted transition-colors hover:bg-[var(--row-hover)] hover:text-foreground"
+          onClick={() => void refresh()}
+          disabled={loading}
+        >
+          <RefreshCw className={`size-3.5 ${loading ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      {ready && status.secretary && status.globalSupervisor ? (
+        <div className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 text-xs">
+          <div>
+            <span className="text-muted">
+              <Trans>Secretary</Trans>
+            </span>
+            <p className="font-medium text-foreground">{status.secretary.sessionState ?? "-"}</p>
+          </div>
+          <div>
+            <span className="text-muted">
+              <Trans>Global supervisor</Trans>
+            </span>
+            <p className="font-medium text-foreground">
+              {status.globalSupervisor.availability ?? "-"}
+            </p>
+          </div>
+          <div>
+            <span className="text-muted">
+              <Trans>Read only</Trans>
+            </span>
+            <p className="font-medium text-foreground">
+              {status.globalSupervisor.readOnly === true ? <Trans>Yes</Trans> : <Trans>No</Trans>}
+            </p>
+          </div>
+          <div>
+            <span className="text-muted">
+              <Trans>Project writes</Trans>
+            </span>
+            <p className="font-medium text-foreground">
+              {status.globalSupervisor.projectWriteCapability === true ? (
+                <Trans>Enabled</Trans>
+              ) : (
+                <Trans>Disabled</Trans>
+              )}
+            </p>
+          </div>
+        </div>
+      ) : status?.error ? (
+        <p className="mt-2 truncate text-xs text-muted" title={status.error}>
+          {status.error}
+        </p>
+      ) : null}
+    </section>
+  );
+}
 
 export function HomeView() {
   const homeScopeEnabled = useSharedSettings((state) => state.homeScopeEnabled);
@@ -34,6 +167,7 @@ export function HomeView() {
         <div className="mx-auto flex h-full w-full max-w-[560px] flex-col">
           <div className="flex flex-1 flex-col justify-center">
             <div className="flex w-full flex-col gap-8">
+              <SynStatusPanel />
               {(homeScopeEnabled && homeProject) || projects.length > 0 ? (
                 <section>
                   <div className="flex flex-col gap-1">

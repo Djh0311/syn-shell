@@ -2960,6 +2960,7 @@ msgstr "Kết nối các nhà cung cấp AI mà OpenCode có thể dùng và đ�
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/plugins/PluginDetail.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Connected"
 msgstr "Đã kết nối"
 
@@ -4014,6 +4015,7 @@ msgstr "Tắt các mức mà nhà cung cấp bên ngoài gộp lại (ví dụ c
 
 #: src/renderer/components/mcp/McpServersManager.tsx
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/AISettings.tsx
 msgid "Disabled"
 msgstr "Đã tắt"
@@ -4359,6 +4361,7 @@ msgid "Enable this plugin's skills and servers for new threads."
 msgstr "Bật skill và máy chủ của plugin này cho các luồng mới."
 
 #: src/renderer/components/skills/SkillsManager.tsx
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/SingleAgentSettings/SingleAgentSettings.tsx
 msgid "Enabled"
 msgstr "Đã bật"
@@ -4493,6 +4496,7 @@ msgstr "lỗi"
 #: src/renderer/components/thread/ThreadErrorDock.tsx
 #: src/renderer/components/thread/ThreadHeaderStatus.tsx
 #: src/renderer/components/ui/toastContent.ts
+#: src/renderer/views/HomeView.tsx
 #: src/renderer/views/SettingsOverlay/parts/NotificationSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Error"
@@ -5324,6 +5328,10 @@ msgstr "npm toàn cục"
 msgid "global pnpm"
 msgstr "pnpm toàn cục"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Global supervisor"
+msgstr ""
+
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
 msgstr "Quay lại trong lịch sử điều hướng"
@@ -6125,6 +6133,7 @@ msgid "Live {0}"
 msgstr "Trực tuyến {0}"
 
 #: src/renderer/components/common/PixelLoader.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Loading"
 msgstr "Đang tải"
 
@@ -7211,6 +7220,10 @@ msgstr "Lần chạy tiếp theo: {0}"
 #: src/renderer/commands/registry.ts
 msgid "Next tab"
 msgstr "Tab tiếp theo"
+
+#: src/renderer/views/HomeView.tsx
+msgid "No"
+msgstr ""
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8769,6 +8782,10 @@ msgstr "Skill của dự án chỉ khả dụng khi agent chạy trong dự án 
 #~ msgid "Project skills override global skills with the same name and are available only when agents run in this project."
 #~ msgstr "Skill dự án ghi đè skill toàn cục có cùng tên và chỉ khả dụng khi tác tử chạy trong dự án này."
 
+#: src/renderer/views/HomeView.tsx
+msgid "Project writes"
+msgstr ""
+
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
 msgstr "Ghi đè dành riêng cho dự án ở đầu cài đặt tìm kiếm chung."
@@ -9045,6 +9062,10 @@ msgstr "Chạy lại tất cả công việc"
 #: src/renderer/views/GitHubActionsView/GitHubActionsRunList.tsx
 msgid "Re-run failed jobs"
 msgstr "Chạy lại các công việc thất bại"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Read only"
+msgstr ""
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -10234,6 +10255,10 @@ msgstr "Đang tìm kiếm..."
 msgid "Searching…"
 msgstr "Đang tìm kiếm…"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Secretary"
+msgstr ""
+
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
 #~ msgstr "Danh mục tập trung vào bảo mật với siêu dữ liệu skill đã được xác minh."
@@ -11307,6 +11332,10 @@ msgstr "Chuyển đến tab trước"
 #: src/renderer/views/MainView/parts/Sidebar/parts/SidebarWorkspaceSwitcher.tsx
 msgid "Switch workspace"
 msgstr "Chuyển không gian làm việc"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Syn status"
+msgstr ""
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -12434,6 +12463,7 @@ msgid "Unassigned"
 msgstr "Chưa gán"
 
 #: src/renderer/components/mcp/McpServersManager.tsx
+#: src/renderer/views/HomeView.tsx
 msgid "Unavailable"
 msgstr "Không khả dụng"
 
@@ -13385,6 +13415,10 @@ msgstr "Thư mục gốc WSL"
 #: src/renderer/views/SettingsOverlay/parts/AcpRegistrySettings.tsx
 msgid "WSL: {distro}"
 msgstr "WSL: {distro}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Yes"
+msgstr ""
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

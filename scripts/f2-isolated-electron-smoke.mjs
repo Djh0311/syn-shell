@@ -201,6 +201,41 @@ function captureScreenshot(wsUrl) {
   });
 }
 
+function skipWelcomeForEvidence(wsUrl) {
+  return new Promise((resolve, reject) => {
+    const ws = new WebSocket(wsUrl);
+    const timer = setTimeout(() => {
+      ws.close();
+      reject(new Error("cdp welcome-state setup timeout"));
+    }, 10000);
+    ws.addEventListener("open", () => {
+      ws.send(
+        JSON.stringify({
+          id: 1,
+          method: "Runtime.evaluate",
+          params: {
+            expression: 'localStorage.setItem("poracode-welcome-seen-v16", "true");',
+          },
+        }),
+      );
+      ws.send(JSON.stringify({ id: 2, method: "Page.reload", params: { ignoreCache: true } }));
+    });
+    ws.addEventListener("message", (event) => {
+      const msg = JSON.parse(String(event.data));
+      if (msg.id !== 2) return;
+      setTimeout(() => {
+        clearTimeout(timer);
+        ws.close();
+        resolve();
+      }, 750);
+    });
+    ws.addEventListener("error", (event) => {
+      clearTimeout(timer);
+      reject(event.error || new Error("cdp welcome-state setup error"));
+    });
+  });
+}
+
 async function waitForReady(generation) {
   const readyPath = join(evidenceDir, `gen${generation}-ready.json`);
   const deadline = Date.now() + waitMs;
@@ -281,6 +316,9 @@ async function runGeneration(generation, register, externalRefs) {
   const readyPromise = waitForReady(generation);
   try {
     cdp = await waitForPage(cdpPort);
+    if (process.env.F2_SKIP_WELCOME === "1") {
+      await skipWelcomeForEvidence(cdp.page.webSocketDebuggerUrl);
+    }
     await new Promise((r) => setTimeout(r, paintMs));
     const png = await captureScreenshot(cdp.page.webSocketDebuggerUrl);
     writeFileSync(screenshotPath, png);

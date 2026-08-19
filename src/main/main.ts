@@ -57,6 +57,8 @@ import { SupervisorClient } from "./supervisor/SupervisorClient";
 import { SynCoreClient } from "./syncore/SynCoreClient";
 import { loadSynCoreBridgeConfigFromEnv } from "./syncore/loadSynCoreBridgeConfig";
 import { runF2EvidenceProbeIfConfigured } from "./syncore/runF2EvidenceProbe";
+import { readSynCoreStatus } from "./syncore/readSynCoreStatus";
+import type { SynCoreClient as SynCoreClientType } from "./syncore/SynCoreClient";
 import { createAutoUpdaterController } from "./updates/autoUpdater";
 import { showOsNotification } from "./osNotifications";
 import { createMainWindow } from "./window/createMainWindow";
@@ -230,6 +232,7 @@ let browserExtractWindow: BrowserWindow | null = null;
 let tray: TrayHandle | null = null;
 let quickComposerShortcutManager: QuickComposerShortcutManager | null = null;
 let isQuitting = false;
+let synCoreClient: SynCoreClientType | null = null;
 
 function captureRendererProcessGone(
   details: RenderProcessGoneDetails,
@@ -1119,6 +1122,7 @@ if (!hasSingleInstanceLock) {
 
       registerIpcHandlers({
         localHandlers: createLocalIpcHandlers({
+          getSynCoreStatus: () => readSynCoreStatus(synCoreClient),
           getMainWindow: () => mainWindow,
           getBrowserPanelManager: () => browserPanelManager,
           getRemoteAccessServer: controller.getServer,
@@ -1225,7 +1229,6 @@ if (!hasSingleInstanceLock) {
       ]);
       supervisorClient.start(paths.baseDir);
       const synCoreConfig = loadSynCoreBridgeConfigFromEnv(process.env);
-      let synCoreClient: SynCoreClient | null = null;
       if (synCoreConfig) {
         synCoreClient = new SynCoreClient({
           config: synCoreConfig,

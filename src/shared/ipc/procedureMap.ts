@@ -74,6 +74,7 @@ export type IpcProcedureResult<Name extends IpcProcedureName> =
   IpcProcedureMap[Name]["__types"]["result"];
 
 export const MAIN_LOCAL_PROCEDURE_NAMES = [
+  "getSynCoreStatus",
   "pickFolder",
   "pickFiles",
   "saveClipboardImage",
