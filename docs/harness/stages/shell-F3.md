@@ -31,6 +31,6 @@ This stage is limited to the existing navigation slots in the new shell.
   open a separate leaf.
 - S02 closed with shell candidate `bfa74b6e`; S03 closed with shell candidate
   `ab15d94c`; S04 closed with shell product `6b4b357a` and evidence
-  `d99ccd36`; S05 construction is now open.
+  `d99ccd36`; S05 construction is closed pending the final checkpoint.
 - Push, compatibility identifiers, supervisor/backend paths, protected WIP,
   and real external business actions remain outside this stage.
