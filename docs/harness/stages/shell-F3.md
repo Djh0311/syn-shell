@@ -1,0 +1,29 @@
+# Stage shell-F3 - Syn status and read-only interface slots
+
+Status: `ACTIVE / S01_CHECKPOINT_PENDING`
+
+Source receipt: the 2026-08-20 F3 first-batch kickoff explicitly starts
+S01-S05 in this sister tree, with S01 and S05 independent acceptance stops.
+This stage is limited to the existing navigation slots in the new shell.
+
+## Sequence
+
+- [x] S00 preflight: coverage audit and isolated smoke polling hardening
+- [x] S01 Syn status slot: v1 read projection into the existing Home slot
+- [ ] S01 independent acceptance checkpoint
+- [ ] S02 attention/inbox read-only expansion and Home surface
+- [ ] S03 project list / ProjectSummary read-only expansion and Projects surface
+- [ ] S04 secretary brief/history read-only expansion and secretary surface
+- [ ] S05 audit ledger read-only expansion, audit/settings surfaces, and final checkpoint
+
+## Stage rules
+
+- The new shell navigation map is authoritative; no second navigation is added.
+- The renderer consumes a main-process read-only projection and never spawns,
+  touches stdio, or persists Syn-core responses as shell facts.
+- S01 uses only the frozen F2 v1 read methods. No contract v1 text or manifest
+  is changed, and no provider, model, credential, or business write is used.
+- Each slice requires focused tests, a complete normal-hook commit, and two
+  isolated no-account Electron generations with screenshot and NDJSON evidence.
+- Push, compatibility identifiers, supervisor/backend paths, protected WIP,
+  and real external business actions remain outside this stage.

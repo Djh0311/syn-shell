@@ -1,4 +1,4 @@
-# Syn-shell standalone Harness — F2 closed
+# Syn-shell standalone Harness - F3 active
 
 This is a **minimal standalone** Harness record for the sister working tree
 `/home/synadmin/workspace/syn-shell`. It is **not** the Syn-core Harness and
@@ -12,7 +12,7 @@ lifecycle.
   F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
   → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
   stage file archived under done/2026-08/)
-- Current leaf: **none**
+- Active stage: `shell-F3`; current leaf: `S01-syn-status-slot`
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
 - Formal F0+F1 closeout:
@@ -25,7 +25,8 @@ Historical F0/F1/F2 reports remain in `docs/harness/reports/`.
 
 ## Scope of this Harness
 
-F0 + F1 + F2 are **closed**. F2 closure is scoped by the full-F2
+F0 + F1 + F2 are **closed**. F3 is active at S01 and is scoped by the
+kickoff and current leaf above. F2 closure is scoped by the full-F2
 acceptance plus the 2026-08-20 scoped re-verdict (PASS, bound to syn
 `e511726b` / syn-shell `16f01df3`; contract SHA-256
 `a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55`).
@@ -55,7 +56,7 @@ Not proven and not started:
 
 ## Next
 
-No current leaf. Do not start F3 or any later stage until a later
-director kickoff. Known toolchain debts (default node still v22.23.2;
-`f2-isolated-electron-smoke.mjs` untimed CDP fetch poll) stay recorded
-and unfixed. Authorization remains the closed two-field JSON.
+S01 is complete in construction and stops for independent acceptance. S02
+must not start before the S01 checkpoint returns PASS. Authorization remains
+the closed two-field JSON. F4/F5, real providers, credentials, push, and
+compatibility changes remain outside this stage.
