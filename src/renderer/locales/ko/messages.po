@@ -1471,6 +1471,10 @@ msgstr "브라우저 선택 항목을 첨부했습니다."
 msgid "Attempt"
 msgstr "시도"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "주의"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "앱 내 카메라 스캔은 HTTPS에서만 작동합니다. 휴대폰의
 msgid "Inactive"
 msgstr "비활성"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "받은 편지함"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "동기화에 포함"
@@ -7489,6 +7497,10 @@ msgstr "마이크를 찾을 수 없습니다."
 msgid "No models found"
 msgstr "모델을 찾을 수 없습니다."
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "열린 주의 항목 없음"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "다른 에이전트가 설치되어 있지 않습니다."
@@ -7970,6 +7982,10 @@ msgstr "설치 및 추세 지표를 제공하는 공개 순위표입니다."
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "링크 열기"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "열린 루프"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "{0} 인증 새로 고침"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "{label} 새로고침"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "주의 새로 고침"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

@@ -1471,6 +1471,10 @@ msgstr "Вибір у браузері прикріплено."
 msgid "Attempt"
 msgstr "Спроба"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Увага"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "Сканування камерою в застосунку працює
 msgid "Inactive"
 msgstr "Неактивно"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Вхідні"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Додати до синхронізації"
@@ -7489,6 +7497,10 @@ msgstr "Мікрофон не знайдено."
 msgid "No models found"
 msgstr "Моделі не знайдено"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Немає відкритих елементів уваги"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Інших встановлених агентів немає"
@@ -7970,6 +7982,10 @@ msgstr "Відкритий рейтинг із показниками встан
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Відкривати посилання в"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Відкриті цикли"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "Оновити автентифікацію {0}"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "Оновити {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Оновити увагу"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

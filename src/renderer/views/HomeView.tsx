@@ -5,6 +5,8 @@ import {
   CheckCircle2,
   FolderOpen,
   House,
+  Inbox,
+  ListChecks,
   Plus,
   RefreshCw,
 } from "lucide-react";
@@ -18,6 +20,7 @@ import { openThread } from "@/renderer/actions/threadActions";
 import { ThreadProviderIcon } from "@/renderer/components/providers/ThreadProviderIcon";
 import { RelativeTime } from "@/renderer/components/common/RelativeTime";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
+import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
 
 function SynStatusPanel() {
   const { t } = useLingui();
@@ -142,6 +145,123 @@ function SynStatusPanel() {
   );
 }
 
+function SynAttentionPanel() {
+  const { t } = useLingui();
+  const [projection, setProjection] = useState<SynCoreAttentionProjection | null>(null);
+  const [loading, setLoading] = useState(false);
+
+  async function refresh() {
+    const bridge = typeof window !== "undefined" ? window.poracode : undefined;
+    if (!bridge || typeof bridge.getSynCoreAttention !== "function") {
+      setProjection({
+        bridge: "unavailable",
+        scopeSourceWatermark: null,
+        inboxItems: [],
+        openLoops: [],
+        observedAt: Date.now(),
+      });
+      return;
+    }
+    setLoading(true);
+    try {
+      setProjection(await bridge.getSynCoreAttention());
+    } catch (error) {
+      setProjection({
+        bridge: "error",
+        scopeSourceWatermark: null,
+        inboxItems: [],
+        openLoops: [],
+        observedAt: Date.now(),
+        error: error instanceof Error ? error.message : String(error),
+      });
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    void refresh();
+    const retryTimer = window.setTimeout(() => void refresh(), 750);
+    return () => window.clearTimeout(retryTimer);
+  }, []);
+
+  const ready = projection?.bridge === "ready";
+  const total = (projection?.inboxItems.length ?? 0) + (projection?.openLoops.length ?? 0);
+  const items = [...(projection?.inboxItems ?? []), ...(projection?.openLoops ?? [])].slice(0, 3);
+  return (
+    <section
+      className="w-full border border-[var(--hairline)] bg-[var(--background)] px-4 py-3"
+      aria-live="polite"
+    >
+      <div className="flex items-center gap-2">
+        <Inbox className={`size-4 ${ready && total > 0 ? "text-amber-400" : "text-muted"}`} />
+        <h2 className="text-sm font-semibold text-foreground">
+          <Trans>Attention</Trans>
+        </h2>
+        <span className="text-xs text-muted">
+          {!projection ? (
+            <Trans>Loading</Trans>
+          ) : projection.bridge === "error" ? (
+            <Trans>Error</Trans>
+          ) : ready ? (
+            `${total}`
+          ) : (
+            <Trans>Unavailable</Trans>
+          )}
+        </span>
+        <button
+          type="button"
+          aria-label={t`Refresh attention`}
+          title={t`Refresh attention`}
+          className="ml-auto rounded p-1 text-muted transition-colors hover:bg-[var(--row-hover)] hover:text-foreground"
+          onClick={() => void refresh()}
+          disabled={loading}
+        >
+          <RefreshCw className={`size-3.5 ${loading ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      {ready ? (
+        <div className="mt-3 flex flex-col gap-2 text-xs">
+          <div className="flex items-center gap-2 text-muted">
+            <Inbox className="size-3.5" />
+            <span>
+              <Trans>Inbox</Trans>
+            </span>
+            <span className="ml-auto font-mono tabular-nums text-foreground">
+              {projection.inboxItems.length}
+            </span>
+            <ListChecks className="ml-3 size-3.5" />
+            <span>
+              <Trans>Open loops</Trans>
+            </span>
+            <span className="font-mono tabular-nums text-foreground">
+              {projection.openLoops.length}
+            </span>
+          </div>
+          {items.length > 0 ? (
+            <div className="flex flex-col gap-1.5">
+              {items.map((item) => (
+                <div key={item.id} className="flex items-center gap-2 text-muted">
+                  <span className="min-w-0 flex-1 truncate">{item.priorityReason}</span>
+                  <span className="shrink-0 font-medium text-foreground">{item.status}</span>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p className="text-muted">
+              <Trans>No open attention</Trans>
+            </p>
+          )}
+        </div>
+      ) : projection?.error ? (
+        <p className="mt-2 truncate text-xs text-muted" title={projection.error}>
+          {projection.error}
+        </p>
+      ) : null}
+    </section>
+  );
+}
+
 export function HomeView() {
   const homeScopeEnabled = useSharedSettings((state) => state.homeScopeEnabled);
   const homeProject = useAppStore((state) => state.projects.find(isHomeProject));
@@ -169,6 +289,7 @@ export function HomeView() {
           <div className="flex flex-1 flex-col justify-center">
             <div className="flex w-full flex-col gap-8">
               <SynStatusPanel />
+              <SynAttentionPanel />
               {(homeScopeEnabled && homeProject) || projects.length > 0 ? (
                 <section>
                   <div className="flex flex-col gap-1">

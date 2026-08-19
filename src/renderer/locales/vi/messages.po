@@ -1471,6 +1471,10 @@ msgstr "Lựa chọn trình duyệt đính kèm."
 msgid "Attempt"
 msgstr "Lần thử"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Chú ý"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "Quét bằng camera trong ứng dụng chỉ hoạt động qua HTTPS. D
 msgid "Inactive"
 msgstr "Không hoạt động"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Hộp thư đến"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Thêm vào đồng bộ hóa"
@@ -7489,6 +7497,10 @@ msgstr "Không tìm thấy micrô."
 msgid "No models found"
 msgstr "Không tìm thấy mô hình nào"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Không có mục cần chú ý đang mở"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Không có tác nhân nào khác được cài đặt"
@@ -7970,6 +7982,10 @@ msgstr "Bảng xếp hạng mở với số liệu cài đặt và xu hướng."
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Mở liên kết trong"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Vòng lặp đang mở"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "Làm mới xác thực {0}"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "Làm mới {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Làm mới mục chú ý"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

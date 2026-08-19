@@ -8,8 +8,12 @@ import {
   type F2BridgeResponse,
   type F2EmptyParams,
   type F2ExternalRef,
+  type F2ReadV2Method,
+  type F2ReadV2RequestEnvelope,
+  type F2ReadV2Response,
+  type SynCoreBridgeResponse,
 } from "@/shared/contracts/f2-shell-core-bridge";
-import { buildBridgeRequest } from "./bridgeRequest";
+import { buildBridgeRequest, buildReadV2Request } from "./bridgeRequest";
 import type { SynCoreBridgeConfig } from "./loadSynCoreBridgeConfig";
 
 export interface SynCoreClientOptions {
@@ -18,15 +22,16 @@ export interface SynCoreClientOptions {
 }
 
 interface PendingRequest {
-  resolve: (value: F2BridgeResponse) => void;
+  resolve: (value: SynCoreBridgeResponse) => void;
   reject: (reason?: unknown) => void;
 }
 
-function isBridgeResponse(value: unknown): value is F2BridgeResponse {
+function isBridgeResponse(value: unknown): value is SynCoreBridgeResponse {
   if (typeof value !== "object" || value === null) return false;
   const record = value as Record<string, unknown>;
   return (
-    record.schema_version === "syn.f2.shell-core-bridge.response.v1" &&
+    (record.schema_version === "syn.f2.shell-core-bridge.response.v1" ||
+      record.schema_version === "syn.f2.shell-core-bridge.response.v2") &&
     typeof record.request_id === "string" &&
     typeof record.method === "string" &&
     typeof record.ok === "boolean"
@@ -152,24 +157,46 @@ export class SynCoreClient {
       ...(options?.externalRefs ? { externalRefs: options.externalRefs } : {}),
     });
 
-    return this.send(child, request);
+    return this.send<F2BridgeResponse>(child, request);
+  }
+
+  async callReadV2<P extends object>(
+    method: F2ReadV2Method,
+    params: P,
+    options?: { externalRefs?: F2ExternalRef[]; requestId?: string },
+  ): Promise<F2ReadV2Response> {
+    const child = this.child;
+    if (!child || child.killed || child.stdin.destroyed) {
+      return Promise.reject(new Error("Syn-core bridge is not running."));
+    }
+    const request = buildReadV2Request({
+      method,
+      params,
+      nowMs: Date.now(),
+      ...(this.options.config.maxRequestTimeoutMs !== undefined
+        ? { maxRequestTimeoutMs: this.options.config.maxRequestTimeoutMs }
+        : {}),
+      ...(options?.requestId ? { requestId: options.requestId } : {}),
+      ...(options?.externalRefs ? { externalRefs: options.externalRefs } : {}),
+    });
+    return this.send<F2ReadV2Response>(child, request);
   }
 
   async stopBridge(): Promise<F2BridgeResponse> {
     return this.call<F2EmptyParams>(F2_TRANSPORT_METHOD_STOP, {});
   }
 
-  private send(
+  private send<T extends SynCoreBridgeResponse>(
     child: ChildProcessWithoutNullStreams,
-    request: F2BridgeRequestEnvelope<unknown>,
-  ): Promise<F2BridgeResponse> {
+    request: F2BridgeRequestEnvelope<unknown> | F2ReadV2RequestEnvelope<unknown>,
+  ): Promise<T> {
     const line = `${JSON.stringify(request)}\n`;
     const timeoutMs =
       request.deadline_unix_ms !== undefined
         ? Math.max(1, request.deadline_unix_ms - Date.now() + 250)
         : 5_000;
 
-    return new Promise<F2BridgeResponse>((resolve, reject) => {
+    return new Promise<T>((resolve, reject) => {
       const timeout = setTimeout(() => {
         if (this.pendingRequests.delete(request.request_id)) {
           reject(new Error(`Syn-core bridge request "${request.method}" timed out.`));
@@ -177,13 +204,13 @@ export class SynCoreClient {
       }, timeoutMs);
       timeout.unref?.();
 
-      const settle = (fn: (value: F2BridgeResponse) => void, value: F2BridgeResponse): void => {
+      const settle = (fn: (value: T) => void, value: T): void => {
         clearTimeout(timeout);
         fn(value);
       };
 
       this.pendingRequests.set(request.request_id, {
-        resolve: (value) => settle(resolve, value),
+        resolve: (value) => settle(resolve, value as T),
         reject: (reason) => {
           clearTimeout(timeout);
           reject(reason);

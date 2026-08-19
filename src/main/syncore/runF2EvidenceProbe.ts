@@ -7,6 +7,7 @@ import {
   type F2BridgeResponse,
   type F2ExternalRef,
   type F2RegisterStableMemberParams,
+  type F2ReadV2Response,
 } from "@/shared/contracts/f2-shell-core-bridge";
 import type { SynCoreClient } from "./SynCoreClient";
 
@@ -22,7 +23,7 @@ export interface F2ProbePlan {
 interface NdjsonPair {
   request_method: string;
   request_id: string;
-  response: F2BridgeResponse;
+  response: F2BridgeResponse | F2ReadV2Response;
 }
 
 function pickFields(
@@ -38,7 +39,10 @@ function pickFields(
   return out;
 }
 
-function requireOk(response: F2BridgeResponse, method: string): F2BridgeOkResponse {
+function requireOk(
+  response: F2BridgeResponse | F2ReadV2Response,
+  method: string,
+): F2BridgeOkResponse | (F2ReadV2Response & { ok: true }) {
   if (!response.ok) {
     throw new Error(
       `${method} failed: code=${response.code} ${JSON.stringify(response.error ?? {})}`,
@@ -101,6 +105,18 @@ export async function runF2EvidenceProbeIfConfigured(
       request_id: register.request_id,
       response: register,
     });
+
+    if (env.SYN_F3_S02_ATTENTION === "1") {
+      const attention = requireOk(
+        await client.callReadV2("attention.inbox_snapshot", {}),
+        "attention.inbox_snapshot",
+      );
+      pairs.push({
+        request_method: attention.method,
+        request_id: attention.request_id,
+        response: attention,
+      });
+    }
 
     if (plan.generation === 2) {
       if (register.receipt.replayed !== true) {

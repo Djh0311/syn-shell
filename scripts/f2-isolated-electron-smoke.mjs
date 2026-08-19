@@ -290,6 +290,7 @@ async function runGeneration(generation, register, externalRefs) {
     SYN_CORE_MAX_REQUEST_TIMEOUT_MS: "30000",
     SYN_F2_EVIDENCE_DIR: evidenceDir,
     SYN_F2_PROBE_PLAN: planPath,
+    SYN_F3_S02_ATTENTION: process.env.F3_S02_ATTENTION === "1" ? "1" : "0",
   };
 
   const child = spawn(electronBin, [root], {

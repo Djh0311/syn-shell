@@ -58,6 +58,7 @@ import { SynCoreClient } from "./syncore/SynCoreClient";
 import { loadSynCoreBridgeConfigFromEnv } from "./syncore/loadSynCoreBridgeConfig";
 import { runF2EvidenceProbeIfConfigured } from "./syncore/runF2EvidenceProbe";
 import { readSynCoreStatus } from "./syncore/readSynCoreStatus";
+import { readSynCoreAttention } from "./syncore/readSynCoreAttention";
 import type { SynCoreClient as SynCoreClientType } from "./syncore/SynCoreClient";
 import { createAutoUpdaterController } from "./updates/autoUpdater";
 import { showOsNotification } from "./osNotifications";
@@ -1123,6 +1124,7 @@ if (!hasSingleInstanceLock) {
       registerIpcHandlers({
         localHandlers: createLocalIpcHandlers({
           getSynCoreStatus: () => readSynCoreStatus(synCoreClient),
+          getSynCoreAttention: () => readSynCoreAttention(synCoreClient),
           getMainWindow: () => mainWindow,
           getBrowserPanelManager: () => browserPanelManager,
           getRemoteAccessServer: controller.getServer,

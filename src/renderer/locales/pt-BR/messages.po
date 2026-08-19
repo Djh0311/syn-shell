@@ -1471,6 +1471,10 @@ msgstr "Seleção de navegador anexada."
 msgid "Attempt"
 msgstr "Tentativa"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Atenção"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "A leitura pela câmera dentro do app só funciona por HTTPS. Use o app d
 msgid "Inactive"
 msgstr "Inativo"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Caixa de entrada"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Incluir na sincronização"
@@ -7489,6 +7497,10 @@ msgstr "Nenhum microfone encontrado."
 msgid "No models found"
 msgstr "Nenhum modelo encontrado"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Nenhuma atenção aberta"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Nenhum outro agente instalado"
@@ -7970,6 +7982,10 @@ msgstr "Ranking aberto com métricas de instalações e tendências."
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Abrir links em"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Loops abertos"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "Atualizar autenticação de {0}"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "Atualizar {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Atualizar atenção"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

@@ -1471,6 +1471,10 @@ msgstr "Ekli tarayıcı seçimi."
 msgid "Attempt"
 msgstr "Deneme"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Dikkat"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "Uygulama içi kamera taraması yalnızca HTTPS üzerinden çalışır. M
 msgid "Inactive"
 msgstr "Etkin değil"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Gelen kutusu"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Senkronizasyona ekle"
@@ -7489,6 +7497,10 @@ msgstr "Mikrofon bulunamadı."
 msgid "No models found"
 msgstr "Hiçbir model bulunamadı"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Açık dikkat öğesi yok"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Başka aracı yüklü değil"
@@ -7970,6 +7982,10 @@ msgstr "Yükleme ve eğilim ölçümlerini içeren açık liderlik tablosu."
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Bağlantıları şurada aç:"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Açık döngüler"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "{0} kimlik doğrulamasını yenile"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "{label} sağlayıcısını yenile"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Dikkati yenile"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

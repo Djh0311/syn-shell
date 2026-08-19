@@ -1471,6 +1471,10 @@ msgstr "Załączono zaznaczenie z przeglądarki."
 msgid "Attempt"
 msgstr "Próba"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Uwaga"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "Skanowanie kamerą w aplikacji działa tylko przez HTTPS. Użyj aplikacj
 msgid "Inactive"
 msgstr "Nieaktywny"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Skrzynka odbiorcza"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Uwzględnij w synchronizacji"
@@ -7489,6 +7497,10 @@ msgstr "Nie znaleziono mikrofonu."
 msgid "No models found"
 msgstr "Nie znaleziono żadnych modeli"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Brak otwartych spraw wymagających uwagi"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Nie zainstalowano żadnych innych agentów"
@@ -7970,6 +7982,10 @@ msgstr "Otwarty ranking z metrykami instalacji i trendów."
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Otwórz linki w"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Otwarte pętle"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "Odśwież uwierzytelnianie {0}"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "Odśwież {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Odśwież uwagę"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

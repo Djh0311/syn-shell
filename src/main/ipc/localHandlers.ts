@@ -82,6 +82,7 @@ import {
 import { headersToRecord, readBoundedResponseBody } from "@/shared/http";
 import type { PoracodePaths } from "@/shared/poracodePaths";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
+import type { SynCoreAttentionProjection } from "@/shared/contracts/syn-core-attention";
 import { UsageLoginManager } from "../usageLogin/UsageLoginManager";
 import type { SshConnectionManager } from "../ssh/SshConnectionManager";
 import type { ScheduleService } from "../schedules/ScheduleService";
@@ -95,6 +96,7 @@ import {
 
 interface CreateLocalIpcHandlersOptions {
   getSynCoreStatus?(): Promise<SynCoreStatusProjection>;
+  getSynCoreAttention?(): Promise<SynCoreAttentionProjection>;
   getMainWindow(): BrowserWindow | null;
   getBrowserPanelManager(): BrowserPanelManager | null;
   getRemoteAccessServer(): RemoteAccessServer | null;
@@ -209,6 +211,15 @@ export function createLocalIpcHandlers(
         bridge: "unavailable",
         secretary: null,
         globalSupervisor: null,
+        observedAt: Date.now(),
+      }),
+    getSynCoreAttention: () =>
+      options.getSynCoreAttention?.() ??
+      Promise.resolve({
+        bridge: "unavailable",
+        scopeSourceWatermark: null,
+        inboxItems: [],
+        openLoops: [],
         observedAt: Date.now(),
       }),
     pickFolder: async (defaultPath) => {

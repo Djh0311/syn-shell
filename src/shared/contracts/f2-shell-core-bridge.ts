@@ -4,8 +4,8 @@
  * Contract authority:
  *   /home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v1.md
  * Contract SHA-256 (sha256sum):
- *   a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55
- * Syn product commit: e511726b
+ *   b16caf4b1cb9ca42b2b2c66851db6585c28ece01ebe806cc8ee63281e751705b
+ * Syn product commit: 0623092
  *
  * Types and constants only. This file is not the contract prose.
  */
@@ -13,12 +13,19 @@
 export const F2_CONTRACT_ID = "f2-shell-core-bridge-v1" as const;
 export const F2_CONTRACT_PATH =
   "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v1.md" as const;
-export const F2_CONTRACT_PRODUCT_COMMIT = "e511726b" as const;
+export const F2_CONTRACT_PRODUCT_COMMIT = "0623092" as const;
 export const F2_CONTRACT_SHA256 =
-  "a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55" as const;
+  "b16caf4b1cb9ca42b2b2c66851db6585c28ece01ebe806cc8ee63281e751705b" as const;
+export const F2_READ_V2_CONTRACT_PATH =
+  "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v2-read-addendum.md" as const;
+export const F2_READ_V2_CONTRACT_PRODUCT_COMMIT = "dda5141" as const;
+export const F2_READ_V2_CONTRACT_SHA256 =
+  "00f39ab9404c64f87f99a69a7bd5e238906e039b27f88e224f177e80197b21a4" as const;
 
 export const F2_REQUEST_SCHEMA_VERSION = "syn.f2.shell-core-bridge.request.v1" as const;
 export const F2_RESPONSE_SCHEMA_VERSION = "syn.f2.shell-core-bridge.response.v1" as const;
+export const F2_READ_V2_REQUEST_SCHEMA_VERSION = "syn.f2.shell-core-bridge.request.v2" as const;
+export const F2_READ_V2_RESPONSE_SCHEMA_VERSION = "syn.f2.shell-core-bridge.response.v2" as const;
 
 export const F2_APP_DATA_ROOT_LAST_COMPONENT = "local.codex.governance.workbench" as const;
 export const F2_ABSOLUTE_MAX_REQUEST_TIMEOUT_MS = 30_000 as const;
@@ -36,6 +43,8 @@ export const F2_TRANSPORT_METHOD_STOP = "bridge.stop" as const;
 
 export type F2DomainMethod = (typeof F2_DOMAIN_METHODS)[number];
 export type F2BridgeMethod = F2DomainMethod | typeof F2_TRANSPORT_METHOD_STOP;
+export const F2_READ_V2_METHODS = ["attention.inbox_snapshot"] as const;
+export type F2ReadV2Method = (typeof F2_READ_V2_METHODS)[number];
 
 export const F2_EXTERNAL_REF_KINDS = ["thread_id", "desktop_id", "pairing_id"] as const;
 export type F2ExternalRefKind = (typeof F2_EXTERNAL_REF_KINDS)[number];
@@ -152,6 +161,43 @@ export interface F2BridgeErrorResponse {
 }
 
 export type F2BridgeResponse = F2BridgeOkResponse | F2BridgeErrorResponse;
+
+export interface F2ReadV2RequestEnvelope<P = Record<string, never>> {
+  schema_version: typeof F2_READ_V2_REQUEST_SCHEMA_VERSION;
+  request_id: string;
+  method: F2ReadV2Method;
+  deadline_unix_ms: number;
+  params: P;
+  external_refs?: F2ExternalRef[];
+}
+
+export interface F2ReadV2TypedResult {
+  result_kind: "attention_inbox_snapshot";
+  payload: Record<string, unknown>;
+}
+
+export interface F2ReadV2OkResponse {
+  schema_version: typeof F2_READ_V2_RESPONSE_SCHEMA_VERSION;
+  request_id: string;
+  method: F2ReadV2Method;
+  ok: true;
+  code: typeof F2_OK;
+  result: F2ReadV2TypedResult;
+  receipt: F2BridgeReceipt;
+}
+
+export interface F2ReadV2ErrorResponse {
+  schema_version: typeof F2_READ_V2_RESPONSE_SCHEMA_VERSION;
+  request_id: string;
+  method: F2ReadV2Method;
+  ok: false;
+  code: F2StableErrorCode | string;
+  error: F2BridgeError;
+  receipt?: F2BridgeReceipt;
+}
+
+export type F2ReadV2Response = F2ReadV2OkResponse | F2ReadV2ErrorResponse;
+export type SynCoreBridgeResponse = F2BridgeResponse | F2ReadV2Response;
 
 export type F2EmptyParams = Record<string, never>;
 

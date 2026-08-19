@@ -1471,6 +1471,10 @@ msgstr "已附加浏览器选区。"
 msgid "Attempt"
 msgstr "尝试次数"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "注意"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "应用内摄像头扫描仅支持 HTTPS。请使用手机相机应用扫
 msgid "Inactive"
 msgstr "不活跃"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "收件箱"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "加入同步"
@@ -7488,6 +7496,10 @@ msgstr "找不到麦克风。"
 msgid "No models found"
 msgstr "未找到模型"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "没有待处理的关注事项"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "没有安装其他代理"
@@ -7969,6 +7981,10 @@ msgstr "提供安装量和趋势指标的公开排行榜。"
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "在以下位置打开链接"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "未闭环事项"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9161,6 +9177,10 @@ msgstr "刷新{0}身份验证"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "刷新 {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "刷新关注状态"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

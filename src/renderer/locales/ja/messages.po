@@ -1470,6 +1470,10 @@ msgstr "ブラウザの選択範囲を添付しました。"
 msgid "Attempt"
 msgstr "試行"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "注意"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5681,6 +5685,10 @@ msgstr "アプリ内のカメラスキャンは HTTPS でのみ動作します�
 msgid "Inactive"
 msgstr "非アクティブ"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "受信トレイ"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "同期に追加"
@@ -7487,6 +7495,10 @@ msgstr "マイクが見つかりません。"
 msgid "No models found"
 msgstr "モデルが見つかりません"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "対応が必要な項目はありません"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "他のエージェントはインストールされていません"
@@ -7968,6 +7980,10 @@ msgstr "インストール数とトレンド指標を掲載した公開ランキ
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "リンクを開く"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "オープンループ"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9160,6 +9176,10 @@ msgstr "{0}認証を更新します"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "{label} を更新する"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "注意を更新"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

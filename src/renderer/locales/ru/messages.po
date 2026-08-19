@@ -1471,6 +1471,10 @@ msgstr "Выбор в браузере прикреплён."
 msgid "Attempt"
 msgstr "Попытка"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Attention"
+msgstr "Внимание"
+
 #: src/renderer/views/SettingsOverlay/parts/AudioSettings.tsx
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Audio"
@@ -5682,6 +5686,10 @@ msgstr "Сканирование камерой внутри приложени�
 msgid "Inactive"
 msgstr "Неактивно"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Inbox"
+msgstr "Входящие"
+
 #: src/renderer/views/SettingsOverlay/parts/RemoteServerProjectList.tsx
 msgid "Include in sync"
 msgstr "Добавить в синхронизацию"
@@ -7489,6 +7497,10 @@ msgstr "Микрофон не найден."
 msgid "No models found"
 msgstr "Модели не найдены"
 
+#: src/renderer/views/HomeView.tsx
+msgid "No open attention"
+msgstr "Нет открытых задач"
+
 #: src/renderer/views/MainView/parts/Sidebar/parts/ThreadContextMenu.tsx
 msgid "No other agents installed"
 msgstr "Других установленных агентов нет"
@@ -7970,6 +7982,10 @@ msgstr "Открытый рейтинг с показателями устано
 #: src/renderer/views/SettingsOverlay/parts/settingsSearchIndex.ts
 msgid "Open links in"
 msgstr "Открывать ссылки в"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Open loops"
+msgstr "Открытые циклы"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Open marketplace"
@@ -9162,6 +9178,10 @@ msgstr "Обновить аутентификацию {0}"
 #: src/renderer/views/MainView/parts/RightPanel/parts/UsagePanel/parts/UsageProviderCard.tsx
 msgid "Refresh {label}"
 msgstr "Обновить {label}"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh attention"
+msgstr "Обновить внимание"
 
 #: src/renderer/views/SettingsOverlay/parts/SettingsSidebar.tsx
 msgid "Refresh detected agents"

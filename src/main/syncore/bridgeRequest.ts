@@ -3,17 +3,29 @@ import {
   F2_ABSOLUTE_MAX_REQUEST_TIMEOUT_MS,
   F2_MAX_EXTERNAL_REFS,
   F2_MAX_REQUEST_ID_BYTES,
+  F2_READ_V2_REQUEST_SCHEMA_VERSION,
   F2_REQUEST_SCHEMA_VERSION,
   F2_TRANSPORT_METHOD_STOP,
   type F2BridgeMethod,
   type F2BridgeRequestEnvelope,
   type F2ExternalRef,
+  type F2ReadV2Method,
+  type F2ReadV2RequestEnvelope,
 } from "@/shared/contracts/f2-shell-core-bridge";
 
 const DEFAULT_DEADLINE_BUDGET_MS = 20_000;
 
 export interface BuildBridgeRequestInput<P> {
   method: F2BridgeMethod;
+  params: P;
+  nowMs: number;
+  maxRequestTimeoutMs?: number;
+  requestId?: string;
+  externalRefs?: F2ExternalRef[];
+}
+
+export interface BuildReadV2RequestInput<P> {
+  method: F2ReadV2Method;
   params: P;
   nowMs: number;
   maxRequestTimeoutMs?: number;
@@ -79,4 +91,26 @@ export function buildBridgeRequest<P>(
   }
 
   return envelope;
+}
+
+export function buildReadV2Request<P>(
+  input: BuildReadV2RequestInput<P>,
+): F2ReadV2RequestEnvelope<P> {
+  const requestId = input.requestId ?? `f2:${input.method}:${randomUUID()}`;
+  assertControlFree("request_id", requestId);
+  if (byteLength(requestId) > F2_MAX_REQUEST_ID_BYTES) {
+    throw new Error(`request_id exceeds ${F2_MAX_REQUEST_ID_BYTES} bytes`);
+  }
+  const externalRefs = input.externalRefs;
+  if (externalRefs && externalRefs.length > F2_MAX_EXTERNAL_REFS) {
+    throw new Error(`external_refs exceeds ${F2_MAX_EXTERNAL_REFS} entries`);
+  }
+  return {
+    schema_version: F2_READ_V2_REQUEST_SCHEMA_VERSION,
+    request_id: requestId,
+    method: input.method,
+    deadline_unix_ms: resolveDeadlineUnixMs(input.nowMs, input.maxRequestTimeoutMs),
+    params: input.params,
+    ...(externalRefs ? { external_refs: externalRefs } : {}),
+  };
 }

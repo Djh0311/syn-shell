@@ -75,6 +75,7 @@ export type IpcProcedureResult<Name extends IpcProcedureName> =
 
 export const MAIN_LOCAL_PROCEDURE_NAMES = [
   "getSynCoreStatus",
+  "getSynCoreAttention",
   "pickFolder",
   "pickFiles",
   "saveClipboardImage",
