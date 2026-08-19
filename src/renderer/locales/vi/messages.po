@@ -5330,7 +5330,7 @@ msgstr "pnpm toàn cục"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Global supervisor"
-msgstr ""
+msgstr "Giám sát viên toàn cục"
 
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
@@ -7223,7 +7223,7 @@ msgstr "Tab tiếp theo"
 
 #: src/renderer/views/HomeView.tsx
 msgid "No"
-msgstr ""
+msgstr "Không"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8784,7 +8784,7 @@ msgstr "Skill của dự án chỉ khả dụng khi agent chạy trong dự án 
 
 #: src/renderer/views/HomeView.tsx
 msgid "Project writes"
-msgstr ""
+msgstr "Ghi vào dự án"
 
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
@@ -9065,7 +9065,7 @@ msgstr "Chạy lại các công việc thất bại"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Read only"
-msgstr ""
+msgstr "Chỉ đọc"
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -9182,6 +9182,10 @@ msgstr "Làm mới lượt chạy"
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"
 msgstr "Làm mới skill"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh Syn status"
+msgstr "Làm mới trạng thái Syn"
 
 #: src/renderer/views/GitHubActionsView/GitHubActionsView.tsx
 msgid "Refresh workflow runs"
@@ -10257,7 +10261,7 @@ msgstr "Đang tìm kiếm…"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Secretary"
-msgstr ""
+msgstr "Thư ký"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
@@ -11335,7 +11339,7 @@ msgstr "Chuyển không gian làm việc"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
-msgstr ""
+msgstr "Trạng thái Syn"
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -13418,7 +13422,7 @@ msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Yes"
-msgstr ""
+msgstr "Có"
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

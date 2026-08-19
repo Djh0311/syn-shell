@@ -9183,6 +9183,10 @@ msgstr "Refresh run"
 msgid "Refresh skills"
 msgstr "Refresh skills"
 
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh Syn status"
+msgstr "Refresh Syn status"
+
 #: src/renderer/views/GitHubActionsView/GitHubActionsView.tsx
 msgid "Refresh workflow runs"
 msgstr "Refresh workflow runs"

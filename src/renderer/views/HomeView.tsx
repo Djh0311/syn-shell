@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useShallow } from "zustand/shallow";
-import { Trans } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 import { isHomeProject, isHomeProjectId } from "@/shared/homeScope";
 import { useAppStore } from "@/renderer/state/appStore";
 import { useSharedSettings } from "@/renderer/state/sharedSettingsStore";
@@ -20,6 +20,7 @@ import { RelativeTime } from "@/renderer/components/common/RelativeTime";
 import type { SynCoreStatusProjection } from "@/shared/contracts/syn-core-status";
 
 function SynStatusPanel() {
+  const { t } = useLingui();
   const [status, setStatus] = useState<SynCoreStatusProjection | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -86,8 +87,8 @@ function SynStatusPanel() {
         </span>
         <button
           type="button"
-          aria-label="Refresh Syn status"
-          title="Refresh Syn status"
+          aria-label={t`Refresh Syn status`}
+          title={t`Refresh Syn status`}
           className="ml-auto rounded p-1 text-muted transition-colors hover:bg-[var(--row-hover)] hover:text-foreground"
           onClick={() => void refresh()}
           disabled={loading}

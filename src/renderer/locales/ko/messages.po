@@ -5330,7 +5330,7 @@ msgstr "전역 pnpm"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Global supervisor"
-msgstr ""
+msgstr "전역 슈퍼바이저"
 
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
@@ -7223,7 +7223,7 @@ msgstr "다음 탭"
 
 #: src/renderer/views/HomeView.tsx
 msgid "No"
-msgstr ""
+msgstr "아니요"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8784,7 +8784,7 @@ msgstr "프로젝트 스킬은 에이전트가 이 프로젝트에서 실행될 
 
 #: src/renderer/views/HomeView.tsx
 msgid "Project writes"
-msgstr ""
+msgstr "프로젝트 쓰기"
 
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
@@ -9065,7 +9065,7 @@ msgstr "실패한 작업 다시 실행"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Read only"
-msgstr ""
+msgstr "읽기 전용"
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -9182,6 +9182,10 @@ msgstr "실행 새로고침"
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"
 msgstr "스킬 새로 고침"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh Syn status"
+msgstr "Syn 상태 새로 고침"
 
 #: src/renderer/views/GitHubActionsView/GitHubActionsView.tsx
 msgid "Refresh workflow runs"
@@ -10257,7 +10261,7 @@ msgstr "검색 중…"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Secretary"
-msgstr ""
+msgstr "비서"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
@@ -11335,7 +11339,7 @@ msgstr "작업 영역 전환"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
-msgstr ""
+msgstr "Syn 상태"
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -13418,7 +13422,7 @@ msgstr "WSL: {distro}"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Yes"
-msgstr ""
+msgstr "예"
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."

@@ -56,7 +56,9 @@ Not proven and not started:
 
 ## Next
 
-S01 is complete in construction and stops for independent acceptance. S02
-must not start before the S01 checkpoint returns PASS. Authorization remains
-the closed two-field JSON. F4/F5, real providers, credentials, push, and
-compatibility changes remain outside this stage.
+S01 construction reached an independent checkpoint, which returned FAIL only
+for untranslated status labels. The bounded repair is in progress in the S01
+leaf; a fresh candidate-bound evidence run and independent reverdict are
+required. S02 must not start before that checkpoint returns PASS.
+Authorization remains the closed two-field JSON. F4/F5, real providers,
+credentials, push, and compatibility changes remain outside this stage.

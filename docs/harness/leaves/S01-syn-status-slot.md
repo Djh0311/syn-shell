@@ -1,6 +1,6 @@
 # S01 - Syn status slot
 
-Status: `CONSTRUCTION_CLOSED / AWAITING_INDEPENDENT_ACCEPTANCE`
+Status: `REPAIR_IN_PROGRESS / AWAITING_INDEPENDENT_REVERDICT`
 
 ## Goal
 
@@ -21,6 +21,7 @@ memory.
 - `src/renderer/views/HomeView.tsx`
 - `src/renderer/locales/*/messages.po`
 - `scripts/f2-isolated-electron-smoke.mjs` (bounded evidence setup only)
+- `docs/harness/plan.md`
 - `docs/harness/stages/shell-F3.md`
 - `docs/harness/leaves/S01-syn-status-slot.md`
 - `docs/harness/reports/F3S01-*`
@@ -52,3 +53,12 @@ business writes, compatibility identifiers, push, or S02-S05 implementation.
 
 - syn-shell implementation: `b0fc42cb`
 - evidence: `docs/harness/reports/F3S01-isolated-app-evidence/`
+
+## Independent checkpoint repair
+
+The first isolated S01 checkpoint returned `FAIL` only for localization:
+the refresh control used a raw English accessibility label and the eight new
+status labels were empty in the twelve non-English catalogs. The repair is
+limited to `HomeView.tsx` and those locale catalogs; no projection or bridge
+surface changed. A fresh candidate, evidence run, and independent reverdict
+are required before S02 may open.

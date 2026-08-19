@@ -5330,7 +5330,7 @@ msgstr "全局 pnpm"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Global supervisor"
-msgstr ""
+msgstr "全局主管"
 
 #: src/renderer/commands/shortcutCatalog.ts
 msgid "Go back in navigation history"
@@ -7222,7 +7222,7 @@ msgstr "下一个选项卡"
 
 #: src/renderer/views/HomeView.tsx
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: src/renderer/views/MainView/parts/RightPanel/parts/BrowserPanel/hooks/useElementPicker.ts
 msgid "No active browser tab"
@@ -8783,7 +8783,7 @@ msgstr "只有当代理在此项目中运行时，项目技能才可用。名称
 
 #: src/renderer/views/HomeView.tsx
 msgid "Project writes"
-msgstr ""
+msgstr "项目写入"
 
 #: src/renderer/views/ProjectSettingsOverlay/parts/SearchSection.tsx
 msgid "Project-specific overrides on top of the global search settings."
@@ -9064,7 +9064,7 @@ msgstr "重新运行失败的作业"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Read only"
-msgstr ""
+msgstr "只读"
 
 #: src/renderer/views/ExperimentView/parts/ExperimentJudgeRunDialog.tsx
 msgid "Reading each candidate's changes…"
@@ -9181,6 +9181,10 @@ msgstr "刷新运行"
 #: src/renderer/components/skills/SkillsManager.tsx
 msgid "Refresh skills"
 msgstr "刷新技能"
+
+#: src/renderer/views/HomeView.tsx
+msgid "Refresh Syn status"
+msgstr "刷新 Syn 状态"
 
 #: src/renderer/views/GitHubActionsView/GitHubActionsView.tsx
 msgid "Refresh workflow runs"
@@ -10256,7 +10260,7 @@ msgstr "正在搜索…"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Secretary"
-msgstr ""
+msgstr "秘书"
 
 #: src/renderer/components/skills/SkillMarketplaceModal.tsx
 #~ msgid "Security-focused directory with verified skill metadata."
@@ -11334,7 +11338,7 @@ msgstr "切换工作区"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Syn status"
-msgstr ""
+msgstr "Syn 状态"
 
 #: src/renderer/views/SettingsOverlay/parts/AboutSettings.tsx
 msgid "Syn will restart, back up its current data, and replace it with a complete copy of your Lightcode data."
@@ -13417,7 +13421,7 @@ msgstr "WSL：{distro}"
 
 #: src/renderer/views/HomeView.tsx
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: src/renderer/views/GitReviewOverlay/parts/GitReviewSidebar/parts/CommitSyncPanel.tsx
 msgid "Your local changes are stashed and will be re-applied when you commit or abort this merge."
