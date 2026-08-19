@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "generation": 2,
+  "pid": 1404084,
+  "elapsedMs": 280,
+  "request_ids": [
+    "f2:role_session.secretary_status:e01efc8a-a52d-4468-8c3a-3021c1aadc86",
+    "f2:role_session.global_supervisor_status:abb9cd23-4ea8-47a7-b5ab-53eb8d1c3656",
+    "f2:organization.register_stable_member:d2724563-a4c2-4d79-9c25-fb1273c75eaa",
+    "f2:attention.inbox_snapshot:103159a7-253d-4e67-bc32-88da0f667686"
+  ]
+}
