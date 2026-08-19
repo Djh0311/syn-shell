@@ -10,6 +10,7 @@ lifecycle.
 - Closed stages: `shell-F0`, `shell-F1` (independent bus PASS, 2026-08-17,
   range-limited)
 - Construction-closed stage: `shell-F2` (F2A01 archived 2026-08-19;
+  F2A02 contract-pin sync archived 2026-08-20;
   independent F2 acceptance not started)
 - Current leaf: **none**
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
@@ -25,7 +26,9 @@ Historical F0/F1/F2 reports remain in `docs/harness/reports/`.
 ## Scope of this Harness
 
 F0 + F1 construction is **closed**. shell-F2 construction is **closed**;
-independent F2 acceptance is **not** started.
+independent F2 acceptance is **not** started. F2A02 only retargeted the
+typed contract mirror to Syn `e511726b` (contract SHA-256
+`a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55`).
 
 Proven, range-limited, by F2A01 real process + real window:
 
@@ -52,5 +55,5 @@ Not proven and not started:
 ## Next
 
 No current leaf. Do not start F3 or any later stage. Independent F2
-acceptance (including the two Syn-core rounds) waits for a later
-director kickoff. Authorization remains the closed two-field JSON.
+acceptance waits for a later director kickoff. Authorization remains
+the closed two-field JSON.

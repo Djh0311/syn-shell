@@ -4,8 +4,8 @@
  * Contract authority:
  *   /home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v1.md
  * Contract SHA-256 (sha256sum):
- *   d10f00447f980ede6381981e7270a5de854198ad4c9c6cb945abf0a252a1f3a9
- * Syn product commit: b0f7dde
+ *   a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55
+ * Syn product commit: e511726b
  *
  * Types and constants only. This file is not the contract prose.
  */
@@ -13,9 +13,9 @@
 export const F2_CONTRACT_ID = "f2-shell-core-bridge-v1" as const;
 export const F2_CONTRACT_PATH =
   "/home/synadmin/workspace/syn/docs/contracts/f2-shell-core-bridge-v1.md" as const;
-export const F2_CONTRACT_PRODUCT_COMMIT = "b0f7dde" as const;
+export const F2_CONTRACT_PRODUCT_COMMIT = "e511726b" as const;
 export const F2_CONTRACT_SHA256 =
-  "d10f00447f980ede6381981e7270a5de854198ad4c9c6cb945abf0a252a1f3a9" as const;
+  "a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55" as const;
 
 export const F2_REQUEST_SCHEMA_VERSION = "syn.f2.shell-core-bridge.request.v1" as const;
 export const F2_RESPONSE_SCHEMA_VERSION = "syn.f2.shell-core-bridge.response.v1" as const;
@@ -171,8 +171,10 @@ export interface F2RegisterStableMemberParams {
   identity_evidence: F2StableMemberIdentityEvidence;
   scope_assignments: [];
   role_assignments: [];
+  /** v1 requires []; non-empty → F2_FORBIDDEN_AUTHORITY_INPUT */
   capability_permission_refs: [];
   memory_refs: [];
+  /** v1 requires []; non-empty → F2_FORBIDDEN_AUTHORITY_INPUT */
   contact_bindings: [];
   idempotency_key: string;
 }

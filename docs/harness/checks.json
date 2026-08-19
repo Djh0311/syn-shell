@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Standalone shell-F2 construction closed 2026-08-19. Authorization remains the closed two-field JSON. F2 evidence is the isolated window + real __syn_bridge pairs under docs/harness/reports/F2A01-*. Independent F2 acceptance is not started.",
+  "note": "Standalone shell-F2 construction closed 2026-08-19. F2A02 retargeted the typed contract mirror to Syn e511726b (archived 2026-08-20). Authorization remains the closed two-field JSON. F2 evidence is the isolated window + real __syn_bridge pairs under docs/harness/reports/F2A01-*. Independent F2 acceptance is not started.",
   "currentLeaf": null,
   "closedStages": ["shell-F0", "shell-F1"],
   "constructionClosedStages": ["shell-F2"],
