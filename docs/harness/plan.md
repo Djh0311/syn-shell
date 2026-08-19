@@ -1,4 +1,4 @@
-# Syn-shell standalone Harness — F2 construction closed
+# Syn-shell standalone Harness — F2 closed
 
 This is a **minimal standalone** Harness record for the sister working tree
 `/home/synadmin/workspace/syn-shell`. It is **not** the Syn-core Harness and
@@ -8,10 +8,10 @@ lifecycle.
 ## Current chain
 
 - Closed stages: `shell-F0`, `shell-F1` (independent bus PASS, 2026-08-17,
-  range-limited)
-- Construction-closed stage: `shell-F2` (F2A01 archived 2026-08-19;
-  F2A02 contract-pin sync archived 2026-08-20;
-  independent F2 acceptance not started)
+  range-limited); `shell-F2` (closed 2026-08-20 by director decision:
+  F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
+  → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
+  stage file archived under done/2026-08/)
 - Current leaf: **none**
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
@@ -25,10 +25,12 @@ Historical F0/F1/F2 reports remain in `docs/harness/reports/`.
 
 ## Scope of this Harness
 
-F0 + F1 construction is **closed**. shell-F2 construction is **closed**;
-independent F2 acceptance is **not** started. F2A02 only retargeted the
-typed contract mirror to Syn `e511726b` (contract SHA-256
+F0 + F1 + F2 are **closed**. F2 closure is scoped by the full-F2
+acceptance plus the 2026-08-20 scoped re-verdict (PASS, bound to syn
+`e511726b` / syn-shell `16f01df3`; contract SHA-256
 `a8249fd91fd1a25da96456bfbf29031075b1fd0a3e18546a953c99147c439c55`).
+Corrections to the F2A01 report's carrier section are recorded in
+`docs/harness/reports/F2A01-carrier-corrections.md`.
 
 Proven, range-limited, by F2A01 real process + real window:
 
@@ -40,7 +42,6 @@ Proven, range-limited, by F2A01 real process + real window:
 
 Not proven and not started:
 
-- Independent F2 acceptance
 - F3/F4/F5 slot replacement or execution governance
 - Changing on-disk / on-wire compatibility identifiers (`com.lightcode.app`,
   `.poracode` data dir, `PORACODE_*` env, `data-poracode-*` hooks,
@@ -54,6 +55,7 @@ Not proven and not started:
 
 ## Next
 
-No current leaf. Do not start F3 or any later stage. Independent F2
-acceptance waits for a later director kickoff. Authorization remains
-the closed two-field JSON.
+No current leaf. Do not start F3 or any later stage until a later
+director kickoff. Known toolchain debts (default node still v22.23.2;
+`f2-isolated-electron-smoke.mjs` untimed CDP fetch poll) stay recorded
+and unfixed. Authorization remains the closed two-field JSON.
