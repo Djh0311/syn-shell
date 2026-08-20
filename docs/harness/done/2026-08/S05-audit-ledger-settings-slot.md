@@ -44,9 +44,9 @@ protected supervisor/backend paths, push, or S06 implementation.
 
 ## Candidate
 
-- Syn core bridge/freeze: `8a5558b`
+- Syn core bridge/freeze: `efb99eb`
 - Syn-shell product: `2c92b465`
-- Syn-shell isolated evidence: `d83fb36c`
+- Syn-shell isolated evidence: `840cbc30`
 - Frozen addendum SHA-256:
   `0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`
 - Evidence directory: `docs/harness/reports/F3S05-isolated-app-evidence/`
@@ -55,6 +55,11 @@ protected supervisor/backend paths, push, or S06 implementation.
 
 The first S05 checkpoint failed only on the core audit read path: read errors
 were converted into a healthy empty projection and path-shaped target refs were
-forwarded. The repair now maps read failures to `F2_CORE_REJECTED`, drops path
-shaped audit strings, seeds a valid isolated workflow-state fixture, and refreshes
-the two-generation evidence. A fresh checkpoint is required.
+forwarded. The second checkpoint confirmed fail-closed behavior and real
+evidence, then found two remaining filesystem routes: knowledge-vault path
+segments folded into event IDs and single-segment target refs. The final repair
+projects knowledge event IDs as opaque hash/timestamp refs, drops filesystem
+target refs, extracts the mapping into a reachable pure function with a 24-entry
+tail test, and seeds one real-shaped event for both isolated generations. The
+refreshed evidence renders one scrubbed audit entry in each screenshot and
+contains no path-shaped data. A fresh checkpoint is required.
