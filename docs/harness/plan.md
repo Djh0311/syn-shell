@@ -25,7 +25,8 @@ Historical F0/F1/F2 reports remain in `docs/harness/reports/`.
 
 ## Scope of this Harness
 
-F0 + F1 + F2 are **closed**. F3 is active at S01 and is scoped by the
+F0 + F1 + F2 are **closed**. F3 is active through the S05 independent PASS
+stop and is scoped by the
 kickoff and current leaf above. F2 closure is scoped by the full-F2
 acceptance plus the 2026-08-20 scoped re-verdict (PASS, bound to syn
 `e511726b` / syn-shell `16f01df3`; contract SHA-256

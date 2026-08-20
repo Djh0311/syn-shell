@@ -1,6 +1,6 @@
 # S05 - Audit ledger and bridge settings slots
 
-Status: `READY_FOR_INDEPENDENT_ACCEPTANCE`
+Status: `ACCEPTED / INDEPENDENT_PASS`
 
 Implementer: Codex fallback while Grok is unavailable; the fallback is limited
 to this leaf's exact write surface.
@@ -62,4 +62,11 @@ projects knowledge event IDs as opaque hash/timestamp refs, drops filesystem
 target refs, extracts the mapping into a reachable pure function with a 24-entry
 tail test, and seeds one real-shaped event for both isolated generations. The
 refreshed evidence renders one scrubbed audit entry in each screenshot and
-contains no path-shaped data. A fresh checkpoint is required.
+contains no path-shaped data. The independent checkpoint
+`stage-15-f3-s05-20260820-0820-a3` returned `VERDICT: PASS` on 2026-08-20 and
+the package remains open under `/tmp/syn-f3-s05-gates-final/open/` by protocol.
+
+The verifier recorded one non-blocking follow-up debt: a parseable workflow
+state with a wrong-typed `audit_events` field currently projects an empty list
+instead of failing closed. It is outside this leaf's done standard and remains
+unimplemented; no S06 or broader hardening is opened here.
