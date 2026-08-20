@@ -377,7 +377,14 @@ writeFileSync(
       workflow_node_dispatches: [],
       capabilities: [],
       harness_resources: [],
-      audit_events: [],
+      audit_events: [
+        {
+          event_id: "audit:knowledge-vault:notes-private-secret-plan-md:cb1337fa55fd:1787180104594",
+          event_type: "knowledge_workspace_markdown_created",
+          target_ref: "notes/private/secret-plan.md",
+          created_at: "1787180104594",
+        },
+      ],
     },
     null,
     2,
