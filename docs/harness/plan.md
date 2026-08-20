@@ -12,7 +12,7 @@ lifecycle.
   F2A01 `f73bb516` + F2A02 pin sync `16f01df3`; full-F2 acceptance FAIL
   → Syn-core repair `e511726b` → scoped re-verdict PASS 2026-08-20 02:18;
   stage file archived under done/2026-08/)
-- Active stage: `shell-F3`; current leaf: `none (S05 archived for final independent checkpoint)`
+- Active stage: `shell-F3`; current leaf: `none (S05 independent PASS stop; package remains open)`
 - Authorization: closed exact two-field form (`docs/harness/authorization.json`
   remains `{"schemaVersion":1,"authorized":false}`)
 - Formal F0+F1 closeout:
@@ -64,10 +64,10 @@ closed with candidate `bfa74b6e` and two-generation evidence in
 of that slice and is not a separate leaf. S03 closed with candidate
 `ab15d94c` and two-generation evidence in `F3S03-isolated-app-evidence`.
 S04 is closed with shell product `6b4b357a` and evidence `d99ccd36`. S05 is
-archived for the final checkpoint with shell product `2c92b465`, evidence `840cbc30`, and frozen core
+archived with shell product `2c92b465`, evidence `840cbc30`, and frozen core
 addendum `efb99eb` (`0fcad72d192e296d061e45e3bec08d00eb67394de119120ef7d26e5372ae738b`).
 It is read-only and has no send/model/provider path. The final independent
-checkpoint is the only remaining S05 gate; after PASS its package stays open
-for the supervising director. Authorization remains the closed two-field JSON.
+checkpoint passed; its package stays open for the supervising director at the
+S05 stop. Authorization remains the closed two-field JSON.
 F4/F5, real providers, credentials, push, and compatibility changes remain
 outside this stage.
